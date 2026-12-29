@@ -1,0 +1,182 @@
+.psx
+.open "SLPS_003.93", 0x8000F800
+
+; One-byte name entry, English build only, applied after vwf.asm. The entry loop at 800291FC serves the name
+; (mode 0(sp+C8)) and the birthday. The birthday keeps the original two-byte logic. In name mode s5 (and
+; gp+7A8) is the field, 0 surname or 1 given name, instead of a cell 0..8, and each field holds 8 letters.
+; Buffers: surname sp+90, given name sp+A0. tools/english.py writes the key tables.
+
+.definelabel advance_table, 0x80093200     ; written by tools/layout.py, see vwf.asm
+
+.org 0x80028D40
+    ori v0, zero, 1         ; first entry: the cursor is in the given name, after the default
+.org 0x80029378
+    j name_init
+    nop
+.org 0x80029530
+    j name_confirm
+    nop
+.org 0x800296E0
+    j name_delete
+    nop
+; A name is valid when it is not empty (the original read two-byte pairs and refused a single letter).
+.org 0x8002A31C
+    lbu v0, 0(a0)
+    nop
+    jr ra
+    sltu v0, zero, v0
+
+.org 0x80093300
+.area 0x200
+name_x:                     ; s5 = field -> a1 = cursor x, a2 = cursor y
+    sll t0, s5, 4
+    addu t0, sp, t0
+    addiu t0, t0, 0x90
+    beqz s5, @@next
+    ori a1, zero, 129
+    ori a1, zero, 208
+@@next:
+    lbu t1, 0(t0)
+    addiu t0, t0, 1
+    beqz t1, @@done
+    sltiu t2, t1, 0x80
+    beqz t2, @@next
+    addiu a1, a1, 6         ; a byte of a two-byte letter from an old name
+    lui t2, hi(advance_table)
+    addu t2, t2, t1
+    lbu t2, lo(advance_table)(t2)
+    addiu a1, a1, -6
+    j @@next
+    addu a1, a1, t2
+@@done:
+    jr ra
+    ori a2, zero, 0x56
+
+name_init:
+    lw s5, 0x7A8(gp)
+    lui s0, 0x800D
+    jal name_x
+    addiu s0, s0, 0xB4
+    j 0x80029440
+    nop
+
+name_confirm:               ; s0 = address of the key's string pointer
+    lw t0, 0xC8(sp)
+    lw a0, 0(s0)
+    bnez t0, @@birthday
+    nop
+    lbu t1, 0(a0)
+    ori t2, zero, 0x20
+    bne t1, t2, @@key
+    nop
+    lbu t1, 1(a0)           ; a space centres a letter in its cell
+    nop
+@@key:
+    sltiu t2, t1, 0x80
+    bnez t2, @@letter
+    ori t2, zero, 0x81
+    bne t1, t2, @@refuse    ; the only two-byte key a name takes is the arrow, 81A8
+    nop
+    lbu t1, 1(a0)
+    ori t2, zero, 0xA8
+    bne t1, t2, @@refuse
+    lbu t1, 0x90(sp)
+    bnez s5, @@refuse
+    nop
+    beqz t1, @@refuse
+    nop
+    j @@typed
+    ori s5, zero, 1
+@@letter:
+    sll t3, s5, 4
+    addu t3, sp, t3
+    addiu t3, t3, 0x90
+    move t4, zero
+@@length:
+    lbu t5, 0(t3)
+    nop
+    beqz t5, @@end
+    nop
+    addiu t3, t3, 1
+    j @@length
+    addiu t4, t4, 1
+@@end:
+    sltiu t5, t4, 8
+    bnez t5, @@store
+    nop
+    bnez s5, @@refuse       ; a full surname carries on into the given name
+    nop
+    j @@letter
+    ori s5, zero, 1
+@@store:
+    sb t1, 0(t3)
+    sb zero, 1(t3)
+@@typed:
+    jal 0x80027CE0          ; key sound
+    ori a0, zero, 2
+    jal name_x
+    nop
+    lui a0, 0x800D
+    lw a0, 0xB4(a0)
+    nop
+    jal 0x8002B674
+    addiu a1, a1, -0xA0
+    j 0x800295E0            ; key animation and redraw; the loop then adds 1 to s5
+    addiu s5, s5, -1
+@@refuse:
+    j 0x800296C8            ; error sound
+    nop
+@@birthday:
+    lui a1, 0x800B
+    addiu a1, a1, -0x225C
+    jal 0x8006801C
+    ori a2, zero, 2
+    j 0x80029544
+    nop
+
+name_delete:
+    lw t0, 0xC8(sp)
+    nop
+    bnez t0, @@birthday
+    sll t3, s5, 4
+    addu t3, sp, t3
+    addiu t3, t3, 0x90
+    move t4, zero           ; start of the last letter
+@@next:
+    lbu t5, 0(t3)
+    nop
+    beqz t5, @@end
+    sltiu t6, t5, 0x80
+    move t4, t3
+    bnez t6, @@next
+    addiu t3, t3, 1
+    j @@next
+    addiu t3, t3, 1
+@@end:
+    beqz t4, @@empty
+    nop
+    j @@moved
+    sb zero, 0(t4)
+@@empty:
+    move s5, zero           ; an empty given name steps back to the surname
+@@moved:
+    jal name_x
+    nop
+    lui a0, 0x800D
+    lw a0, 0xB4(a0)
+    nop
+    jal 0x8002B674
+    addiu a1, a1, -0xA0
+    j 0x80029784            ; redraw both names
+    nop
+@@birthday:
+    addiu s5, s5, -1
+    bltz s5, @@out
+    nop
+    j 0x80029700
+    nop
+@@out:
+    j 0x800296EC
+    nop
+.endarea
+.close

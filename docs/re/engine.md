@@ -11,7 +11,7 @@ Run `python -X utf8 tools/check_marker.py`. On a clean checkout this builds with
 * Date bars hold `10/ 6 (Sun)`: month x30, day x55, `(` x69, weekday x73, `)` x91. Moved from the original: weekday of the daily screen (word at 8006854C), day and weekday of the diary (80024FF0, 80025020).
 * `/` starts an engine command in the EXE's strings too, so `english.py` stores a literal slash there as 7F.
 * The save title (`card_title`) goes to the console's own card manager, which has no half-width letters: full-width Shift-JIS, 32 characters at most.
-* Still Japanese input: the 220 keys of the name entry. `script/keep_jp.txt` lists every string without English and why.
+* Name entry (`tools/name.asm`, `english.keyboard`). One loop (800291FC) serves the name (mode 0) and the birthday (mode 1); blood type has its own. The 240 key pointers at 8006D128 are [page][block][row][column], 2 x 3 x 8 x 5. Letter keys are a space (it centres the letter) and one byte; digits stay the two-byte strings the birthday check compares, and names refuse them. In name mode the cursor variable (s5, saved at gp+7A8) is the field, not a cell: each field takes 8 letters, a ninth carries into the given name, `→` moves there early, Delete steps back into the surname. `script/keep_jp.txt` lists every string without English and why.
 
 ## Rendering (measured on the marker build)
 

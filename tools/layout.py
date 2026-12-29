@@ -15,7 +15,7 @@ CELL = 6
 # Pen advance by letter; everything not listed (capitals, digits, symbols) stays at the 6 px cell.
 NARROW = {2: ".il|", 3: " '!,:;[]`Ij", 4: "()-ft^{}", 5: "abcdeghknopqrsuvxyz<>", 7: "#%&@MW"}
 WIDTHS = {c: w for w, chars in NARROW.items() for c in chars}
-SURNAME = 49  # {x00}: eight letters, the first a W
+SURNAME = 56  # {x00}: the name entry takes eight letters, the widest are 7 px (M, W)
 TOKEN = re.compile(r"\{[^}]*\}")
 DOTS = ".{n}.{n}."
 # box: (line widths in px, the last one repeats; lines per page; pages allowed)

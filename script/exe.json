@@ -1842,7 +1842,7 @@
  {
   "id": "e80012D08",
   "jp": "名前になってないよ __ __ __ __  __ __ __ __",
-  "en": "That's not a name!           __  __  __  __    __  __  __  __",
+  "en": "That's not a name!           ___________    ___________",
   "max": 43,
   "box": "prompt",
   "status": "done",
@@ -1894,7 +1894,7 @@
  {
   "id": "e80012DA0",
   "jp": "名前を教えてね     __ __ __ __  __ __ __ __",
-  "en": "What's your name?           __  __  __  __    __  __  __  __",
+  "en": "What's your name?           ___________    ___________",
   "max": 43,
   "box": "prompt",
   "status": "done",

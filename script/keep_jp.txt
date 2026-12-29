@@ -47,226 +47,226 @@ e800ADBA0 digits of the birthday picker, already Western
 e800ADBA4 digits of the birthday picker, already Western
 e800ADBA8 digits of the birthday picker, already Western
 e800ADBAC digits of the birthday picker, already Western
-e800ADBD8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBDC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBE0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBE4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBE8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBEC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBF0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBF4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBF8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADBFC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC00 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC04 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC08 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC0C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC10 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC14 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC18 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC1C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC20 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC24 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC28 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC2C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC30 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC34 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC38 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC3C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC40 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC44 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC48 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC4C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC50 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC54 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC58 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC5C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC60 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC64 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC68 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC6C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC70 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC74 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC78 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC7C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC80 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC84 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC88 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC8C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC90 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC94 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC98 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADC9C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCA0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCA4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCA8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCAC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCB0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCB4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCB8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCBC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCC0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCC4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCC8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCCC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCD0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCD4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCD8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCDC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCE0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCE4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCE8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCEC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCF0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCF4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCF8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADCFC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD00 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD04 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD08 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD0C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD10 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD14 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD18 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD1C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD20 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD24 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD28 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD2C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD30 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD34 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD38 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD3C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD40 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD44 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD48 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD4C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD50 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD54 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD58 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD5C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD60 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD64 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD68 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD6C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD70 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD74 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD78 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD7C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD80 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD84 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD88 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD8C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD90 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD94 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD98 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADD9C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDA0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDA4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDA8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDAC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDB0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDB4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDB8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDBC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDC0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDC4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDC8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDCC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDD0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDD4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDD8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDDC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDE0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDE4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDE8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDEC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDF0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDF4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDF8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADDFC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE00 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE04 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE08 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE0C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE10 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE14 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE18 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE1C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE20 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE24 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE28 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE2C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE30 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE34 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE38 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE3C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE40 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE44 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE48 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE4C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE50 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE54 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE58 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE5C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE60 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE64 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE68 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE6C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE70 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE74 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE78 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE7C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE80 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE84 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE88 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE8C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE90 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE94 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE98 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADE9C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEA0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEA4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEA8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEAC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEB0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEB4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEB8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEBC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEC0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEC4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEC8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADECC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADED0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADED4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADED8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEDC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEE0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEE4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEE8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEEC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEF0 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEF4 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEF8 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADEFC input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF00 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF04 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF08 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF0C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF10 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF14 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF18 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF1C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF20 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF24 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF28 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF2C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF30 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF34 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF38 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF3C input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF40 input table: the English keyboard replaces it in phase 7 (docs/status.md)
-e800ADF44 input table: the English keyboard replaces it in phase 7 (docs/status.md)
+e800ADBD8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBDC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBE0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBE4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBE8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBEC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBF0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBF4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBF8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADBFC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC00 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC04 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC08 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC0C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC10 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC14 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC18 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC1C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC20 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC24 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC28 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC2C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC30 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC34 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC38 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC3C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC40 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC44 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC48 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC4C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC50 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC54 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC58 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC5C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC60 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC64 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC68 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC6C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC70 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC74 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC78 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC7C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC80 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC84 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC88 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC8C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC90 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC94 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC98 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADC9C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCA0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCA4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCA8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCAC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCB0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCB4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCB8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCBC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCC0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCC4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCC8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCCC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCD0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCD4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCD8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCDC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCE0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCE4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCE8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCEC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCF0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCF4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCF8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADCFC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD00 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD04 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD08 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD0C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD10 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD14 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD18 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD1C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD20 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD24 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD28 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD2C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD30 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD34 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD38 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD3C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD40 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD44 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD48 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD4C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD50 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD54 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD58 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD5C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD60 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD64 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD68 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD6C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD70 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD74 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD78 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD7C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD80 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD84 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD88 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD8C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD90 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD94 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD98 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADD9C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDA0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDA4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDA8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDAC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDB0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDB4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDB8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDBC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDC0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDC4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDC8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDCC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDD0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDD4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDD8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDDC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDE0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDE4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDE8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDEC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDF0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDF4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDF8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADDFC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE00 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE04 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE08 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE0C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE10 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE14 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE18 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE1C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE20 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE24 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE28 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE2C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE30 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE34 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE38 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE3C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE40 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE44 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE48 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE4C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE50 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE54 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE58 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE5C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE60 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE64 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE68 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE6C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE70 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE74 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE78 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE7C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE80 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE84 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE88 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE8C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE90 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE94 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE98 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADE9C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEA0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEA4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEA8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEAC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEB0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEB4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEB8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEBC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEC0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEC4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEC8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADECC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADED0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADED4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADED8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEDC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEE0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEE4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEE8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEEC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEF0 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEF4 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEF8 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADEFC unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF00 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF04 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF08 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF0C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF10 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF14 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF18 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF1C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF20 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF24 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF28 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF2C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF30 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF34 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF38 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF3C unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF40 unreachable: tools/english.py repoints the key tables to the English keyboard
+e800ADF44 unreachable: tools/english.py repoints the key tables to the English keyboard
 e800ADF48 input table: numbers of the birthday picker in full-width digits
 e800ADF50 input table: numbers of the birthday picker in full-width digits
 e800ADF58 input table: numbers of the birthday picker in full-width digits

@@ -3,6 +3,8 @@
 Rows without English keep their Japanese, so a pilot or a half-finished script still builds.
 """
 import json
+import string
+import struct
 import subprocess
 
 import bdp
@@ -12,6 +14,7 @@ import layout
 import marker
 
 VWF = build.ROOT / "tools/vwf.asm"
+NAME = build.ROOT / "tools/name.asm"  # after vwf.asm: it reads the advance table
 BASE = 0x8000F800
 
 
@@ -35,9 +38,43 @@ def full_width(text):
     return out
 
 
+KEY_TABLE = 0x8006D128  # [page][block][row][column] pointers, 2 x 3 x 8 x 5
+DIGITS = "０１２３４５６７８９"
+
+
+def keyboard(exe, cursor):
+    """The name and birthday keys. Letters are one byte, with a 3 px space that centres them in the cell. Digits
+    stay the two-byte strings the birthday check compares; names refuse them. The arrow moves to the given name."""
+    def pointer(address):
+        return struct.unpack_from("<I", exe, address - BASE)[0]
+
+    def text(address):
+        start = address - BASE
+        return exe[start:exe.index(0, start)].decode("cp932")
+
+    original = [pointer(KEY_TABLE + 4 * i) for i in range(240)]
+    keys = {text(p): p for p in original}
+    for label in [" " + c for c in string.ascii_letters + "-'.!?&"] + ["→"]:
+        raw = label.encode("cp932") + b"\0"
+        exe[cursor - BASE:cursor - BASE + len(raw)] = raw
+        keys[label] = cursor
+        cursor += (len(raw) + 3) & ~3
+
+    def block(letters):
+        return [[" " + c for c in letters[i:i + 5]] for i in range(0, 26, 5)] + [["→"], []]
+
+    digits = [list(DIGITS[:5]), list(DIGITS[5:])]
+    symbols = [[" " + c for c in "-'.!?"], [" &"]] + [[]] * 4 + digits
+    pages = [[block(string.ascii_uppercase), block(string.ascii_lowercase), symbols],
+             [[[]] * 8, [[]] * 8, [[]] * 6 + digits]]
+    cells = [keys[label] for page in pages for part in page for row in part for label in (row + ["　"] * 5)[:5]]
+    struct.pack_into("<240I", exe, KEY_TABLE - BASE, *cells)
+    return cursor
+
+
 def patch_tree(tree, script=build.ROOT / "script"):
     path = tree / "SLPS_003.93"
-    for asm in (marker.ASM, VWF):
+    for asm in (marker.ASM, VWF, NAME):
         subprocess.run([marker.ARMIPS, asm, "-erroronwarning"], cwd=tree, check=True)
     exe = bytearray(path.read_bytes())
     layout.justify(exe, BASE)
@@ -47,6 +84,9 @@ def patch_tree(tree, script=build.ROOT / "script"):
             text = full_width(r["en"]) if r["box"] == "card_title" else r["en"].replace("/", "\x7f")
             cursor = marker.relocate(exe, r, text.encode("cp932"), cursor)
             done += 1
+    cursor = keyboard(exe, cursor)
+    if cursor > marker.LIMIT:
+        raise ValueError(f"relocated strings pass {marker.LIMIT:#x}")
     path.write_bytes(exe)
     print(f"EXE: {done} strings, relocated {cursor - marker.POOL} bytes")
     gfx.patch_tree(tree)
