@@ -10,7 +10,7 @@ width, glossary spellings, speaker labels and brackets: judge translation qualit
 
 ## How the text works
 - `{x00}` is the player's surname. `{x00}: (..)` is his thought. `{k}{n}` starts a page, `{n}` a diary paragraph.
-- Lines after a choice are alternatives, one per option, not a sequence. Diary entries come in versions, from cool to warm.
+- Lines after a choice are alternatives, one per option, not a sequence. Diary entries come in versions, the warmest first.
   Each `reply` is the player's own line in the diary, each `response` the heroine's answer to it.
 - Room: a dialogue page holds about 135 letters (more pages are allowed), a choice or reply one line of about 52 letters, a
   diary entry about 250 letters, a response about 80 letters. Your suggestions must fit too. Plain ASCII only.

@@ -5907,7 +5907,7 @@
  {
   "id": "m3_0516",
   "jp": "「僕は演劇をしてる羽田さんが好きだな」",
-  "en": "\"I like the Haneda-san who does theater.\"",
+  "en": "\"I like you best onstage, Haneda-san.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -6688,7 +6688,7 @@
  {
   "id": "m3_0587",
   "jp": "「僕で良ければ相談に乗るよ」",
-  "en": "\"If I'll do, I'm happy to listen.\"",
+  "en": "\"If you want my advice, I'm happy to help.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -6897,7 +6897,7 @@
  {
   "id": "m3_0606",
   "jp": "{x00}「羽田さん！{k}{n}{x00}（言い終えると、羽田さんは帰って{n}　　　　　しまった。",
-  "en": "{x00}: Haneda-san!{k}{n}{x00}: (She said her piece, and then Haneda-san was gone, headed for home.)",
+  "en": "{x00}: Haneda-san!{k}{n}{x00}: (With that, Haneda-san left for home.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7590,7 +7590,7 @@
  {
   "id": "m3_0669",
   "jp": "羽田「いままで、楽しかった・・・。{n}　　　さようなら・・・。",
-  "en": "Haneda: It was fun, all this time... Goodbye...",
+  "en": "Haneda: I was so happy spending time with you... Goodbye...",
   "max": null,
   "box": "dialogue",
   "status": "done",

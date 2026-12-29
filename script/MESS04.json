@@ -12914,7 +12914,7 @@
  {
   "id": "m4_1153",
   "jp": "　行けたら、じゃな{n}くて来なさい。{n}　これは先生の命令{n}よ！",
-  "en": "Not \"if you can.\" Come.{n}That's an order from your teacher!",
+  "en": "No \"if I can,\" young man. Be there.{n}That's an order from your teacher!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14729,7 +14729,7 @@
  {
   "id": "m4_1318",
   "jp": "期末テストっていつでしたっけ。",
-  "en": "When were final exams again?",
+  "en": "When are final exams again?",
   "max": null,
   "box": "reply",
   "status": "done",

@@ -87,5 +87,5 @@ Only 11 distinct 4-byte signatures exist across every BDP entry on the disc:
 - `12 00 00 00` (1 compressed entry, `SIG.BDP[2]`): PS1 **PXL** standalone 8bpp 256×256 pixel image (pairs with `SIG.BDP[1]` for the Nexus Interact boot logo).
 - `21 03 00 40` / `21 03 01 00` / `21 03 01 40` (199 entries total): Sprite/animation layout descriptors (header `0x0321`, flags, frame counts, and per-sprite `(u, v, x, y, clut, tpage, w, h)` records referencing the accompanying TIM). Verified zero text inside all 199 entries.
 - `40 4D 45 53` (`@MES`, 4 entries): `EVENT/MESS01.BDP`–`MESS04.BDP` plain-text Shift-JIS message banks.
-- `40 08 00 00` (4 entries): `EVENT/EVENT1.BDP`–`EVENT4.BDP` binary event scripts (528-entry `u32` offset table of `0x840` bytes followed by event command records referencing `MESS` line IDs, BG/GIRL IDs, and flags). Verified zero embedded text.
+- `40 08 00 00` (4 entries): `EVENT/EVENT1.BDP`–`EVENT4.BDP` binary event scripts (484-entry `u32` offset table of `0x790` bytes followed by event command records referencing `MESS` line IDs, BG/GIRL IDs, and flags). Verified zero embedded text.
 - `70 42 41 56` (`pBAV`, 5 entries), `70 51 45 53` (`pQES`, 7 raw + 15 compressed), `00 00 00 00` (5 VB banks in `SND/`): PS1 SPU audio banks and sequences.

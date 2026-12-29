@@ -10,13 +10,18 @@ no git, no subagents, no commands. Everything you need is in this prompt. Your f
 
 ## How the text works
 - `{x00}` is the player's surname. `{x00}: (..)` is his thought. `{k}{n}` starts a page, `{n}` a diary paragraph.
-- `-- ... --` lines are headings, taken from the game's event data. `-- option 2 of 4 .. --` opens a branch: that option,
-  then what only it leads to, up to the next heading of its kind. Branches are alternatives, not a sequence. A line that
-  several options lead to is repeated in each branch: it must fit all of them. `-- whichever option was picked --`: the
-  branches have met again. `one of these N versions`: the player sees one, by her mood or his stats.
-- A diary entry comes in versions, from cool to warm. Each `reply` is a possible answer of the player to any of them, and the
+- `-- ... --` lines are headings, read from the game's event data. `-- event .. --` starts a scene of its own, not a sequel
+  to the one above. Several can be versions of one occasion (another heroine, another mood), of which the player sees one.
+- `-- option 2 of 4 .. --` opens a branch: that option, then what it leads to, up to the next option or
+  `-- whichever option was picked --`, where the branches meet again. Branches are alternatives, not a sequence. A line that
+  several options lead to is repeated in each: it must fit all of them. A last option with nothing under it ends the event.
+- `-- one of these, never two --` to `-- end of these --`: alternatives, each under what makes the game show it (her affection,
+  his academics, chance). They don't follow each other. The same condition holds through the whole event, so follow each level
+  from one such group to the next: "academics under 20" goes with "academics under 40", never with "academics 70 or more".
+  Two chance groups are two throws. `nothing is shown`: at that level the scene goes straight on.
+- `in the data, but the game never picks it`, `lines no event uses`: leftovers. Judge their wording, not their place.
+- A diary entry comes in versions, the warmest first. Each `reply` is a possible answer of the player to any of them, and the
   `response` right under it is the heroine's answer to that reply.
-- Four heroines' versions of one school event can follow each other without headings: the player sees one.
 - The same words often recur at several places. Judge each where it stands: a repeat may need other English there.
 - Room: a dialogue page holds about 135 letters (more pages are allowed), a choice or reply one line of about 52 letters, a
   diary entry about 250 letters, a response about 80 letters. Your suggestions must fit too. Plain ASCII only.

@@ -1,7 +1,9 @@
 """This game's script rules for batches.py: Japanese joined into sentences, copies, speaker labels, story order."""
 import re
+from collections import Counter
 
 import layout
+from branches import MEASURES
 
 # Speaker labels drawn inside the text, `神谷「..` -> `Kamiya: ..`
 LABELS = {
@@ -98,44 +100,97 @@ def twins(docs):
     return {k: out.get(v, v) for k, v in out.items()}
 
 
-def told(rows, every, options):
-    """A chapter as the player meets it: its entries, and heading strings between them. Each option of a choice comes
-    with the lines only it leads to (options: branches.read()); a line that several options lead to is repeated under
-    each. Repeated lines are never left out: the same words can answer something else here."""
-    out, done, last = [], set(), None
+def told(rows, every, events):
+    """A chapter as the player meets it: its entries, and heading strings between them. Each event (branches.read())
+    stands whole at the first line that is its own, so a line several events or options use is written again in each:
+    the same words can answer something else there. A slot the game never picks shows its line only if no event picks
+    that line anywhere. Lines no event has stay where the bank has them."""
+    at, has = {}, Counter()
+    picked = {m for event in events for r in event for slots in r.options.values() for m, why in picks(r, slots) if why}
+    events = [[r._replace(options={n: tuple(every[m].get("dup") or m if m and (why or m not in picked) else ""
+                                            for m, why in picks(r, slots)) for n, slots in r.options.items()})
+               for r in event] for event in events]
+    whole = {}  # the same event in several routes, or the start of a longer one, is told once
+    for event in sorted(events, key=len, reverse=True):
+        if every[next(iter(event[0].options.values()))[0]]["box"] == "reply":
+            continue  # each route has its first replies once more, without the diary day around them
+        same = [repr((r.kind, r.measure, r.options)) for r in event]
+        if tuple(same) not in whole:
+            whole |= {tuple(same[:n]): None for n in range(1, len(same))}
+            whole[tuple(same)] = event
+    events = sorted((e for e in whole.values() if e), key=lambda e: (e[0].event[:2], e[0].offset))
+    lines = [sorted({m for r in event for slots in r.options.values() for m in slots if m}) for event in events]
+    for ids in lines:
+        has.update(ids)
+    for event, ids in zip(events, lines):
+        at.setdefault(next((m for m in ids if has[m] == 1), ids[0]), []).append(event)
+    out, loose = [], False
     for e in rows:
-        key, box = e["id"], e.get("box")
         if e["status"] == "data":
             if label := re.search(r"/\*(.+?)\*/", e["jp"]):
-                out.append(f"event {label[1]}")
-            last = None
-            continue
-        if key in done:
-            continue
-        if key in options:
-            group = [k for k, (first, _) in options.items() if first == options[key][0]]
-            for n, option in enumerate(group, 1):
-                reply = every[option]["box"] == "reply"
-                out.append(f"{'reply' if reply else 'option'} {n} of {len(group)}" + (
-                    " and her response" if reply else ", then what only it leads to" if options[option][1] else ""))
-                out.append(every[option])
-                done.add(option)
-                for node in options[option][1]:
-                    if len(node) > 1:
-                        out.append(f"option {n}: the player sees one of these {len(node)} versions")
-                    out += [every[k] for k in node]
-                    if len(node) > 1:
-                        out.append(f"option {n}, end of the versions")
-                    done.update(node)
-            last = "choice"
-            continue
-        if last == "choice":
-            out.append("whichever option was picked")
-        if box == "diary" and last != "diary":
-            out.append("diary entry: the player sees one of these versions")
-        out.append(e)
-        last = box
+                out.append(f"the bank's label: {label[1]}")
+        elif e["id"] in has:
+            for event in at.get(e["id"], []):
+                out += scene(event, every)
+                loose = False
+        else:
+            if not loose and e["id"][0] == "m":
+                out.append("lines no event uses, in the order of the bank")
+            out.append(e)
+            loose = True
     return out
+
+
+def scene(event, every):
+    """One event record by record. What every option of a choice leads to alike, once the options have met again, stands
+    after them; everything before that stands under each option."""
+    out, at = [f"event {event[0].event}"], 0
+    while at < len(event):
+        record = event[at]
+        at += 1
+        if record.kind != "choice":
+            out += versions(record, 0, every)
+            continue
+        end = next((i for i in range(at, len(event)) if event[i].kind == "choice"), len(event))
+        met = end
+        while met > at and len(set(event[met - 1].options.values())) == 1:
+            met -= 1
+        for n, (option, (key,)) in enumerate(record.options.items(), 1):
+            only = [x for r in event[at:met] for x in versions(r, option, every)]
+            reply = every[key]["box"] == "reply"
+            out += [f"{'reply' if reply else 'option'} {n} of {len(record.options)}" + (
+                " and her response" if reply else ", then what it leads to" if only else ""), every[key], *only]
+        if met < len(event):
+            out.append("whichever option was picked")
+        first = next(iter(record.options))
+        out += [x for r in event[met:end] for x in versions(r, first, every)]
+        at = end
+    return out
+
+
+def picks(record, slots):
+    """[(message, what makes the game pick it, None for never)] of one option of a record."""
+    when = MEASURES[record.measure] if record.kind == "line" else ("always",)
+    return [(m, when[n] if n < len(when) else None) for n, m in enumerate(slots)]
+
+
+def versions(record, option, every):
+    """The entry of a line record after that option; with several, each under what makes the player see it."""
+    by = {}
+    for key, why in picks(record, record.options[option]):
+        if why or key:
+            by.setdefault(key, []).append(why)
+    if len(by) == 1:
+        return [every[key] for key in by if key]
+    out, levels = ["one of these, never two"], sum(map(bool, MEASURES[record.measure]))
+    for key, reasons in sorted(by.items(), key=lambda item: not any(item[1])):  # what the game never picks comes last
+        reasons = [why for why in reasons if why]
+        said = " or ".join([*reasons[:1], *(why.removeprefix(why.split()[0] + " ") for why in reasons[1:])])
+        out.append(("always" if len(reasons) == levels else said or "in the data, but the game never picks it")
+                   + ("" if key else ": nothing is shown"))
+        if key:
+            out.append(every[key])
+    return [*out, "end of these"]
 
 
 def ranges(spec):

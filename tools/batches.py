@@ -524,12 +524,12 @@ def pairs(names, out, lang2=None):
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written, every, options = set(), set(), index(), branches.read()
+    placed, written, every, events = set(), set(), index(), branches.read()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows, count = [], 0
-        for e in scriptfmt.told(entries, every, options):
+        for e in scriptfmt.told(entries, every, events):
             if isinstance(e, str):
                 rows.append(f"-- {e} --\n")
             elif e.get("jp"):
