@@ -8,6 +8,22 @@
 
 .definelabel advance_table, 0x80093200     ; written by tools/layout.py, see vwf.asm
 
+; Save and load slots: the original puts the names side by side, 50 px apart, too close for eight letters (56 px)
+; each. Stack them instead: the given name keeps the original row, above the panel's rule, and the surname goes on
+; the row over it. Words 0 and 1 of the three 7-word rows at 8006CE6C (x) and 8006CEC0 (y).
+.org 0x8006CE6C             ; 6 px right of the original: the portrait reaches into the upper row
+    .word 96, 96
+.org 0x8006CE88
+    .word 65, 65
+.org 0x8006CEA4
+    .word 96, 96
+.org 0x8006CEC0
+    .word 60, 75
+.org 0x8006CEDC
+    .word 116, 131
+.org 0x8006CEF8
+    .word 172, 187
+
 .org 0x80028D40
     ori v0, zero, 1         ; first entry: the cursor is in the given name, after the default
 .org 0x80029378

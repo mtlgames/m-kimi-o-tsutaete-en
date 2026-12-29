@@ -52,7 +52,7 @@ def problems(entry, en):
     """Everything the shared checks don't know: box fit, labels, thoughts, quoted choices, the player's name."""
     box, out = entry.get("box"), []
     jp = clean(entry["jp"], box)
-    out += layout.problems(en, box)
+    out += layout.row_problems(entry, en)
     if "{K}" in en or re.search(r"\{k\}(?!\{n\}|$)", en):
         out.append("write a page break as {k}{n}")
     if entry["jp"].endswith("{k}") != en.endswith("{k}"):

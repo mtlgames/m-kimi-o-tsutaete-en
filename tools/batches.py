@@ -166,7 +166,7 @@ def width(line, entry):
 
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    return scriptfmt.problems(entry, en) if entry.get("jp") else layout.problems(en, entry.get("box"))
+    return scriptfmt.problems(entry, en) if entry.get("jp") else layout.problems(en, entry.get("box") or "dialogue")
 
 
 def story(synopsis):

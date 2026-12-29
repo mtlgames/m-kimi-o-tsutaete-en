@@ -89,7 +89,5 @@ vwf_miss:
     lh v0, 0x3C(s0)
 .endarea
 
-.org 0x80093200
-advance_table:
-    .fill 0x80, 6
+.definelabel advance_table, 0x80093200     ; 128 bytes, written by layout.justify()
 .close

@@ -3,6 +3,7 @@ import json
 import re
 import unicodedata
 
+import layout
 from build import ROOT
 from marker import INTERNAL, QA
 
@@ -57,6 +58,37 @@ def check_fit(key, group, text, limit):
                 maximum = 17  # avatar hair at x138
             if cells(line) > maximum:
                 raise ValueError(f"{key} exceeds {maximum} cells: {line!r}")
+
+
+def export_english(folder):
+    """(text TSV, boxes TSV) in folder for boxes.py: every shipped English string under the box it is drawn in, as
+    drawn. The widths are proportional pixels, so layout's limits own them (wrap "px") and boxes.py checks that each
+    group has a measured box and shot. ValueError on a string that does not fit or a group with no box."""
+    out, bad = [], []
+    for path in sorted((ROOT / "script").glob("*.json")):
+        for row in json.loads(path.read_text(encoding="utf8")):
+            if not row["en"]:
+                continue
+            group = layout.field(row)
+            bad += [f"{row['id']} ({group}): {p}" for p in layout.row_problems(row, row["en"])]
+            if group == "card_title":  # the console's card manager draws it, not a game box
+                continue
+            en = row["en"]
+            if group in layout.BOXES and group not in layout.INPUTS:
+                en = "\n".join(line for page in layout.wrap(layout.expand(row, en), group) for line in page)
+            en = en.replace("{x00}", "M" * layout.NAME_MAX).replace("{k}", "").replace("{tab}", "")
+            jp = rendered(row["jp"], group)
+            if group == "reply":  # diary replies are picked in the four-way choice box
+                group = "choice4"
+            out.append("\t".join([row["id"], group,*(s.replace("\f", "\n").replace("\n", r"\n") for s in (jp, en))]))
+    if bad:
+        raise ValueError(f"{len(bad)} strings do not fit: " + "; ".join(bad[:8]))
+    text, boxes = folder / "en_text.tsv", folder / "en_boxes.tsv"
+    text.write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
+    measured = [line.split("\t") for line in BOXES.read_text(encoding="utf8").splitlines() if not line.startswith("#")]
+    boxes.write_text("".join("\t".join([g, "px", limit, shot, note]) + "\n" for g, _, limit, shot, note in measured),
+                     encoding="utf8", newline="\n")
+    return text, boxes
 
 
 def export():

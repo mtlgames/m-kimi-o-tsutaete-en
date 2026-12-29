@@ -21,12 +21,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Name entry (`tools/name.asm`, `docs/re/engine.md`): one-byte keys, 8 letters per name, `→` moves to the given name. Driven in the emulator from a cold boot: typing, deleting, the ninth letter, empty-name refusal, birthday and blood type. Lines are wrapped for a surname of eight 7 px letters.
     - All 25 capped batch reports run again (51 fixes, 331 new notes), every polish note applied or declined with a reason, and every chapter read again by codex until it passed. Minor findings of the last passes are listed in `docs/polish.md` with their decision; none was run through a further round.
     - All 37 debug scenes, the two edited saves included, boot on the English disc (`work/qa/en_all`).
+    - Outside review of phase 7 (2026-12-30), 4 Important findings, all fixed: eight-letter names overlapped on save and load (now stacked, seen with `MMMMMMMM`/`WWWWWWWW` on both screens, `work/qa/names`); the disc check passed with translations and pointers missing (`check_build.py` now reads every message, pointer, key, redraw and sprite list back against pinned counts); the fit check skipped prompts, defaults and fixed fields (`layout.row_problems`, plus the English export through `boxes.py`); writes and hooks had no ledger (`romdiff.py --writes`, `tools/exe_sites.tsv`, incoming-branch scan; the slash hook no longer breaks the branch at 8003061C). The 2 Minor findings are open, below.
 - **Next:** phase 8.
+  - Minor, phase 7 review: add the built-text Japanese scan (`jp_left.py --sjis`, and `--kanji-runs --min 2`, on EXE targets and decoded banks) to the check, with each non-display hit explained. The reviewer found kept strings such as `m1_1375` and `m4_0488`, labelled comments.
+  - Minor, phase 7 review: the `diary_read` warp pairs `m1_1002` with `m1_1003`, a data label (`/*Ｒ０１*/`), which is the stray `R 0 1 *` on the shot. Use a real entry and response in `tools/debug/warp.lua` and recapture before visual QA.
   - Visual QA tour and verdicts (`work/qa/manifest.tsv`), agent playtest later at phase 9. Cold boot every time.
-  - Stress saves with 8-letter names (`MMMMMMMM`) in dialogue, profile, diary, save and load screens: the name was only checked in the entry screen.
+  - Stress saves with 8-letter names (`MMMMMMMM`) in dialogue, profile and diary screens (entry, save and load are checked).
   - `textcover.py` needs tours that reach the strings; long credits and heap use are only covered by one credits warp.
-  - Seen in `work/qa/en_all/diary_read.png`: `R 0 1 *` under a diary entry. Replay on the original disc; it may be the warp showing a label row.
-  - A Japanese save's two-byte name on the English disc is read from the code only, not tried.
+  - A Japanese save's two-byte name shows correctly on the English load screen (`work/saves/base.mcd`); not tried in dialogue.
 - **Open bugs:** none known.
 - **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
   - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.

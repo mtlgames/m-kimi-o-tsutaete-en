@@ -1,0 +1,35 @@
+# Every place the .asm patches write inside the original code and data: address, the original bytes there, file.
+# Font glyphs and the hook bodies in unused font space (80093000..80093FFF) are not listed. tools/check_build.py
+# fails when a patch writes anywhere else, or when the original does not hold these bytes: add a new hook here.
+800180FC	2c000634	english.asm
+8001C9BC	0000029201001026000022a201003126	english.asm
+8001CB20	0000029201001026000022a201003126	english.asm
+8001EAEC	30000234	english.asm
+80022FC0	2c000634	english.asm
+800259A8	01007124	english.asm
+800259C8	0000029201001026	english.asm
+800290FC	2c000634	english.asm
+80030638	ffffa330	english.asm
+800684E8	c8000000c8000000c8000000c8000000c8000000c8000000c8000000	english.asm
+800ADAB0	252d38	english.asm
+80017258	46c1000c	vwf.asm
+8001C824	2330c200	vwf.asm
+80024CE8	c8000634	vwf.asm
+80024FF0	38002526	vwf.asm
+80025020	50002526	vwf.asm
+800306D8	3a000486	vwf.asm
+8003082C	060063903a000286	vwf.asm
+80030978	18000396	vwf.asm
+8006854C	4f000000	vwf.asm
+800ADBCC	0900	vwf.asm
+80028D40	08000234	name.asm
+80029378	a807958f0d80103c	name.asm
+80029530	0000048e0b80053c	name.asm
+800296E0	ffffb5260600a106	name.asm
+8002A31C	21280000000082900000000010004010	name.asm
+8006CE6C	5a0000008c000000	name.asm
+8006CE88	3b0000006d000000	name.asm
+8006CEA4	5a0000008b000000	name.asm
+8006CEC0	4b0000004b000000	name.asm
+8006CEDC	8300000083000000	name.asm
+8006CEF8	bb000000bb000000	name.asm

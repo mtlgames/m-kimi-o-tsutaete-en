@@ -7,6 +7,7 @@ bitmap to the left edge of its cell and returns the advance table, which must eq
 Script text holds paragraphs: {k}{n} starts a new page, {n} forces a line break, everything else wraps here.
 """
 import re
+import string
 import sys
 
 FONT = 0x8006DE24  # 11 bytes per glyph, '!' first
@@ -32,6 +33,72 @@ BOXES = {
     "error": ([236], 1, False), "date": ([90], 1, False),
     "name_prompt": ([108], 1, False), "birthday_prompt": ([108], 1, False), "blood_prompt": ([108], 1, False),
 }
+
+
+NAME_MAX = 8  # letters per name field, tools/name.asm
+NAME_LETTERS = set(string.ascii_letters + "-'.!?&")  # what the keyboard types
+TITLE_MAX = 31  # full-width characters: the card manager's title field holds 63 bytes and the end byte
+SLOT_BYTES = 9  # the empty-slot strings are copied as ten bytes each, end byte included
+EMPTY_SLOT = ("e8001288C", "e80012898")
+PROMPTS = {"e80012D08": "name_prompt", "e80012DA0": "name_prompt", "e80012D34": "birthday_prompt",
+           "e80012D78": "birthday_prompt", "e80012D5C": "blood_prompt"}
+# The input fields drawn as underscores after a prompt, as (x in the string, width). The typed text goes there at a
+# fixed place, so a prompt may be worded freely only up to the first field. 2 px of play.
+INPUTS = {"name_prompt": [(114, 66), (192, 66)], "birthday_prompt": [(113, 12), (131, 12), (167, 12), (185, 12)],
+          "blood_prompt": [(114, 12)]}
+# Widest value of each printf conversion, by row: message ids are signed halfwords; date is month, day, weekday.
+ARGUMENTS = {"e80011EB8": ("32767", "32767"), "e80012CB8": ("12", "31", "Wed")}
+CONVERSION = re.compile(r"%[-+ 0#]*\d*[ds]")
+
+
+def field(row):
+    """The measured box a script row is drawn in. The extractor's box name is not one for every row."""
+    key, box = row.get("id"), row.get("box")
+    if key in EMPTY_SLOT:
+        return "empty_slot"
+    if box == "prompt":
+        return PROMPTS.get(key, box)
+    if box == "weekday" and row.get("ptr", [""])[0].startswith("8006D"):
+        return "diary_weekday"
+    return box
+
+
+def expand(row, text):
+    """The text with its printf arguments at their widest; ValueError when a conversion has none."""
+    values = iter(ARGUMENTS.get(row.get("id"), ()))
+    try:
+        out = CONVERSION.sub(lambda _: next(values), text)
+    except (StopIteration, RuntimeError):
+        raise ValueError(f"a printf conversion without a known widest value: {text!r}") from None
+    if next(values, None) is not None:
+        raise ValueError(f"a printf conversion is missing: {text!r}")
+    return out
+
+
+def row_problems(row, en):
+    """What doesn't fit the field this row is drawn in: pixels as expanded, byte limits, input templates."""
+    box = field(row)
+    if box == "card_title":  # drawn by the console's card manager, not the game
+        return [f"save title is {len(en)} characters, limit {TITLE_MAX}"] if len(en) > TITLE_MAX else []
+    if box == "default_name":
+        if len(en) > NAME_MAX or set(en) - NAME_LETTERS:
+            return [f"a default name is up to {NAME_MAX} keyboard letters: {en!r}"]
+        return []
+    try:
+        shown = expand(row, en)
+    except ValueError as e:
+        return [str(e)]
+    if box in INPUTS:
+        first = shown.find("_")
+        fields = [(px(shown[:m.start()]), px(m[0])) for m in re.finditer("_+", shown)]
+        if (len(fields) != len(INPUTS[box]) or set(shown[first:]) - set("_ /")
+                or any(abs(x - a) > 2 or w != b for (x, w), (a, b) in zip(fields, INPUTS[box]))):
+            return [f"{box} input fields are {fields} (x, width), the screen has {INPUTS[box]}"]
+        return problems(shown[:first].rstrip(), box)
+    out = problems(shown, box)
+    if box == "empty_slot" and len(en.encode("cp932")) > SLOT_BYTES:
+        out.append(f"empty-slot string is over {SLOT_BYTES} bytes: {en!r}")
+    return out
 
 
 def advance(char):
@@ -76,7 +143,7 @@ def wrap(text, box):
 def problems(text, box):
     """What doesn't fit, in words a translator can act on."""
     if box not in BOXES:
-        return []
+        return [f"no measured box {box!r}"]
     _, rows, paged = BOXES[box]
     pages, out = wrap(text, box), []
     if len(pages) > 1 and not paged:

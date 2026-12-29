@@ -17,9 +17,11 @@
 ; Double dialogue to 15x8 glyph slots, below the separate choice region.
 .org 0x8001EAEC
     ori v0, zero, 96
-; 4 choices x 40 or 3 dialogue lines x 40, independent of texture size.
+; 4 choices x 40 or 3 dialogue lines x 40, independent of texture size. vwf.asm sets its own for more letters.
+.ifndef PROPORTIONAL
 .org 0x8001C824
     ori a2, zero, 160
+.endif
 ; Three card lines, job details including weekend note, entry prompt.
 .org 0x80022FC0
     ori a2, zero, 72
@@ -28,8 +30,10 @@
 .org 0x800290FC
     ori a2, zero, 64
 ; Two diary leaves, each 8 x 18, plus the date.
+.ifndef PROPORTIONAL
 .org 0x80024CE8
     ori a2, zero, 320
+.endif
 ; Diary splits at an existing BYTE limit. Count one byte per iteration.
 .org 0x800259A8
     move s1, v1
@@ -37,10 +41,10 @@
     j 0x800259E0
     nop
 
-; Literal slash uses DEL on disc so it never starts a command or macro.
+; Literal slash uses DEL on disc so it never starts a command or macro. Only this word is replaced: the delay slot
+; stays `ori v0, zero, 0x2F`, which the branch at 8003061C lands on. literal_slash does the replaced andi itself.
 .org 0x80030638
     j literal_slash
-    andi v1, a1, 0xFFFF
 
 ; Don't space-pad a variable length surname.
 .org 0x800ADAB0
@@ -80,6 +84,7 @@ copied:
     jr ra
     nop
 literal_slash:
+    andi v1, a1, 0xFFFF
     ori v0, zero, 0x7F
     bne v1, v0, normal
     ori v0, zero, 0x2F

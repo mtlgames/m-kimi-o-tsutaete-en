@@ -13,7 +13,7 @@ weekend	none	16	work/qa/marker/weekend_job/final.png	x205 y140, third line of jo
 gift	none	16	work/qa/marker/shop_items/final.png	x205 y120. Item detail.
 price	none	7	work/qa/marker/shop_items/final.png	x205 y135, before price digits.
 card	px	132	work/qa/marker/load_menu/final.png	x88 y87/103/118, 22 letters on each line.
-empty_slot	none	8	work/qa/marker/save_test/f004200.png	x90 and x140, fixed ten-byte copies, eight letters each.
+empty_slot	none	8	work/qa/marker/save_test/f004200.png	x90 and x140, fixed ten-byte copies, eight letters each. The English build stacks the two (docs/re/engine.md).
 credits	px	264	work/qa/marker/credits/final.png	x16, 44 cells including indentation, 16px line spacing.
 error	px	240	work/qa/marker/error/m1_9999_p1.png	Undefined message via ordinary dialogue. Preserve two decimal arguments.
 date	none	15	work/qa/marker/diary_stress/final.png	x56..145, y46, includes weekday and digits.

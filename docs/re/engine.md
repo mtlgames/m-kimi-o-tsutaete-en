@@ -12,6 +12,9 @@ Run `python -X utf8 tools/check_marker.py`. On a clean checkout this builds with
 * `/` starts an engine command in the EXE's strings too, so `english.py` stores a literal slash there as 7F.
 * The save title (`card_title`) goes to the console's own card manager, which has no half-width letters: full-width Shift-JIS, 32 characters at most.
 * Name entry (`tools/name.asm`, `english.keyboard`). One loop (800291FC) serves the name (mode 0) and the birthday (mode 1); blood type has its own. The 240 key pointers at 8006D128 are [page][block][row][column], 2 x 3 x 8 x 5. Letter keys are a space (it centres the letter) and one byte; digits stay the two-byte strings the birthday check compares, and names refuse them. In name mode the cursor variable (s5, saved at gp+7A8) is the field, not a cell: each field takes 8 letters, a ninth carries into the given name, `→` moves there early, Delete steps back into the surname. `script/keep_jp.txt` lists every string without English and why.
+* Save and load slots (0x80022638 draws both). Text positions are two tables of 3 x 7 words, x at 8006CE6C and y at 8006CEC0: surname, given name, money, month, day, hour, minute. Eight-letter names (56 px) overlapped side by side, so `name.asm` puts the surname on the row above the given name (x96, middle slot 65). The panel's rule is at y88 in the first slot: text on a lower row is crossed by it. Empty slots draw through the same two positions and read "Empty / Slot". A card written by the Japanese game keeps its Japanese strings.
+* Hooks: `tools/exe_sites.tsv` lists every original site the patches write. 80030638 is one word only, because the branch at 8003061C lands on its delay slot.
+* Fit (`layout.field`, `layout.row_problems`): each row is checked in the box it is drawn in, with printf arguments at their widest, the prompts' input fields in their fixed places, and byte limits for fixed fields. An unknown box fails.
 
 ## Rendering (measured on the marker build)
 
