@@ -1,0 +1,46 @@
+"""Build a single BIN/CUE from the supported five-track PS1 dump."""
+import subprocess
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import check_rom
+
+ROOT = Path(__file__).resolve().parents[1]
+ISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
+DISC = "m [emu] - Kimi o Tsutaete (Japan)"
+CUE = ROOT / "rom" / f"{DISC}.cue"
+OUTPUT = ROOT / "build/m_kimi_o_tsutaete_en.cue"
+
+
+def run_iso(tool: str, cwd: Path, *args):
+    exe = ISO / f"{tool}.exe"
+    if not exe.is_file():
+        raise FileNotFoundError(f"Missing {exe}. Run python -X utf8 tools/skill.py fetch_emu.py mkpsxiso")
+    result = subprocess.run([exe, *args], cwd=cwd, stdin=subprocess.DEVNULL,
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if result.returncode:
+        raise RuntimeError(f"{tool} failed ({result.returncode})\n{result.stdout[-2000:].decode(errors='replace')}")
+
+
+def unpack(stage: Path):
+    check_rom.check()
+    # dumpsxiso records -x verbatim. Keep the XML portable with its tree.
+    run_iso("dumpsxiso", stage, "-x", "tree", "-s", "layout.xml", CUE)
+
+
+def repack(stage: Path, cue: Path):
+    cue.parent.mkdir(parents=True, exist_ok=True)
+    run_iso("mkpsxiso", stage, "-y", "-o", cue.with_suffix(".bin").resolve(),
+            "-c", cue.resolve(), "layout.xml")
+
+
+def main():
+    with TemporaryDirectory() as tmp:
+        stage = Path(tmp)
+        unpack(stage)
+        repack(stage, OUTPUT)
+    print(f"Built {OUTPUT} (original Japanese, identity build)")
+
+
+if __name__ == "__main__":
+    main()

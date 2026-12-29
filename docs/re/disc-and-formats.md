@@ -45,10 +45,10 @@ Offset  Size  Type   Field
 0x08    4     u32    Table size in bytes = 8 + count * 8  (data_start = 8 + table_size = 16 + count * 8)
 0x0C    4     u32    Entry count (N)
 0x10    8*N   entry  N entries of (offset_from_data_start: u32, size: u32)
-data_start..  bytes  Concatenated entry payloads, zero-padded at EOF (0–3 bytes) to a 4-byte boundary.
+data_start..  bytes  Each payload is followed by 0–3 zero bytes to align the next entry or EOF to 4 bytes.
 ```
 
-- **Verification:** Recomputed `w1` across all 393 `.BDP` files: **0 mismatches**. Trailing padding across all 393 files is exclusively 0–3 bytes of `0x00`.
+- **Verification:** `tools/bdp.py` rebuilds the offsets, padding and checksum of all 393 archives byte for byte. Of 660 entries, 49 follow an inter-entry gap of 1–3 zero bytes. Each size excludes the padding.
 - **Dynamic loading (`0x8002CE0C` -> `0x8002D46C`):** Files are looked up via `CdSearchFile`, dynamically `malloc`'d to their sector-rounded size on the PS1 heap, read from CD, and opened with `bdp_open` (`0x8002CCC0`). No hardcoded BDP file sizes restrict `MESS01-04.BDP` growth beyond available heap RAM.
 
 ## `0xF1` LZ Compression (verified on 313/313 blocks + EXE `0x80037DA4` / `0x80037E2C`)
@@ -76,6 +76,7 @@ Loop while `len(out) < out_sz`:
      - Copy `min(length, out_sz - len(out))` bytes one at a time from `out[len(out) - dist]` (overlapping RLE supported).
 
 - **Verification:** Tested against all 313 `0xF1` entries across the entire disc: **313/313 decompressed with 0 errors and 0 trailing input bytes**.
+- **Repacking:** `bdp.unpack` and `bdp.pack` work on stored entries. Only call `bdp.compress` on edited F1 payloads. The encoder searches up to the largest observed distance (16,639 bytes) and uses greedy matches. The disc sometimes uses shorter matches or different distances. `tests/test_identity.py` checks that recompression preserves every decoded payload.
 - **Contents of all 313 compressed entries:** 297× PS1 TIM (`0x00000010`), 15× PS1 SEQ (`pQES`), 1× PS1 PXL (`0x00000012` in `SIG.BDP[2]`). **Zero compressed text exists on the disc.**
 
 ## Inner BDP Payload Types (verified across all 393 BDPs)

@@ -36,17 +36,19 @@ Known issues: see [Issues](../../issues).
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched disc
+## Build the disc
 
-Needs Python 3.12+ and your own dump of the Japanese game (5 tracks; only Track 1, the data track, is patched).
+The current build reproduces the original Japanese game. It combines all five tracks into one BIN with a CUE sheet.
+Use Windows x64, Python 3.12+ and your own five-track dump. Install pytest to run the checks.
 
 ```sh
 git clone https://github.com/mtlgames/m-kimi-o-tsutaete-en
 cd m-kimi-o-tsutaete-en
 # copy your dump (.cue and all five .bin files) to rom/
 #   Track 1: 189768768 bytes, SHA-1 4fed0821240bc656ecce6977da5135cf21098ee2 (the build refuses any other dump, see rom.sha1)
+# Unzip mkpsxiso v2.30 win64 into tools/mkpsxiso/mkpsxiso-2.30-win64/ (both EXEs).
 python -X utf8 tools/build.py                          # -> build/m_kimi_o_tsutaete_en.cue + .bin
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # dump hash, rebuild and archive tests
 ```
 
 ## Support

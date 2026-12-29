@@ -1,3 +1,5 @@
 # Skill Gotchas
 
+- `references/platform-ps1.md` — mkpsxiso 2.30 combines a five-BIN dump into one BIN. Compare consecutive slices including the audio pregaps against each source track and check the new CUE indexes in absolute sectors.
+
 - `references/emulator-qa.md`: In PCSX-Redux `L.on_exec(addr, fn)`, setting `PCSX.getRegisters().pc` does not skip the hooked instruction (the hooked `jal` still executes after the callback returns); to skip a call cleanly, patch the instruction in RAM (`nop`/`ori`/`j`) and call `PCSX.invalidateCache()` before it executes.
