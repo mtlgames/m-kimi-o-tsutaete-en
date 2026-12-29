@@ -5621,7 +5621,7 @@
  {
   "id": "m3_0490",
   "jp": "「羽田さんに言うまでもないよ」",
-  "en": "\"It's not even worth telling you, Haneda-san.\"",
+  "en": "\"I think you can guess how I did, Haneda-san.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7117,7 +7117,7 @@
  {
   "id": "m3_0626",
   "jp": "{x00}（羽田さんはそういって僕の前から{n}　　　　　去っていった。{k}{n}{x00}（走り去る時に見せた彼女の涙は、{n}　　　　　僕への贈り物だろうか・・・。",
-  "en": "{x00}: (With that, Haneda-san walked out of my life.){k}{n}{x00}: (The tears she let me see as she ran away... were they her gift to me, I wonder...?)",
+  "en": "{x00}: (With that, Haneda-san left me standing there.){k}{n}{x00}: (The tears she let me see as she ran away... were they her gift to me, I wonder...?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -12694,7 +12694,7 @@
  {
   "id": "m3_1133",
   "jp": "羽田さん、お芝居頑張ってね。",
-  "en": "Good luck with your acting, Haneda-san.",
+  "en": "Give it your best, Haneda-san!",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13101,7 +13101,7 @@
  {
   "id": "m3_1170",
   "jp": "とりあえず大学へ行くんじゃないの？",
-  "en": "Don't most people just go and see what happens?",
+  "en": "Don't most people just go to college and see?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13563,7 +13563,7 @@
  {
   "id": "m3_1212",
   "jp": "　行けたら、じゃな{n}くて絶対に来てくだ{n}さいね。{n}　私、待ってます。",
-  "en": "Not \"if you can.\" You must come.{n}I will be waiting.",
+  "en": "Not \"if I can.\" You must come.{n}I will be waiting.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14982,7 +14982,7 @@
  {
   "id": "m3_1341",
   "jp": "　そうですよね。{n}　確かにそうかも知{n}れません。{n}　ごめんなさい。",
-  "en": "You are right.{n}Yes, perhaps that is all it is.{n}Forgive me.",
+  "en": "You are right.{n}Perhaps I was mistaken.{n}Forgive me.",
   "max": null,
   "box": "response",
   "status": "done",

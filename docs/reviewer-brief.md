@@ -30,7 +30,7 @@ Report only what you would defend with the Japanese in hand. An adapted idiom wi
 #### Important
 (clear mistranslation, glossary inconsistency, a voice or emotional beat flattened, a dead joke)
 #### Minor
-(style; at most 10, the most useful ones)
+(style; all of them)
 Each a list item: `id - JP gist - problem - suggested EN`. Write `None.` under an empty heading.
 ### Fixes
 One line per Critical and Important issue, the whole corrected entry with its codes, labels and pages, nothing left out:

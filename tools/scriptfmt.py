@@ -98,6 +98,46 @@ def twins(docs):
     return {k: out.get(v, v) for k, v in out.items()}
 
 
+def told(rows, every, options):
+    """A chapter as the player meets it: its entries, and heading strings between them. Each option of a choice comes
+    with the lines only it leads to (options: branches.read()); a line that several options lead to is repeated under
+    each. Repeated lines are never left out: the same words can answer something else here."""
+    out, done, last = [], set(), None
+    for e in rows:
+        key, box = e["id"], e.get("box")
+        if e["status"] == "data":
+            if label := re.search(r"/\*(.+?)\*/", e["jp"]):
+                out.append(f"event {label[1]}")
+            last = None
+            continue
+        if key in done:
+            continue
+        if key in options:
+            group = [k for k, (first, _) in options.items() if first == options[key][0]]
+            for n, option in enumerate(group, 1):
+                reply = every[option]["box"] == "reply"
+                out.append(f"{'reply' if reply else 'option'} {n} of {len(group)}" + (
+                    " and her response" if reply else ", then what only it leads to" if options[option][1] else ""))
+                out.append(every[option])
+                done.add(option)
+                for node in options[option][1]:
+                    if len(node) > 1:
+                        out.append(f"option {n}: the player sees one of these {len(node)} versions")
+                    out += [every[k] for k in node]
+                    if len(node) > 1:
+                        out.append(f"option {n}, end of the versions")
+                    done.update(node)
+            last = "choice"
+            continue
+        if last == "choice":
+            out.append("whichever option was picked")
+        if box == "diary" and last != "diary":
+            out.append("diary entry: the player sees one of these versions")
+        out.append(e)
+        last = box
+    return out
+
+
 def ranges(spec):
     """`m1:230-245,907-918 exe` -> ids in that order; "exe" alone is the whole executable bank."""
     for part in spec.split():

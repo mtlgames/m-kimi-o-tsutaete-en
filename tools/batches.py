@@ -33,6 +33,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import branches
 import layout
 import scriptfmt
 
@@ -179,7 +180,7 @@ def story(synopsis):
             ids = []
             for i in scriptfmt.ranges(line.split(":", 1)[1]):
                 ids += [k for k in every if k[0] == "e"] if i == "exe" else [i]
-            out.append((heading, [every[i] for i in ids if every[i]["status"] != "data"]))
+            out.append((heading, [every[i] for i in ids]))  # data rows too: scriptfmt.told reads their event labels
     return out
 
 
@@ -407,8 +408,11 @@ def check_batch(batch, entries, terms):
 
 
 def merge(new, overwrite):
-    """Refuses to replace different English unless told to, before anything is written. Copies follow their source."""
-    new = {**{k: new[base] for k in index() if (base := twin(k)) in new}, **new}
+    """Refuses to replace different English unless told to, before anything is written. Copies follow their source,
+    except a repeat inside a bank that was given its own English to fit its place."""
+    every = index()
+    new = {**{k: new[base] for k, e in every.items() if (base := twin(k)) in new
+              and (e.get("dup") or not e.get("en") or e["en"] == every[base].get("en"))}, **new}
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -435,6 +439,9 @@ def merge(new, overwrite):
 def check_all(entries, terms, strict):
     """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+    # reviewers read a shared slot once, in its first bank
+    bad += [f"{i}: English differs from {e['dup']}, the same shared slot: {e.get('en')!r}" for i, e in entries.items()
+            if e.get("dup") and e.get("en") != entries[e["dup"]].get("en")]
     if strict:
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
@@ -517,16 +524,22 @@ def pairs(names, out, lang2=None):
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+    placed, written, every, options = set(), set(), index(), branches.read()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('box', '')} | {shown(e)}\n   {e.get('en', '')}\n" for e in entries
-                if e.get("jp") and not twin(entry_key(e))]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
+        rows, count = [], 0
+        for e in scriptfmt.told(entries, every, options):
+            if isinstance(e, str):
+                rows.append(f"-- {e} --\n")
+            elif e.get("jp"):
+                rows.append(f">> {entry_key(e)} | {e.get('box', '')} | {shown(e)}\n   {e.get('en', '')}\n")
+                placed.add(entry_key(e))
+                count += 1
+        path.write_text("".join(rows) + f"## END - {count} entries\n", encoding="utf-8", newline="\n")
         written.add(path.name)
-    lost = [k for k, e in index().items() if e["status"] != "data" and k not in placed and not twin(k)]
+    # counted from what was written; the shared slots of banks 2-4 are read once, in bank 1 (check_all: same English)
+    lost = [k for k, e in every.items() if e["status"] != "data" and e.get("jp") and k not in placed and not e.get("dup")]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

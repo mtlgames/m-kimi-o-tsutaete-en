@@ -4941,7 +4941,7 @@
  {
   "id": "m1_0449",
   "jp": "神谷「えーっ。センパイ、ノリが悪すぎです{n}　　　よぉ、せっかくのお祭りなんですから{n}　　　楽しまなきゃ損ですよ！！",
-  "en": "Kamiya: Whaaat? Senpai, you're such a killjoy! It's a festival, so you're missing out if you don't have fun!!",
+  "en": "Kamiya: Whaaat? Senpai, you're such a party pooper! It's a festival, so you're missing out if you don't have fun!!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5139,7 +5139,7 @@
  {
   "id": "m1_0467",
   "jp": "「出店なんかけっこうよかったよね」",
-  "en": "\"The food stalls were pretty good, weren't they?\"",
+  "en": "\"The stalls were pretty good, weren't they?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5194,7 +5194,7 @@
  {
   "id": "m1_0472",
   "jp": "神谷「えーっ、けっこう楽しかったと思う{n}　　　んだけどなぁ。{n}　　　やっぱりノリが悪いですよセンパイ。{k}{n}{x00}（がーん、僕ってノリが悪い男だっ{n}　　　　　たのか！",
-  "en": "Kamiya: Whaaat? I thought it was lots of fun. You really are a wet blanket, Senpai.{k}{n}{x00}: (Ouch! So I'm a wet blanket!?)",
+  "en": "Kamiya: Whaaat? I thought it was lots of fun. You really are a party pooper, Senpai.{k}{n}{x00}: (Ouch! So I'm a party pooper!?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -15083,7 +15083,7 @@
  {
   "id": "m1_1371",
   "jp": "　高美もセンパイが{n}喜んでくれてうれし{n}いです。",
-  "en": "Takami's happy that you enjoyed it too, Senpai!",
+  "en": "If you're happy, Senpai, then Takami's happy too!",
   "max": null,
   "box": "response",
   "status": "done",

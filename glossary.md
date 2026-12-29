@@ -119,17 +119,49 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 天体観測 | stargazing | | | |
 | 帰宅部 | Going-Home Club | | | |
 | 総合順位 | overall ranking / overall | | | |
+| 下駄箱 | shoe locker | | | |
+| 部室 | clubroom | | | |
+| 音楽室 | music room | | | |
+| 美術室 | art room | | | |
+| 弓道場 | archery range | | | |
+| 調理実習室 | home ec kitchen | | | |
+| 校庭 | school grounds / schoolyard | | | |
+| 大学 | university / college / universities / colleges | | | |
+| 転任 | transferred / transfer | | a teacher: "be transferred" | |
+| 転校 | change schools / changing schools / changed schools / changin' schools / transferring to another school / transferred to another school | | a student | |
+| 地区大会 | district meet | | | |
+| 全国大会 | nationals | | "the nationals" | |
+| 陸上記録会 | track meet | | | |
+| 大会新記録 | new meet record | | | |
+| 校内マラソン大会 | school marathon | | | |
+| 前夜祭 | festival eve party | | | |
+| 実行委員会 | festival committee | | | |
+| お化け屋敷 | haunted house | | | |
+| お弁当 | boxed lunch / lunch | | bare 弁当 also names dishes: free there | |
+| 芸能界 | show business | | | |
+| 同人誌即売会 | doujinshi fair | | | |
+| 縁談 | match | | a proposed marriage | |
+| 引っ越しソバ | moving-day soba | | | |
+| 私のセンパイ | My Senpai | | song title | |
+| 担任 | homeroom teacher / for homeroom | | | |
+| 第１王女 | first princess | | | |
+| 第２王女 | second princess | | | |
+| 第３王女 | third princess | | | |
+| 王位継承権 | claim to the throne | | | |
+| 使者 | emissary | | | |
+| 地球人 | Earthling | | | |
+| 作戦Ａ | Plan A | | | |
+| 道路工事 | Road Work | | job; "road work" in dialogue | |
+| 警備員 | Security Guard | | job | |
+| ファーストフード | Fast Food | | job | |
+| 喫茶店 | Coffee Shop | | job | |
+| レンタルビデオ | Video Rental | | job | |
 
 ## Decisions from earlier batches
 - The player has no fixed name: `{x00}` is the surname only.
 - Labels of the status panel (D11): 能力 Stats: 体力 Stamina, 学力 Studies, 運動 Sports, 容姿 Looks. 性格 Traits, pairs at the ends of
   a bar: 優しさ Kind - 厳しさ Strict, 献身 Giving - 自尊 Proud, 情熱 Fiery - 冷静 Calm, 現実 Realist - 理想 Idealist.
 - 不感症 (m1_0741, Kamiya is 15): "are you made of stone or something?". Ruling D13: the sexual term is toned down on purpose.
-- 下駄箱 shoe locker. 部室 clubroom. 音楽室 music room. 美術室 art room. 弓道場 archery range. 調理実習室 home ec kitchen. 校庭 school
-  grounds / schoolyard. 大学 university or college. 転任 be transferred. 転校 change schools. 地区大会 district meet.
-  全国大会 the nationals. 陸上記録会 track meet. 大会新記録 new meet record. 校内マラソン大会 school marathon.
-- 前夜祭 festival eve party. 実行委員会 festival committee. お化け屋敷 haunted house. お弁当 boxed lunch / lunch. 芸能界 show business.
-  同人誌即売会 doujinshi fair. 縁談 match. 引っ越しソバ moving-day soba. 私のセンパイ (song) "My Senpai". 担任 homeroom teacher.
-- 第１王女 first princess (and so on). 王位継承権 claim to the throne. 使者 emissary. 地球人 Earthling. 作戦Ａ Plan A.
 - Giggles: Kamiya Tee-hee, Haneda Hehe / Tee-hee, Akasaka Hee hee, Sugamo Heh heh heh.
-- Jobs: 道路工事 Road Work, 警備員 Security Guard, ファーストフード Fast Food, 喫茶店 Coffee Shop, レンタルビデオ Video Rental.
+- Every term the script must follow goes in a table above: `batches.py lint` reads only table rows. The panel labels stay
+  here because the same words are free in dialogue.

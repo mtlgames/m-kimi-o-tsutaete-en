@@ -7040,7 +7040,7 @@
  {
   "id": "m4_0619",
   "jp": "赤坂「{x00}君、先生はそういう無神経な{n}　　　人って大嫌い。{n}　　　それじゃあね。",
-  "en": "Akasaka: {x00}-kun, I can't stand it when you're that insensitive. Bye.",
+  "en": "Akasaka: {x00}-kun, I can't stand people who are that insensitive. Bye.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7997,7 +7997,7 @@
  {
   "id": "m4_0706",
   "jp": "赤坂「しょうがないって言われてまで一緒に{n}　　　歌って欲しくないわ。{k}{n}赤坂「だまって、そこで聴いてなさい！",
-  "en": "Akasaka: If it's such a chore, then I don't want you singing with me.{k}{n}Akasaka: You just sit there and listen, mister!",
+  "en": "Akasaka: What do you mean, \"Oh, fine\"? If that's how you feel, I don't want you singing with me.{k}{n}Akasaka: You just sit there and listen, mister!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8514,7 +8514,7 @@
  {
   "id": "m4_0753",
   "jp": "「こういう高尚なのは、僕は苦手で」",
-  "en": "\"Highbrow stuff like this isn't my thing.\"",
+  "en": "\"I'm out of my depth with this highbrow stuff.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -11946,7 +11946,7 @@
  {
   "id": "m4_1065",
   "jp": "先生のことだから危ない職業だったりして？",
-  "en": "Knowing you, something kind of dangerous?",
+  "en": "Knowing you, maybe something a little shady?",
   "max": null,
   "box": "reply",
   "status": "done",

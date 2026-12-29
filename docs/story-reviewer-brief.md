@@ -10,15 +10,21 @@ no git, no subagents, no commands. Everything you need is in this prompt. Your f
 
 ## How the text works
 - `{x00}` is the player's surname. `{x00}: (..)` is his thought. `{k}{n}` starts a page, `{n}` a diary paragraph.
-- Lines after a choice are alternatives, one per option, not a sequence. Four heroines' versions of one school event can
-  follow each other: the player sees one. Diary entries come in versions, from cool to warm; `reply` lines are the player's
-  possible answers to an entry, each followed by the heroine's `response` to it.
+- `-- ... --` lines are headings, taken from the game's event data. `-- option 2 of 4 .. --` opens a branch: that option,
+  then what only it leads to, up to the next heading of its kind. Branches are alternatives, not a sequence. A line that
+  several options lead to is repeated in each branch: it must fit all of them. `-- whichever option was picked --`: the
+  branches have met again. `one of these N versions`: the player sees one, by her mood or his stats.
+- A diary entry comes in versions, from cool to warm. Each `reply` is a possible answer of the player to any of them, and the
+  `response` right under it is the heroine's answer to that reply.
+- Four heroines' versions of one school event can follow each other without headings: the player sees one.
+- The same words often recur at several places. Judge each where it stands: a repeat may need other English there.
 - Room: a dialogue page holds about 135 letters (more pages are allowed), a choice or reply one line of about 52 letters, a
   diary entry about 250 letters, a response about 80 letters. Your suggestions must fit too. Plain ASCII only.
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what stays
-  coherent; nothing gives a later reveal away early. A response must answer its reply.
+  coherent; nothing gives a later reveal away early. Check every reply against its response, and every option against its
+  branch: the answer must fit what was said, and words it quotes back must be the words used.
 - Voice: each character sounds like the same person all chapter and matches their row. Name the line where a voice drifts.
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above.
@@ -31,7 +37,7 @@ Vagueness, oddities and contradictions already in the Japanese are not issues. R
 #### Important
 (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor
-(at most 8, the most useful ones; deferred to the polish pass)
+(all of them; deferred to the polish pass)
 Each a list item: `id - JP gist - problem - suggested EN`. Write `None.` under an empty heading.
 ### Fixes
 One line per Critical and Important issue, the whole corrected entry with its codes, labels and pages, nothing left out:

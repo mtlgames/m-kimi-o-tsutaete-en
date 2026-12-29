@@ -48,6 +48,8 @@ Each file is a 1-entry `.BDP` archive whose payload begins with `@MES951201\r\n<
 | **Total** | | **606,486 B** | **5,418 slots** | **4,325 unique strings** (1,093 duplicate slots across the 4 banks) |
 
 - Referenced by `EVENT/EVENT1.BDP`..`EVENT4.BDP` (528-entry event offset table `0x000..0x83F`, followed by event blocks with 16-bit message IDs loaded into `expand_mess` at `0x8001EF84`, `0x8001F108`, `0x8001FF94`, `0x8001FFD0`).
+- **Branches** (`tools/branches.py` -> `branches.tsv`, checked by `tests/test_story.py`): record type 0 (176 bytes) is a message node, type 1 (48 bytes) a choice; both hold the next record's file offset as a `u32` at +0x0C, 0 at the end, and records are stored last to first. A node has 20 `(portrait, message)` pairs of `s16` at +0x10, padded to 8 bytes: option N of the last choice reads slots 5N to 5N+4 until the next choice, and the five are versions by mood or stats; message 0 shows nothing. Diary replies have next = 0, their responses are the record right after them. The yes/no quiz questions (slots 42-62) also have next = 0: their results come from code. Read from the data, where all 1,384 options fit the rule; the engine's slot arithmetic was not traced.
+- Quirk of the original: in route 2 one of the five slots of option `m2_0834` (records 0x114E0 and 0x11670) points at message 835, the text of the other option, so Musashino can say the player's line. Kept as it is.
 
 ## Text Source 2: `SLPS_003.93` (EXE Menus, Lists, Credits, Name Entry, Save/Load)
 

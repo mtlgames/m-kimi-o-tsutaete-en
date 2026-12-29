@@ -13420,7 +13420,7 @@
  {
   "id": "m2_1199",
   "jp": "そんなの受ける必要ないよ。",
-  "en": "You don't have to say yes to that.",
+  "en": "You don't need to go posing for him.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13585,7 +13585,7 @@
  {
   "id": "m2_1214",
   "jp": "別に、そんなことないよ。",
-  "en": "Not really. It's nothing like that.",
+  "en": "Whatever. It's not like that.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14102,7 +14102,7 @@
  {
   "id": "m2_1261",
   "jp": "武蔵野さんには関係ないだろ。",
-  "en": "It's nothing to do with you, Musashino-san.",
+  "en": "It doesn't concern you, Musashino-san.",
   "max": null,
   "box": "reply",
   "status": "done",
