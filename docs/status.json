@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom \"rom/m [emu] - Kimi o Tsutaete (Japan).cue\" --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --resume --sav-cases \"work/saves/test_*.mcd\" --sav-route \"2000 -;6 start;300 -;6 start;300 -;6 start;120 -;6 right;60 -;6 circle;750 -;6 circle;90 -;6 circle;1400 -\" --sav-flag 800AE330=02",
+      "passes": true
     },
     {
       "phase": 3,

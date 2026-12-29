@@ -1,0 +1,54 @@
+# Scene list for m [emu]: Kimi o Tsutaete (PS1, SLPS-00393)
+# Format: scene<TAB>addr=val[<TAB>frames]
+# Every addr=val is a genuine RAM byte set by SLPS_003.93 when that screen is active.
+
+# Boot, Opening, Title
+boot_logo	800AE104=01	1620
+opening_crest	800AE070=04	1620
+title_start	800AE070=04	1500
+title_menu	800AE070=04	1600
+
+# Name / Birthday / Blood-Type Entry (DIARY00/ENTRY.BDP; 2 tabs: hira, kata+alpha+digits)
+name_entry_hira	800AE34F=80	1700
+name_entry_kata	800AE34F=80	1800
+birthday_entry	800AE34F=80	1750
+bloodtype_entry	800AE34F=80	1750
+
+# Prologue Heroine Selection Quiz (choice box)
+prologue_quiz	800AE173=80	2550
+
+# Main Daily Schedule (COMMON.BDP + ICON01.BDP; 0x800AE330: 2=Ability, 1=Personality)
+daily_ability	800AE330=02	2400
+daily_personality	800AE330=01	2500
+
+# Daily Submenus (SCH00, BAIT00, ITEM00, System)
+school_map	800AE3F3=80	2450
+parttime_jobs	800AE3DB=80	2450
+shop_items	800AE3FF=80	2450
+system_menu	800AE3AB=80	2450
+
+# Save / Load & Profile Cards (SYSTEM, SL_MG, POLPOL1..4)
+save_menu	800AE2FF=80	2700
+load_menu	800AE2FF=80	2100
+profile_takami	800AE383=80	2500
+profile_kaoru	800AE32C=01	2500
+profile_miyuki	800AE32C=02	2500
+profile_mayumi	800AE32C=03	2500
+
+# Exchange Diary, Reply, Present, Date-Spot Selection (DIARY00, MG01..04, MTP13)
+diary_read	800AE1B3=80	2600
+diary_reply	800AE1B3=80	2650
+diary_present	800AE1B3=80	2750
+diary_date_spots	800AE1B3=80	2750
+
+# Dialogue Events (4 Heroine Routes, Date, Sickbed, Good/Bad Endings, Credits)
+event_route1_intro	800AE173=80	2400
+event_route2_intro	800AE32C=01	2400
+event_route3_intro	800AE32C=02	2400
+event_route4_intro	800AE32C=03	2400
+event_date	800AE173=80	2400
+event_sick	800AE173=80	2400
+ending_good_takami	800AE173=80	2400
+ending_bad_takami	800AE173=80	2500
+ending_good_mayumi	800AE32C=03	2400
+credits	800AE070=04	2760
