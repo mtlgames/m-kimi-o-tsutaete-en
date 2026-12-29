@@ -64,7 +64,11 @@ def field(row):
 
 
 def expand(row, text):
-    """The text with its printf arguments at their widest; ValueError when a conversion has none."""
+    """The text with its printf arguments at their widest; ValueError when a conversion has none. The English must
+    keep the Japanese conversions, flags and widths included: the game pads to the width before drawing."""
+    want = CONVERSION.findall(row.get("jp", ""))
+    if want and (CONVERSION.findall(text) != want or "%" in CONVERSION.sub("", text)):
+        raise ValueError(f"printf conversions must be exactly {' '.join(want)}: {text!r}")
     values = iter(ARGUMENTS.get(row.get("id"), ()))
     try:
         out = CONVERSION.sub(lambda _: next(values), text)
@@ -177,7 +181,8 @@ def justify(exe, base):
                 ink |= r
             left = 8 - ink.bit_length() - (c in "Ij!:;" and advance(c) > 2 and bin(ink).count("1") == 1)
             rows = bytes((r << left) & 0xFF if left >= 0 else r >> 1 for r in rows)
-        exe[start:start + 11] = rows
+        if rows != exe[start:start + 11]:  # the asm's own glyphs stay written once: the ledger fails a rewrite
+            exe[start:start + 11] = rows
         ink = 0
         for r in rows:
             ink |= r

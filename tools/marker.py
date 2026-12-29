@@ -1,5 +1,5 @@
 """Reproducible English engine stress disc. Always start with a fresh unpack."""
-from struct import pack_into, unpack_from
+from struct import pack, unpack_from
 import subprocess
 
 import bdp
@@ -107,11 +107,12 @@ def relocate(exe, row, raw, cursor):
         if cursor > LIMIT or not (row["ptr"] or row["lui"]):
             raise ValueError(f"No room for {row['id']}")
         for ref in row["ptr"]:
-            pack_into("<I", exe, off(int(ref, 16)), address)
+            pos = off(int(ref, 16))
+            exe[pos:pos+4] = pack("<I", address)  # slice writes, not pack_into: english.Exe logs them
         for ref in row["lui"]:
             pos = off(int(ref, 16))
-            pack_into("<H", exe, pos, (address + 0x8000) >> 16)
-            pack_into("<H", exe, pos + 4, address & 0xffff)
+            exe[pos:pos+2] = pack("<H", (address + 0x8000) >> 16)
+            exe[pos+4:pos+6] = pack("<H", address & 0xffff)
     start = off(address)
     exe[start:start+len(raw)+1] = raw + b"\0"
     return cursor

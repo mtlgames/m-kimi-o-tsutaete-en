@@ -2,9 +2,10 @@
 
 - Read back: every translated message and EXE string is on the disc (following each pointer and lui pair), every
   keyboard key, redrawn texture and moved sprite list is the expected one, and each table has its expected count.
-- Writes: the EXE differs from the original exactly by the ordered writes of the patch steps (tools/romdiff.py:
-  original bytes, final bytes, no two writes overlapping), the .asm hooks sit only on the sites of
-  tools/exe_sites.tsv, and no original branch or pointer lands inside a replaced site.
+- Writes: the EXE differs from the original only inside the declared ranges (hooks, font, advance table, text
+  slots, pointers, keyboard, relocation pool), and exactly by the ordered writes of the patch steps
+  (tools/romdiff.py: original bytes, final bytes, no two writes overlapping). The .asm hooks sit only on the sites
+  of tools/exe_sites.tsv, and no original branch or pointer lands inside a replaced site.
 - Nothing else changed: no file, archive entry or audio track.
 - Every English string fits the box it is drawn in (skill boxes.py), and docs/polish.md is fully ticked.
 
@@ -35,6 +36,8 @@ SECTOR = 2352
 SITES = build.ROOT / "tools/exe_sites.tsv"
 CODE = range(0x80014D2C, 0x80068468, 4)
 FREE = range(0x80093000, 0x80094000)  # hook bodies and the advance table, in unused kanji of the font
+# (address, bytes) of each hook body's .area in the .asm files, and of the advance table.
+BODIES = ((0x80093000, 0x100), (0x80093100, 0x100), (layout.ADVANCE, 0x80), (0x80093300, 0x200))
 # What a complete English disc holds. A translation or a redraw added or dropped on purpose changes a number here.
 COUNTS = {"MESS01": 1332, "MESS02": 1290, "MESS03": 1312, "MESS04": 1290, "EXE strings": 189,
           "EXE references": 196, "keys": 240, "textures": 15, "sprite lists": 2}
@@ -160,19 +163,42 @@ def site_problems(exe):
     return problems
 
 
+def allowed_ranges():
+    """[(start, end)] EXE offsets a patch may change, from declarations only: nothing here runs the patcher."""
+    spans = [(offset(a), len(raw)) for a, (raw, _) in sites().items()]
+    spans += [(offset(a), size) for a, size in BODIES]
+    spans += [(offset(layout.FONT), 94 * 11), (offset(english.KEY_TABLE), 240 * 4),
+              (offset(marker.POOL), marker.LIMIT - marker.POOL)]
+    for r in script("exe"):
+        if r["en"]:
+            spans.append((offset(int(r["id"][1:], 16)), r["max"] + 1))  # the string's own slot and its end byte
+            spans += [(offset(int(p, 16)), 4) for p in r["ptr"]]
+            spans += [(offset(int(p, 16)) + at, 2) for p in r["lui"] for at in (0, 4)]  # the two immediates
+    return [(start, start + size) for start, size in spans]
+
+
+def romdiff(label, *args):
+    run = subprocess.run([sys.executable, "-X", "utf8", build.ROOT / "tools/romdiff.py", *args],
+                         capture_output=True, encoding="utf-8")
+    return [f"{EXE} {label}: {line}" for line in (run.stdout + run.stderr).strip().splitlines()[-20:]] if run.returncode else []
+
+
+def range_problems(original, built):
+    """The built EXE differs from the original only inside the declared ranges, whatever the patcher did."""
+    return romdiff("ranges", original, built, *(f"{a:X}-{b - 1:X}" for a, b in allowed_ranges()))
+
+
 def write_problems(original, built, tmp):
     """Replay the patch steps on a copy of the original EXE, then hold the built EXE to that ledger."""
     ledger = tmp / "ledger"
-    ledger.mkdir()
+    ledger.mkdir(exist_ok=True)
     shutil.copy(original, ledger / EXE)
     writes = []
     english.patch_exe(ledger, writes=writes)
     log = tmp / "writes.txt"
     log.write_text("".join(f"{a:X} {before.hex()} {after.hex()} {writer}\n" for a, before, after, writer in writes),
                    encoding="utf-8", newline="\n")
-    run = subprocess.run([sys.executable, "-X", "utf8", build.ROOT / "tools/romdiff.py", original, built,
-                          "--writes", log], capture_output=True, encoding="utf-8")
-    return [f"{EXE} writes: {line}" for line in (run.stdout + run.stderr).strip().splitlines()[-20:]] if run.returncode else []
+    return romdiff("writes", original, built, "--writes", log)
 
 
 def compare(old, new):
@@ -192,7 +218,7 @@ def compare(old, new):
         a, b = (old / name).read_bytes(), (new / name).read_bytes()
         if a == b or name in messages:  # messages: readback() holds every line
             continue
-        if name == EXE:  # which bytes: write_problems()
+        if name == EXE:  # which bytes: range_problems() and write_problems()
             if len(a) != len(b):
                 problems.append(f"{name}: size changed")
         elif name in gfx_entries:
@@ -245,6 +271,7 @@ def main():
         found, counts = readback(old, new)
         problems += found
         problems += site_problems((old / EXE).read_bytes())
+        problems += range_problems(old / EXE, new / EXE)
         problems += write_problems(old / EXE, new / EXE, tmp)
         problems += box_problems(tmp)
         problems += audio_problems(cue.with_suffix(".bin"))

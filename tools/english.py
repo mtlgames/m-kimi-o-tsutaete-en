@@ -3,6 +3,7 @@
 Rows without English keep their Japanese, so a pilot or a half-finished script still builds.
 """
 import json
+import re
 import string
 import struct
 import subprocess
@@ -76,7 +77,7 @@ def keyboard(exe, cursor):
     pages = [[block(string.ascii_uppercase), block(string.ascii_lowercase), symbols],
              [[[]] * 8, [[]] * 8, [[]] * 6 + digits]]
     cells = [keys[label] for page in pages for part in page for row in part for label in (row + ["　"] * 5)[:5]]
-    struct.pack_into("<240I", exe, KEY_TABLE - BASE, *cells)
+    exe[KEY_TABLE - BASE:KEY_TABLE - BASE + 960] = struct.pack("<240I", *cells)
     return cursor
 
 
@@ -85,8 +86,30 @@ ASM = (marker.ASM, VWF, NAME)
 FLAGS = ("-definelabel", "PROPORTIONAL", "1")
 
 
+def listed_blocks(listing):
+    """[(start, end)] offsets of what armips emitted, from its -temp listing: one block per unbroken run of
+    statements, so a file that writes a byte twice gives two blocks that overlap."""
+    lines = re.findall(r"^([0-9A-F]{8}) +(\S+)", listing, re.M)
+    out, open_block = [], False
+    for (address, word), (following, _) in zip(lines, lines[1:]):
+        start, end = int(address, 16), int(following, 16)
+        if word == ".org" or address == "FFFFFFFF" or end <= start:
+            open_block = open_block and word != ".org"
+            continue
+        if open_block and out[-1][1] == start - BASE:
+            out[-1][1] = end - BASE
+        else:
+            out.append([start - BASE, end - BASE])
+        open_block = True
+    return out
+
+
 def assemble(folder, asm):
-    subprocess.run([marker.ARMIPS, asm, *FLAGS, "-erroronwarning"], cwd=folder, check=True)
+    """Run armips on the EXE in folder; returns the blocks it wrote, in order."""
+    with TemporaryDirectory() as tmp:
+        listing = Path(tmp) / "listing.txt"
+        subprocess.run([marker.ARMIPS, asm, *FLAGS, "-erroronwarning", "-temp", listing], cwd=folder, check=True)
+        return listed_blocks(listing.read_text(encoding="utf-8-sig"))
 
 
 def asm_written(asm, size):
@@ -112,34 +135,48 @@ def runs(offsets):
     return out
 
 
+class Exe(bytearray):
+    """The EXE being patched. Every byte or slice assignment is logged, as it is, before it is applied: a second
+    write to a byte stays visible in the log. Writing any other way (pack_into) leaves no entry and fails the check."""
+
+    def __init__(self, data, writes=None):
+        super().__init__(data)
+        self.writes, self.writer = writes, ""
+
+    def __setitem__(self, key, value):
+        if isinstance(key, slice):
+            start, stop, _ = key.indices(len(self))
+            new = bytes(value)
+            if len(new) != stop - start:
+                raise ValueError(f"{self.writer}: a write at {start:#x} would resize the EXE")
+        else:
+            start = range(len(self))[key]
+            stop, new = start + 1, bytes([value])
+        if self.writes is not None:
+            self.writes.append((start, bytes(self[start:stop]), new, self.writer))
+        super().__setitem__(key, value)
+
+
 def patch_exe(tree, script=build.ROOT / "script", writes=None):
     """Patch the EXE in tree. With a list in writes, record each write in order as (offset, before, after, writer)."""
     path = tree / "SLPS_003.93"
-    exe = bytearray(path.read_bytes())
-    last = bytes(exe)
-
-    def record(writer, also=()):
-        nonlocal last
-        if writes is None:
-            return
-        changed = {i for i in range(len(exe)) if exe[i] != last[i]} if exe != last else set()
-        writes.extend((a, last[a:b], bytes(exe[a:b]), writer) for a, b in runs(changed | set(also)))
-        last = bytes(exe)
-
     for asm in ASM:
-        assemble(tree, asm)
-        exe = bytearray(path.read_bytes())
-        record(asm.name, asm_written(asm, len(exe)) if writes is not None else ())
+        before = path.read_bytes()
+        blocks = assemble(tree, asm)
+        if writes is not None:
+            after = path.read_bytes()
+            writes.extend((a, before[a:b], after[a:b], asm.name) for a, b in blocks)
+    exe = Exe(path.read_bytes(), writes)
+    exe.writer = "layout.justify"
     layout.justify(exe, BASE)
-    record("layout.justify")
     cursor, done = marker.POOL, 0
     for r in json.loads((script / "exe.json").read_text(encoding="utf-8")):
         if r["en"]:
+            exe.writer = r["id"]
             cursor = marker.relocate(exe, r, exe_bytes(r), cursor)
-            record(r["id"])
             done += 1
+    exe.writer = "keyboard"
     cursor = keyboard(exe, cursor)
-    record("keyboard")
     if cursor > marker.LIMIT:
         raise ValueError(f"relocated strings pass {marker.LIMIT:#x}")
     path.write_bytes(exe)
