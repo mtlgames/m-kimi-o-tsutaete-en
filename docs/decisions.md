@@ -16,3 +16,5 @@ D1-D8 come from the owner's standing answers for harness runs, given before the 
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved: carry on through every checkpoint. Never create a GitHub release or change the repo's visibility; the run ends at a built and verified release zip. |
 | D7 | 2026-12-29 | Existing saves or savestates | - | None provided: build the debug tool. |
 | D8 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` / `vqa.py`. |
+| D9 | 2026-12-29 | Given name of 武蔵野 香 | Kaori, Kaoru | Kaori, an agent's default the user can overrule: no reading in the game or on the web, and Kaori is the usual reading of 香 alone for a girl. |
+| D10 | 2026-12-29 | Fixed 6 px letters or proportional | keep the marker layout, proportional advance | Proportional (`tools/vwf.asm`), an engine choice under D4: the diary's 12 x 18 letters could not hold the Japanese. The game's own letter shapes stay; the marker build keeps the fixed advance. |

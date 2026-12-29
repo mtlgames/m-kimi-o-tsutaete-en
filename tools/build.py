@@ -38,16 +38,23 @@ def repack(stage: Path, cue: Path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--marker", action="store_true", help="Build the English engine with stress markers")
+    parser.add_argument("--english", action="store_true", help="Insert the English script with the proportional font")
+    parser.add_argument("--out", type=Path, default=OUTPUT, help="CUE path (default: %(default)s)")
     args = parser.parse_args()
+    if args.marker and args.english:
+        parser.error("choose one of --marker and --english")
     with TemporaryDirectory() as tmp:
         stage = Path(tmp)
         unpack(stage)
         if args.marker:
             from marker import patch_tree
             patch_tree(stage / "tree")
-        repack(stage, OUTPUT)
-    kind = "English markers" if args.marker else "original Japanese, identity build"
-    print(f"Built {OUTPUT} ({kind})")
+        if args.english:
+            from english import patch_tree
+            patch_tree(stage / "tree")
+        repack(stage, args.out)
+    kind = "English markers" if args.marker else "English" if args.english else "original Japanese, identity build"
+    print(f"Built {args.out} ({kind})")
 
 
 if __name__ == "__main__":
