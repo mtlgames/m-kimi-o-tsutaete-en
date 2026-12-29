@@ -1344,7 +1344,7 @@
  {
   "id": "m1_0122",
   "jp": "川崎「なんだよ、俺に何か用でもあるのか？{k}{n}川崎「でも、俺はお前に用はない。{k}{n}川崎「わかったらとっとと神聖なフィールド{n}　　　から消えろよ。",
-  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' to do with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
+  "en": "Kawasaki: What? You got somethin' to say to me?{k}{n}Kawasaki: 'Cause I got nothin' to say to you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1872,7 +1872,7 @@
  {
   "id": "m1_0170",
   "jp": "吉祥寺「{x00}君、君は武蔵野さんが引っ{n}　　　　越すってこと知っているかい？{k}{n}吉祥寺「僕も彼女の後を追って、引っ越しす{n}　　　　ることにするよ。",
-  "en": "Kichijoji: {x00}-kun, are you aware that Musashino-san is moving away?{k}{n}Kichijoji: I, too, shall move house, and follow wherever she may go!",
+  "en": "Kichijoji: {x00}-kun, are you aware that Musashino-san is moving away?{k}{n}Kichijoji: I, too, shall pack my bags and follow wherever she may go!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2125,7 +2125,7 @@
  {
   "id": "m1_0193",
   "jp": "両国「おい、{x00}。{n}　　　羽田の奴、大学を受けるみたいだが、{n}　　　本当は演劇学校に入りたいらしい。{k}{n}両国「なんでも親が厳しい人らしいからな。{n}　　　まあ、恋の障害は筋トレでカバーだ。",
-  "en": "Ryogoku: Hey, {x00}! Haneda's taking university entrance exams, but I hear she really wants to go to drama school.{k}{n}Ryogoku: Sounds like her folks are real strict. But hey, any obstacle to love can be beat with MUSCLE TRAINING!",
+  "en": "Ryogoku: Hey, {x00}! Haneda's taking university entrance exams, but I hear she really wants to go to drama school.{k}{n}Ryogoku: Sounds like her folks are real strict. But hey, when love hits a snag, you hit the WEIGHTS!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3126,7 +3126,7 @@
  {
   "id": "m1_0284",
   "jp": "綾瀬「でしょ？{n}　　　しかもピッチャーはこの私。{k}{n}綾瀬「そっちの１年生の子も含めて、{n}　　　多分全員私のボールを打てないだろう{n}　　　ね。{k}{n}綾瀬「ま、頑張ってみてよ。{k}{n}{x00}（う・・・、{n}　　　　　なんか本当に勝てる気がしなく{n}　　　　　なってきた・・・。",
-  "en": "Ayase: Ain't it? And the one pitchin' is yours truly.{k}{n}Ayase: Bet none of ya can hit my ball, and that goes for that first-year of yours, too.{k}{n}Ayase: Well, give it a shot anyway.{k}{n}{x00}: (Ugh... Now I'm really starting to feel like we can't win...)",
+  "en": "Ayase: You got that right. And the one pitchin' is yours truly.{k}{n}Ayase: Bet none of ya can hit my ball, and that goes for that first-year of yours, too.{k}{n}Ayase: Well, give it a shot anyway.{k}{n}{x00}: (Ugh... Now I'm really starting to feel like we can't win...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3159,7 +3159,7 @@
  {
   "id": "m1_0287",
   "jp": "綾瀬「はっはっは！{k}{n}綾瀬「おいおい、すごいこと言い出すなぁ。{n}　　　気持ちは痛いほどわかるけど、当然応{n}　　　じかねるよ。{k}{n}綾瀬「ま、私がピッチャーをやるんだけど、{n}　　　運が良ければゴロくらいは打てるかも{n}　　　しれないぜ。{k}{n}綾瀬「ま、せいぜいがんばれよな。{k}{n}{x00}（・・・綾瀬のやつ・・・。",
-  "en": "Ayase: Ha ha ha!{k}{n}Ayase: Whoa, whoa, that's some request. I feel your pain, I really do, but no way am I sayin' yes.{k}{n}Ayase: Well, I'm the one pitchin', but if you're lucky, ya might at least manage a grounder.{k}{n}Ayase: Anyway, do what ya can, all right?{k}{n}{x00}: (...Why, that Ayase...)",
+  "en": "Ayase: Ha ha ha!{k}{n}Ayase: Whoa, whoa, that's some request. I feel your pain, I really do, but no way am I sayin' yes.{k}{n}Ayase: Well, I'm the one pitchin', but if you're lucky, ya might at least manage a grounder.{k}{n}Ayase: Anyway, do what ya can, all right?{k}{n}{x00}: (...Damn it, Ayase...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3841,7 +3841,7 @@
  {
   "id": "m1_0349",
   "jp": "神谷「そうなのかな？{n}　　　確かにあれは松茸の様な気がした{n}　　　んだけどな。{k}{n}神谷「あっ、話は変わりますけど、萩山って{n}　　　ウサギがいるんですよ。{n}　　　高美も見たんです。{k}{n}神谷「ウサギって白くて、もこもこしてて、{n}　　　高美だーい好き。",
-  "en": "Kamiya: You think so? I could've sworn those looked like matsutake.{k}{n}Kamiya: Oh, this is off the subject, but there are bunnies on Mount Hagi! Takami saw one with her own eyes!{k}{n}Kamiya: Bunnies are all white and fluffy. Takami just looooves them!",
+  "en": "Kamiya: You think so? I could've sworn those looked like matsutake.{k}{n}Kamiya: Oh, totally different subject, but there are bunnies on Mount Hagi! Takami saw one with her own eyes!{k}{n}Kamiya: Bunnies are all white and fluffy. Takami just looooves them!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4633,7 +4633,7 @@
  {
   "id": "m1_0421",
   "jp": "神谷「うーん、高美もちょっとそう思ったか{n}　　　な？{k}{n}神谷「実行委員会の３年生の人が無理矢理押{n}　　　し通したらしくて、その場のノリで決{n}　　　まっちゃったみたいなんです。{k}{n}神谷「実行委員はこの格好で明日の運営をす{n}　　　るんですよ。{k}{n}{x00}（うーむ、こんなことを考え付くの{n}　　　　　は幕張の奴しかいないな・・・。",
-  "en": "Kamiya: Hmm, I guess Takami kind of thought so, too.{k}{n}Kamiya: Apparently, a third-year on the festival committee pushed it through, and everybody just got carried away and said yes.{k}{n}Kamiya: So the whole committee's gonna be running things dressed like this tomorrow.{k}{n}{x00}: (Hmm, only one guy could come up with something like this, and that's Makuhari...)",
+  "en": "Kamiya: Hmm, Takami had her doubts, too.{k}{n}Kamiya: Apparently, a third-year on the festival committee pushed it through, and everybody just got carried away and said yes.{k}{n}Kamiya: So the whole committee's gonna be running things dressed like this tomorrow.{k}{n}{x00}: (Hmm, only one guy could come up with something like this, and that's Makuhari...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5678,7 +5678,7 @@
  {
   "id": "m1_0516",
   "jp": "「よし、早速食べようか！」",
-  "en": "\"All right, let's dig in!\"",
+  "en": "\"All right, let's go eat!\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7900,7 +7900,7 @@
  {
   "id": "m1_0718",
   "jp": "神谷「あ、結構並んでるー。{n}　　　遊園地に来れば、何を置いてもジェッ{n}　　　トコースターですからあたりまえか。{k}{n}{x00}（ちょっと待て。{n}　　　　　僕はこういうのが苦手だったよう{n}　　　　　な気がしたが・・・。{k}{n}{x00}（どうしようか・・・。",
-  "en": "Kamiya: Ooh, there's quite a line! I guess that figures. When you go to an amusement park, it's roller coaster first, everything else later.{k}{n}{x00}: (Wait a second. I seem to recall that I'm no good with these things...){k}{n}{x00}: (What do I do...?)",
+  "en": "Kamiya: Ooh, there's quite a line! I guess that figures. When you go to an amusement park, the roller coaster comes before anything else.{k}{n}{x00}: (Wait a second. I seem to recall that I'm no good with these things...){k}{n}{x00}: (What do I do...?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9594,7 +9594,7 @@
  {
   "id": "m1_0872",
   "jp": "神谷「ラッキー。{n}　　　高美ね、心を込めて書いたんだから、{n}　　　粗末にしちゃだめよ。",
-  "en": "Kamiya: Lucky me! Takami put her whole heart into writing it, so don't you dare treat it carelessly.",
+  "en": "Kamiya: Lucky me! Takami put her whole heart into writing it, so you'd better take good care of it!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -11728,7 +11728,7 @@
  {
   "id": "m1_1066",
   "jp": "　昨日、高美は料理{n}に挑戦しました。{n}　メニューはもちろ{n}んスパゲティー！！{n}　せっかく一生懸命{n}作ったのに誰も食べ{n}てくれないの。{n}　今度、センパイに{n}作ってあげますね。",
-  "en": "Yesterday, Takami took on cooking.{n}The menu? Spaghetti, of course!!{n}I worked so hard on it, but not one person will eat it.{n}I'll make you some sometime, Senpai.",
+  "en": "Yesterday, Takami tried her hand at cooking.{n}The menu? Spaghetti, of course!!{n}I worked so hard on it, but not one person will eat it.{n}I'll make you some sometime, Senpai.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11937,7 +11937,7 @@
  {
   "id": "m1_1085",
   "jp": "　違いますよ。{n}　やっぱりどうせ着{n}るならキレイな服を{n}着たいです。",
-  "en": "It is not!{n}If I'm gonna wear clothes, I want pretty ones.",
+  "en": "I do!{n}If I'm gonna wear clothes, I want pretty ones!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12113,7 +12113,7 @@
  {
   "id": "m1_1101",
   "jp": "　もうすぐ期末テス{n}トですね。{n}　高美、ドキドキも{n}のです。{n}　いつも思うんだけ{n}ど、高美はどうして{n}ぎりぎりまで勉強し{n}ないんでしょうね。{n}　高美、ゆううつに{n}なっちゃう。",
-  "en": "Final exams are coming up soon.{n}Takami's heart is pounding.{n}I always wonder, why does Takami never study until the very last minute?{n}Takami's getting gloomy.",
+  "en": "Final exams are coming up soon.{n}Takami's heart is pounding.{n}I always wonder, why does Takami never study until the very last minute?{n}It's getting Takami down.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12124,7 +12124,7 @@
  {
   "id": "m1_1102",
   "jp": "　もうすぐ期末テス{n}トですね。{n}　いつも思うんだけ{n}ど、高美はどうして{n}ぎりぎりまで勉強し{n}ないんでしょうね。{n}　高美、ゆううつに{n}なっちゃう。",
-  "en": "Final exams are coming up soon.{n}I always wonder, why does Takami never study until the very last minute?{n}Takami's getting gloomy.",
+  "en": "Final exams are coming up soon.{n}I always wonder, why does Takami never study until the very last minute?{n}It's getting Takami down.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14434,7 +14434,7 @@
  {
   "id": "m1_1312",
   "jp": "　そんなこと・・・{n}　わかったら高美こ{n}んなに悩んだりしま{n}せんよ！",
-  "en": "How could I...{n}If I knew, Takami would not be suffering like this!",
+  "en": "How could I...{n}If Takami knew that, she wouldn't be hurting like this!",
   "max": null,
   "box": "response",
   "status": "done",

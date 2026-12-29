@@ -1503,7 +1503,7 @@
  {
   "id": "e80012718",
   "jp": "上書きしても",
-  "en": "Overwrite this file?",
+  "en": "This will overwrite the file.",
   "max": 15,
   "box": "card",
   "status": "done",

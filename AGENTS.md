@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
-- Check:    `python -X utf8 tools/check.py`  (dump hash, tests; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (dump hash, tests, translation gate, disc write check; the pre-commit hook runs this)
 - Text:     `python -X utf8 tools/check_translation.py`  (lint, story gate, graphics; `tools/batches.py`, `tools/review.py` and `tools/gfx.py` do the parts)
 - Build:    `python -X utf8 tools/build.py`  -> build/m_kimi_o_tsutaete_en.cue + .bin  (`--identity`: the unchanged disc)
 - Markers:  `python -X utf8 tools/check_marker.py` builds with `--marker` and verifies the width tour. See `docs/re/engine.md`.

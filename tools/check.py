@@ -1,4 +1,5 @@
-"""The one-command check (the pre-commit hook runs it): the dump's hash, then every test. Later phases add steps here.
+"""The one-command check (the pre-commit hook runs it): the dump's hash, every test, the translation gate (text lint,
+story verdicts, graphics rectangles) and the English disc's write check. About a minute.
 
     python -X utf8 tools/check.py
 
@@ -9,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = [["tools/check_rom.py"], *(["-m", "pytest", "-q", "-rs", "-p", "no:cacheprovider", f"tests/{p.name}"]
+STEPS = [["tools/check_rom.py"], ["tools/check_translation.py"], ["tools/check_build.py"], *(["-m", "pytest", "-q", "-rs", "-p", "no:cacheprovider", f"tests/{p.name}"]
                                  for p in sorted((ROOT / "tests").glob("test_*.py")))]
 
 

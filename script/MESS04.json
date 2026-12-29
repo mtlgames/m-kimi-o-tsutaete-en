@@ -1465,7 +1465,7 @@
  {
   "id": "m4_0122",
   "jp": "川崎「なんだよ、俺に何か用でもあるのか？{k}{n}川崎「でも、俺はお前に用はない。{k}{n}川崎「わかったらとっとと神聖なフィールド{n}　　　から消えろよ。",
-  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' to do with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
+  "en": "Kawasaki: What? You got somethin' to say to me?{k}{n}Kawasaki: 'Cause I got nothin' to say to you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2041,7 +2041,7 @@
  {
   "id": "m4_0170",
   "jp": "吉祥寺「{x00}君、君は武蔵野さんが引っ{n}　　　　越すってこと知っているかい？{k}{n}吉祥寺「僕も彼女の後を追って、引っ越しす{n}　　　　ることにするよ。",
-  "en": "Kichijoji: {x00}-kun, are you aware that Musashino-san is moving away?{k}{n}Kichijoji: I, too, shall move house, and follow wherever she may go!",
+  "en": "Kichijoji: {x00}-kun, are you aware that Musashino-san is moving away?{k}{n}Kichijoji: I, too, shall pack my bags and follow wherever she may go!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2317,7 +2317,7 @@
  {
   "id": "m4_0193",
   "jp": "両国「おい、{x00}。{n}　　　羽田の奴、大学を受けるみたいだが、{n}　　　本当は演劇学校に入りたいらしい。{k}{n}両国「なんでも親が厳しい人らしいからな。{n}　　　まあ、恋の障害は筋トレでカバーだ。",
-  "en": "Ryogoku: Hey, {x00}! Haneda's taking university entrance exams, but I hear she really wants to go to drama school.{k}{n}Ryogoku: Sounds like her folks are real strict. But hey, any obstacle to love can be beat with MUSCLE TRAINING!",
+  "en": "Ryogoku: Hey, {x00}! Haneda's taking university entrance exams, but I hear she really wants to go to drama school.{k}{n}Ryogoku: Sounds like her folks are real strict. But hey, when love hits a snag, you hit the WEIGHTS!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3575,7 +3575,7 @@
  {
   "id": "m4_0304",
   "jp": "「まっ、当然の結果かな」",
-  "en": "\"Well, it was only to be expected.\"",
+  "en": "\"Well, I kinda figured.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3905,7 +3905,7 @@
  {
   "id": "m4_0334",
   "jp": "赤坂「ふぁー・・・そう感じてくれたら先生{n}　　　もうれしいな。それじゃあ、夜も遅い{n}　　　から気をつけてね。",
-  "en": "Akasaka: Fwaaah... If you feel that way, it makes your teacher happy, too. Well, it's late, so be careful going home.",
+  "en": "Akasaka: Fwaaah... Your teacher's glad to hear that. Well, it's late, so be careful going home.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4378,7 +4378,7 @@
  {
   "id": "m4_0377",
   "jp": "{x00}（今日から修学旅行だ。{n}　　　　　ウチの学校では京都に行くのが昔{n}　　　　　からの決まりごとらしい。{k}{n}{x00}（１日目は全体行動、{n}　　　　　２日目は自由行動、３日目の朝に{n}　　　　　とんぼ返りとなっている。{k}{n}{x00}（その１日目の夜。僕が自分の部屋{n}　　　　　に戻る途中・・・。",
-  "en": "{x00}: (Our school trip starts today. Going to Kyoto seems to be an age-old tradition at our school.){k}{n}{x00}: (Day one we move as a group, day two is free time, and on the morning of day three we head straight back home.){k}{n}{x00}: (It was the night of that first day. I was on my way back to my room when...)",
+  "en": "{x00}: (Our school trip starts today. Going to Kyoto seems to be an age-old tradition at our school.){k}{n}{x00}: (Day one we move as a group, day two is free time, and on the morning of day three we head straight back home.){k}{n}{x00}: (It's the night of that first day, and I'm on my way back to my room when...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5148,7 +5148,7 @@
  {
   "id": "m4_0447",
   "jp": "「もう最高！」",
-  "en": "\"It went absolutely great!\"",
+  "en": "\"I aced it!\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5786,7 +5786,7 @@
  {
   "id": "m4_0505",
   "jp": "「先生が辞めるなら僕も辞める」",
-  "en": "\"If you're quitting, Sensei, then so am I.\"",
+  "en": "\"If you quit, Sensei, I'll quit school too.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8481,7 +8481,7 @@
  {
   "id": "m4_0750",
   "jp": "{x00}（今、この美術館でやってる作品展{n}　　　　　を、赤坂先生が見たいというので{n}　　　　　今日は美術館で待ち合わせだ。{k}{n}赤坂「おはよう、{x00}君。{n}　　　{x00}君は絵に興味あるの？",
-  "en": "{x00}: (Akasaka-sensei wants to see the current exhibition at this art museum, so we're meeting up here today.){k}{n}Akasaka: Good morning, {x00}-kun. Are you interested in paintings, {x00}-kun?",
+  "en": "{x00}: (Akasaka-sensei wants to see the current exhibition at this art museum, so we're meeting up here today.){k}{n}Akasaka: Good morning, {x00}-kun. Are you interested in paintings?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8690,7 +8690,7 @@
  {
   "id": "m4_0769",
   "jp": "「知的なムードも悪くないよ」",
-  "en": "\"A more cultured mood isn't bad, either.\"",
+  "en": "\"A little culture isn't so bad, either.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -9229,7 +9229,7 @@
  {
   "id": "m4_0818",
   "jp": "{x00}（よし、完ペキにグーな印象を与え{n}　　　　　たみたいだな。",
-  "en": "{x00}: (All right! Looks like I made one perfectly groovy impression.)",
+  "en": "{x00}: (All right! Looks like I made one heck of a good impression.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9834,7 +9834,7 @@
  {
   "id": "m4_0873",
   "jp": "引っ越しソバに限らず料理の勉強したら。",
-  "en": "Maybe learn to cook more than just moving-day soba.",
+  "en": "Work on your cooking, not just the moving-day soba.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10791,7 +10791,7 @@
  {
   "id": "m4_0960",
   "jp": "　{x00}君が留年{n}しても、先生とは修{n}学旅行に行くことは{n}ないと思うわ。",
-  "en": "Even held back, {x00}-kun, you won't be going on a school trip with me.",
+  "en": "Flunk a year, {x00}-kun, and I still doubt we'd share a school trip.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13717,7 +13717,7 @@
  {
   "id": "m4_1226",
   "jp": "　ひとごとみたいな{n}言い方するのね。{n}　って、本当にひと{n}ごとなのよね。",
-  "en": "You make it sound like somebody else's problem.{n}Well, I suppose it is.",
+  "en": "You say that like it's no concern of yours.{n}Well, I guess it isn't.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14531,7 +14531,7 @@
  {
   "id": "m4_1300",
   "jp": "　{x00}君、今日{n}の美術館でのデート{n}はどうだった？{n}　{x00}君はこう{n}いう機会でもないと{n}美術館に行かないか{n}らちょうどいいんじ{n}ゃない？{n}　これで少しは美術{n}館にも興味を持って{n}もらえたかしら？{n}　なんてね。",
-  "en": "{x00}-kun, how was today's date at the art museum?{n}You'd never go without a chance like this, so wasn't it just perfect?{n}Have I got you a little interested in art museums now?{n}Just kidding.",
+  "en": "{x00}-kun, how was today's date at the art museum?{n}You'd never go on your own, so this was just the thing, wasn't it?{n}Have I got you a little interested in art museums now?{n}Just kidding.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14553,7 +14553,7 @@
  {
   "id": "m4_1302",
   "jp": "　{x00}君、今日{n}の美術館でのデート{n}はどうだった？{n}　{x00}君はこう{n}いう機会でもないと{n}美術館に行かないよ{n}ね。{n}　これで少しは美術{n}館にも興味を持って{n}もらえたかしら？",
-  "en": "{x00}-kun, how was today's date at the art museum?{n}You'd never go without a chance like this, would you?{n}Have I got you a little interested in art museums now?",
+  "en": "{x00}-kun, how was today's date at the art museum?{n}You'd never go on your own, would you?{n}Have I got you a little interested in art museums now?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14905,7 +14905,7 @@
  {
   "id": "m4_1334",
   "jp": "　それもそうよね。{n}　１学期の資料を読{n}んだけど、お世辞に{n}も上がってないぞ。",
-  "en": "Good point.{n}I saw your first-term file. Frankly, mister, you haven't moved up.",
+  "en": "I can see why.{n}I saw your first-term file. Frankly, mister, you haven't moved up.",
   "max": null,
   "box": "response",
   "status": "done",

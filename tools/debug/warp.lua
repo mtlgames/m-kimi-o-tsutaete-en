@@ -33,12 +33,12 @@ local function write_str(a, s)
   mem[o + #s] = 0
 end
 
--- Helper: initialize default player (うえの / こうすけ), route, day, stats, items, diary.
+-- Helper: initialize default player (Ueno / Kosuke, the English build's defaults), route, day, stats, items, diary.
 local function init_game_state(cfg)
   local route = cfg.route or 0
   local day = cfg.day or 5
-  write_str(0x800C2FD0, "\x82\xa4\x82\xa6\x82\xcc")         -- うえの (surname)
-  write_str(0x800C2FDA, "\x82\xb1\x82\xa4\x82\xb7\x82\xaf") -- こうすけ (given name)
+  write_str(0x800C2FD0, "Ueno")    -- surname
+  write_str(0x800C2FDA, "Kosuke")  -- given name
   if SURNAME then
     assert(#SURNAME <= 8)
     write_str(0x800C2FD0, SURNAME)

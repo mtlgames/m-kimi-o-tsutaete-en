@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phase 6 passed 2026-12-29). `python -X utf8 tools/build.py --english` builds the English disc; it boots (smoke ok).
+- **Phase:** 8. QA in the emulator: not started (phase 7 passed 2026-12-30). `python -X utf8 tools/build.py` builds the English disc.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -17,12 +17,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6 (2026-12-29) passed `python -X utf8 tools/check_translation.py` (text lint, story gate over 31 chapters, graphics rectangles). All message lines and 189 EXE strings are English; `script/keep_jp.txt` gives the reason for every other one. Independent reviews by codex: 28 batch reports, then the story pass, with every Critical and Important finding fixed, except the one declined in D13. 15 textures redrawn at build time (`tools/gfx.py`, survey rows 2-16 of `docs/re/graphics.md`). Looked at in the game from cold boots: `work/qa/en`, `work/qa/en2`.
     - Redone after the outside review of phase 6 (2026-12-29): the chapter files left out 208 repeated lines, so a reply could contradict its response unseen. They now hold every line where the player meets it, each option followed by what only it leads to. The branches come from the event data (`tools/branches.py`, `docs/re/branches.tsv`), lint fails when a shared slot's copies differ, and `tests/test_story.py` guards all of it. Codex read the 29 changed chapters again, and each chapter once more after a fix, until all passed: 16 Important findings, all fixed. The glossary's binding terms moved from prose into the tables lint reads. The Minor findings are no longer capped; the new ones are in `docs/polish.md`.
     - Second outside review (2026-12-29): the chapters showed alternative lines as a sequence and merged two menus that share an option. The branch table is now one row per event record with all its slots, in the order the engine plays them, and each alternative stands under what picks it (affection, academics, chance), as traced in the code: `docs/re/text.md`, Branches and Measures. `tests/test_story.py` holds paths read by hand from the disc for the exam and for both walks home on every route. Codex read the 30 changed chapters again: 7 Important findings in 3 chapters, all fixed, and those chapters read again until they passed. Not proved in the emulator: which stat picks a line is read from the code only. The saved batch outputs `work/tl/*.out.tsv` are rewritten from the reviewed script and all 52 pass (the drafts are in `work/tl/drafts`).
-- **Next:** phase 7.
-  - Batch reviews written while Minor findings were capped at ten: before going through `docs/polish.md`, run the pairs files again with today's brief (delete `work/review/bNNN.md`, then `tools/review.py batch bNNN ..`) for every report with exactly ten Minors, and add what is new to `docs/polish.md`.
-  - **Name entry keyboard:** the keys are still kana (`e800ADBD8`-`e800ADF44`, 220 strings of box `keyboard`), behind tabs that already say ABC and 123. Lay out capitals, small letters and digits, one byte per letter, surname up to 8 letters and given name the same if the fields allow; repoint the key tables (`docs/re/text.md`, name-entry grids) and check the default name Kosuke Ueno, old saves and `{x00}` in dialogue. Then drop those lines from `script/keep_jp.txt`.
-  - Go through `docs/polish.md` (Minor findings of the reviews) and tick every line. A changed line makes its chapter's story verdict stale: run `tools/review.py story NAME` again.
-  - Add `tools/check_translation.py` or its parts to the one-command check, `romdiff.py` with the allowed ranges, and make `--english` the default build.
-  - The marker gate tests layouts and disc content, not every live string or every sprite position. Test save compatibility, heap use and long credits with the English disc.
+  - Phase 7 (2026-12-30) passed `python -X utf8 tools/check.py`, which now includes `check_translation.py` and `check_build.py` (the English disc unpacked and compared with the original: no file, EXE byte or archive entry written that no insert step names; audio unchanged; `docs/polish.md` fully ticked).
+    - Name entry (`tools/name.asm`, `docs/re/engine.md`): one-byte keys, 8 letters per name, `→` moves to the given name. Driven in the emulator from a cold boot: typing, deleting, the ninth letter, empty-name refusal, birthday and blood type. Lines are wrapped for a surname of eight 7 px letters.
+    - All 25 capped batch reports run again (51 fixes, 331 new notes), every polish note applied or declined with a reason, and every chapter read again by codex until it passed. Minor findings of the last passes are listed in `docs/polish.md` with their decision; none was run through a further round.
+    - All 37 debug scenes, the two edited saves included, boot on the English disc (`work/qa/en_all`).
+- **Next:** phase 8.
+  - Visual QA tour and verdicts (`work/qa/manifest.tsv`), agent playtest later at phase 9. Cold boot every time.
+  - Stress saves with 8-letter names (`MMMMMMMM`) in dialogue, profile, diary, save and load screens: the name was only checked in the entry screen.
+  - `textcover.py` needs tours that reach the strings; long credits and heap use are only covered by one credits warp.
+  - Seen in `work/qa/en_all/diary_read.png`: `R 0 1 *` under a diary entry. Replay on the original disc; it may be the warp showing a label row.
+  - A Japanese save's two-byte name on the English disc is read from the code only, not tried.
 - **Open bugs:** none known.
 - **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
   - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.

@@ -1,5 +1,8 @@
 # Skill Gotchas
 
+- `scripts/qa_gate.py` / `docs/polish.md`: a Minor finding can name several ids (`m1_0992, m1_0993 - ..` or with `/`). A script that reads one id per line never sees those; count the open `- [ ]` lines after any per-id pass.
+- `references/platform-ps1.md`: a name entry that appends the key's string takes one-byte letters with no insert change, but its validity test may read two bytes at a time (here a one-letter name counted as empty), and its backspace and cursor assume two bytes per cell.
+
 - `references/pipeline.md` — A PS1 word-aligned string can be followed by unrelated bytes inside its final word. Here the CD label at `0x800AD9EC` has one NUL then `CD 78 00`. Check the padding before assigning a writable size.
 
 - `references/platform-ps1.md` — mkpsxiso 2.30 combines a five-BIN dump into one BIN. Compare consecutive slices including the audio pregaps against each source track and check the new CUE indexes in absolute sectors.
