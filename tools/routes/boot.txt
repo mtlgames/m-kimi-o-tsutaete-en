@@ -1,0 +1,10 @@
+# Cold boot, skip the logo and opening, press START on the title screen, stop on what follows.
+2000 -
+6 start
+300 -
+6 start
+300 -
+6 start
+400 -
+6 start
+400 -

@@ -1,7 +1,7 @@
-# <Game title> English translation
+# m [emu]: Kimi o Tsutaete English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **m [emu]: Kimi o Tsutaete** (ｍ～君を伝えて～, PlayStation, Nexus Interact / DaZZ,
+1996, SLPS-00393): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -11,15 +11,16 @@ helps most.
 
 ## Translation status
 
+In progress; nothing is playable in English yet. `docs/status.md` has the current phase.
+
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story | Not started |
+| Menus, items, system messages | Not started |
+| Title screen, graphics with text | Not started |
+| Credits | Not started |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -28,23 +29,23 @@ Known issues: <none known / see [Issues](../../issues)>.
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
-| `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
+| `tests/` | pytest suite. |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ROM
+## Build your own patched disc
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ and your own dump of the Japanese game (5 tracks; only Track 1, the data track, is patched).
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/m-kimi-o-tsutaete-en
+cd m-kimi-o-tsutaete-en
+# copy your dump (.cue and all five .bin files) to rom/
+#   Track 1: 189768768 bytes, SHA-1 4fed0821240bc656ecce6977da5135cf21098ee2 (the build refuses any other dump, see rom.sha1)
+python -X utf8 tools/build.py                          # -> build/m_kimi_o_tsutaete_en.cue + .bin
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +57,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
-Do not share patched ROMs.
+Tools and English translation: MIT. The original Japanese text in `script/` is Nexus Interact's and is included only so
+the translation can be checked against it. m [emu]: Kimi o Tsutaete is (c) 1996 Nexus Interact / DaZZ; this project is
+not affiliated with them. Do not share patched discs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
