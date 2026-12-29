@@ -1,0 +1,29 @@
+# group	wrap	line_max	shot	note
+dialogue	px	240	work/qa/marker/event_route1_intro/final.png	x40 y160/176/192. 40,40,39 cells per page. Arrow at x275.
+choice2	none	40	work/qa/marker/prologue_quiz/final.png	x40..279, two rows 30px apart.
+choice4	px	240	work/qa/marker/diary_choices/final.png	x40..279, one line of 40 each, four rows 20px apart.
+diary	self	18	work/qa/marker/diary_stress/final.png	x32/176, y66..178. Lines 7-8 max 17 beside avatar. Reserve four of 16 for the response.
+response	self	18	work/qa/marker/diary_stress/final.png	Right leaf lines 5..8 when appended to a 12-line entry.
+schedule	none	26	work/qa/marker/daily_ability/final.png	x138..293, y27. Action caption.
+weekday	none	2	work/qa/marker/daily_ability/final.png	x79 y27, between parentheses.
+location	none	16	work/qa/marker/school_map/final.png	x205..300. School destination.
+job	none	16	work/qa/marker/parttime_jobs/final.png	x205 y110, detail panel. List art is separate.
+job_label	none	7	work/qa/marker/weekend_job/final.png	x205 y125, before four-digit pay.
+weekend	none	16	work/qa/marker/weekend_job/final.png	x205 y140, third line of job panel.
+gift	none	16	work/qa/marker/shop_items/final.png	x205 y120. Item detail.
+price	none	7	work/qa/marker/shop_items/final.png	x205 y135, before price digits.
+card	px	132	work/qa/marker/load_menu/final.png	x88 y87/103/118, 22 letters on each line.
+empty_slot	none	8	work/qa/marker/save_test/f004200.png	x90 and x140, fixed ten-byte copies, eight letters each.
+credits	px	264	work/qa/marker/credits/final.png	x16, 44 cells including indentation, 16px line spacing.
+error	px	240	work/qa/marker/error/m1_9999_p1.png	Undefined message via ordinary dialogue. Preserve two decimal arguments.
+date	none	15	work/qa/marker/diary_stress/final.png	x56..145, y46, includes weekday and digits.
+calendar	none	2	work/qa/marker/diary_stress/final.png	Two ASCII digits in the upper calendar.
+diary_weekday	none	2	work/qa/marker/diary_stress/final.png	Two letters both in the upper calendar and in the diary date.
+keyboard	none	2	work/qa/marker/name_entry_kata/final.png	One 12px key in each 16px column, both tabs.
+name_prompt	none	18	work/qa/marker/name_entry_kata/final.png	x25 to first field x139, reserve a space. Fixed template follows.
+birthday_prompt	none	18	work/qa/marker/birthday_entry/final.png	x25 to x139, keep the two date fields.
+blood_prompt	none	18	work/qa/marker/bloodtype_entry/final.png	x25 to x139, fixed blood type field.
+default_name	none	8	work/qa/marker/name_entry_kata/final.png	Four 2-byte keys per name, 18px pitch.
+date_grid	none	4	work/qa/marker/birthday_entry/final.png	Two full-width digits per field.
+default_date	none	4	work/qa/marker/birthday_entry/final.png	Two full-width digits each for month and day.
+default_blood	none	4	work/qa/marker/bloodtype_entry/final.png	AB or a full-width letter plus padding.

@@ -39,6 +39,10 @@ local function init_game_state(cfg)
   local day = cfg.day or 5
   write_str(0x800C2FD0, "\x82\xa4\x82\xa6\x82\xcc")         -- うえの (surname)
   write_str(0x800C2FDA, "\x82\xb1\x82\xa4\x82\xb7\x82\xaf") -- こうすけ (given name)
+  if SURNAME then
+    assert(#SURNAME <= 8)
+    write_str(0x800C2FD0, SURNAME)
+  end
   poke(0x800C2FE4, 10)                                       -- birthday month
   poke(0x800C2FE5, 15)                                       -- birthday day
   poke(0x800C2FE6, 0)                                        -- blood type A
@@ -92,6 +96,7 @@ local SCENES = {
   -- Daily submenus
   school_map        = { mode = "daily_action", route = 0, day = 6, action = 0 },
   parttime_jobs     = { mode = "daily_action", route = 0, day = 5, action = 3 },
+  weekend_job       = { mode = "daily_action", route = 0, day = 5, action = 3, weekend = true },
   shop_items        = { mode = "daily_action", route = 0, day = 5, action = 4, money = 50000 },
   system_menu       = { mode = "daily_action", route = 0, day = 5, action = 6 },
   -- System submenu -> Save / Load / Profile Cards (POLPOL1..4)
@@ -104,6 +109,9 @@ local SCENES = {
   -- Exchange Diary & Reply / Present / Date-Spot Selection (DIARY00, MG01..04, MTP13)
   diary_read        = { mode = "system_sub", route = 0, day = 5, sub = 1,
                         diary_entries = { {1000, 1001}, {1002, 1003} } },
+  diary_stress      = { mode = "system_sub", route = 0, day = 5, sub = 1,
+                        diary_entries = { {896, 903}, {897, 904} } },
+  diary_choices     = { mode = "prologue_quiz", four = true },
   diary_reply       = { mode = "diary_night", route = 0, day = 9, sub = "reply",
                         items = {0, 1, 2, 3, 4}, diary_entries = { {1000, 1001} } },
   diary_present     = { mode = "diary_night", route = 0, day = 9, sub = "present",
@@ -329,6 +337,15 @@ if cfg ~= nil then
   end)
 
   -- Daily Schedule tab switch or forced action dispatch
+  if cfg.weekend then
+    local moved = false
+    L.on_exec(0x800181C0, function()
+      if moved then return end
+      moved = true
+      L.press("-", 20)
+      L.press("up", 6)
+    end)
+  end
   if cfg.mode == "daily" and cfg.tab == 2 then
     local switched = false
     L.on_exec(0x80016D9C, function()
@@ -409,6 +426,13 @@ if cfg ~= nil then
   -- Prologue quiz: advance opening narration straight onto the choice box (stop when 0x8001F108 fires)
   if cfg.mode == "prologue_quiz" then
     local in_choice = false
+    if cfg.four then
+      -- Exercise the four-way layout with the first diary replies.
+      L.on_exec(0x8001F0C4, function()
+        local p = PCSX.getRegisters().GPR.n.s3
+        for i = 0, 3 do poke16(p + 0x16 + 8*i, 899+i) end
+      end)
+    end
     L.on_exec(0x8001F108, function()
       if not in_choice then
         in_choice = true
@@ -455,12 +479,12 @@ if cfg ~= nil then
         end
       end
     end)
-    -- At wait_confirm (0x8001CBAC): schedule a shot after 3 frames, then press circle to advance!
+    -- Let the first page finish drawing before capturing and advancing.
     L.on_exec(0x8001CBAC, function()
       if v_in_box then
         v_page = v_page + 1
-        v_wait_shot = L.frame + 3
-        L.press("-", 5)
+        v_wait_shot = L.frame + 10
+        L.press("-", 12)
         L.press("circle", 6)
       end
     end)
@@ -476,6 +500,21 @@ if cfg ~= nil then
       end
     end)
   end
+end
+
+if TRACE_BOX then
+  local seen = {}
+  local function half(a) return peek(a) + 256*peek(a+1) end
+  L.on_exec(0x80030518, function()
+    local r = PCSX.getRegisters().GPR.n
+    local p = r.a0
+    local key = string.format("%08X %08X", tonumber(r.ra), tonumber(p))
+    if seen[key] then return end
+    seen[key] = true
+    L.log(string.format("BOX %s xy=%d,%d rect=%d,%d..%d,%d cap=%d", key,
+      half(p+0x18), half(p+0x1A), half(p+0x20), half(p+0x24),
+      half(p+0x22), half(p+0x26), half(p+0x44)))
+  end)
 end
 
 local last

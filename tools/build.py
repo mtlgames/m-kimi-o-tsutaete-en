@@ -1,4 +1,5 @@
 """Build a single BIN/CUE from the supported five-track PS1 dump."""
+import argparse
 import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -35,11 +36,18 @@ def repack(stage: Path, cue: Path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--marker", action="store_true", help="Build the English engine with stress markers")
+    args = parser.parse_args()
     with TemporaryDirectory() as tmp:
         stage = Path(tmp)
         unpack(stage)
+        if args.marker:
+            from marker import patch_tree
+            patch_tree(stage / "tree")
         repack(stage, OUTPUT)
-    print(f"Built {OUTPUT} (original Japanese, identity build)")
+    kind = "English markers" if args.marker else "original Japanese, identity build"
+    print(f"Built {OUTPUT} ({kind})")
 
 
 if __name__ == "__main__":

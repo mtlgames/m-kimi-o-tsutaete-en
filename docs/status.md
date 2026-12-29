@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4 passed 2026-12-29). The identity build is still in Japanese.
+- **Phase:** 6. Translation and graphics redraws, not started (phase 5 passed 2026-12-29). The current disc is a marker build.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -13,9 +13,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (2026-12-29) passed `python -X utf8 -m pytest -q tests/test_identity.py`. Fresh extraction and rebuild with `tools/build.py` and mkpsxiso v2.30 reproduced all five tracks byte for byte and verified their CUE indexes. The combined BIN has SHA-1 `089a15df513aec1b66005dd6319cac7856209f8b`. Cold boot reached the title menu (`work/qa/smoke/final.png`).
     - `tools/bdp.py` repacks all 393 BDPs exactly and round-trips all 313 F1 payloads. Preserve stored bytes for unchanged entries. Fresh compression may choose different references. `tools/check.py` passed all 9 tests.
   - Phase 4 (2026-12-29) passed `python -X utf8 -m pytest -q tests/test_extract.py` (5 tests). `python -X utf8 tools/check.py` passed all 14 tests. `tools/extract.py` wrote 5,418 message slots and 497 EXE strings to `script/`. Verified exact reconstruction against a fresh unpack, all 21 EXE ranges, 700 pointers and 22 inline references. See `docs/re/text.md` for the schema and scan limits.
-- **Next:** phase 5 (Engine spike and marker build).
-  - Read the skill's pipeline marker and PS1 sections. Test the existing half-width font, patch both dialogue loops for single-byte text, and check the player-name expansion and the page waits in `m1_0627` and `m3_0234`. Keep the Japanese source fields and the identity build test intact.
-  - Build with ID markers for player-facing text, preserve data rows and verify the keyboard and save title separately. Cold boot, measure every box in the emulator and run the width gate before translation. The extraction check cannot detect code-built text or Japanese baked into images.
+  - Phase 5 (2026-12-29) passed `python -X utf8 tools/check_marker.py`. All 21 cold boots passed, 5,699 on-disc rows verified including input values and the game-written save title. 28 measured text groups, zero boxes.py problems. Verified ASCII pixels, both print paths, the page waits in m1_0627 and m3_0234, names, choices, diary and menus. 17 tests passed. Marker BIN SHA-1 `934a3ec5f21ccbf6d582f8a2fb6dd235a6293b8e`. The identity build remains available without --marker.
+- **Next:** phase 6. Read the skill's translation and graphics references, `docs/re/engine.md`, `docs/boxes.tsv`, `docs/re/graphics.md` and the project rulings. Prepare the glossary, batches, redraw inventory, briefs and reviews before dispatching the specialist agents. Use Codex through review_agent.py for independent review.
+  - Derive actual choice IDs from EVENT records via `tools/marker.py`, including 640 diary replies. Use `tools/widths.py` for field and page limits. Keep the Japanese round trip. Resolve full default names and the English keyboard. Stat labels and the job list are TIM art. Cover every graphics row and review each chapter.
+  - The marker gate tests layouts and disc content, not every live string or every sprite position. Test real English combinations, save compatibility, heap usage and long credits after insertion. The marker build is not a playable translation.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person at
   the machine. Scripted input works. To try it, run `tools/pcsx/pcsx-redux.exe` and open the disc's `.cue`.
