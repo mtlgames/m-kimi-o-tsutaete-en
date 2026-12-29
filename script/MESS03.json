@@ -109,7 +109,7 @@
  {
   "id": "m3_0009",
   "jp": "{tab}  息切れしてしまったな。",
-  "en": "{tab}  All I got out of that was out of breath.",
+  "en": "{tab}  Now I'm all out of breath.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -265,7 +265,7 @@
  {
   "id": "m3_0022",
   "jp": "{x00}（息切れしてしまったな。",
-  "en": "{x00}: (All I got out of that was out of breath.)",
+  "en": "{x00}: (Now I'm all out of breath.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -337,7 +337,7 @@
  {
   "id": "m3_0028",
   "jp": "{x00}（今日は道路工事のアルバイトだ。",
-  "en": "{x00}: (Today I've got my road work job.)",
+  "en": "{x00}: (I'm doing road work today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -349,7 +349,7 @@
  {
   "id": "m3_0029",
   "jp": "{x00}（今日は警備員のアルバイトだ。",
-  "en": "{x00}: (Today I've got my security guard job.)",
+  "en": "{x00}: (I've got a shift as a security guard today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -361,7 +361,7 @@
  {
   "id": "m3_0030",
   "jp": "{x00}（今日はファーストフードの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my fast food job.)",
+  "en": "{x00}: (I've got a shift at the fast food place today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -373,7 +373,7 @@
  {
   "id": "m3_0031",
   "jp": "{x00}（今日は喫茶店のアルバイトだ。",
-  "en": "{x00}: (Today I've got my coffee shop job.)",
+  "en": "{x00}: (I've got a shift at the coffee shop today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -385,7 +385,7 @@
  {
   "id": "m3_0032",
   "jp": "{x00}（今日はレンタルビデオの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my video rental job.)",
+  "en": "{x00}: (I've got a shift at the video rental store today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -409,7 +409,7 @@
  {
   "id": "m3_0034",
   "jp": "{x00}（なんとか、病気が治ったぞ。{n}　　　　　明日からは健康に気を付けよう。",
-  "en": "{x00}: (Well, I managed to shake that bug. From tomorrow on, I'm taking care of my health.)",
+  "en": "{x00}: (Well, I managed to shake that bug. Starting tomorrow, I'd better take care of my health.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -457,7 +457,7 @@
  {
   "id": "m3_0038",
   "jp": "{x00}（これで、勉強はバッチリなはず。{n}　　　　　帰って早速勉強だ！{k}{n}{x00}（よし、これで問題点は解決した！",
-  "en": "{x00}: (With this, my studies should be all set. Straight home to hit the books!){k}{n}{x00}: (All right, that clears up all my problem spots!)",
+  "en": "{x00}: (With this, I should have my studies covered. Time to head home and hit the books!){k}{n}{x00}: (All right, that clears up everything I was stuck on!)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -469,7 +469,7 @@
  {
   "id": "m3_0039",
   "jp": "{x00}（やっぱり、日本男児たるもの身の{n}　　　　　清潔も考えないと・・・。{k}{n}{x00}（なんだか、顔がしまったような気{n}　　　　　がする。",
-  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (I don't know why, but my face feels kind of firmer.)",
+  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (Somehow, I feel like my face looks a little sharper.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -505,7 +505,7 @@
  {
   "id": "m3_0042",
   "jp": "巣鴨「今、あなたは幻想世界の住人です。{n}　　　いいですか？{n}　　　幻想世界の住人ですよ。{k}{n}巣鴨「そして、あなたは世界の果てに向かっ{n}　　　ています。{k}{n}巣鴨「え、どうしてって？{n}　　　さあ、どうしてでしょうね。{k}{n}巣鴨「あなたが人を殺したから？{n}　　　人を裏切ったから？{n}　　　まあ、理由なんてどうでもいいわ。{k}{n}巣鴨「大きく広がる草原を懸命に走っている{n}　　　と、あなたの目の前の道が２つに分か{n}　　　れていました。{k}{n}巣鴨「片方は街へ、もう片方は山へ続いてい{n}　　　るの。{n}　　　あなたはどちらに向かうかしら？",
-  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you ran for all you were worth across a vast, open plain, the road before you split in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
+  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you run for all you are worth across a vast, open plain, the road before you splits in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -685,7 +685,7 @@
  {
   "id": "m3_0057",
   "jp": "巣鴨「あなたが、石の家に駆け寄ってみると{n}　　　実は誰もいない家だったの。{n}　　　中は荒れはて、ドアもなかったわ。{k}{n}巣鴨「あなたが家の中に入っていくと、机の{n}　　　上にある一冊の本を見つけたの。{k}{n}巣鴨「あなたは、その本に引き込まれるよう{n}　　　に読んでしまったの。{k}{n}巣鴨「その本の内容はどんな物だった？",
-  "en": "Sugamo: You ran up to the stone house, only to find nobody there. Inside it lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
+  "en": "Sugamo: You ran up to the stone house, only to find nobody there. The inside lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -889,7 +889,7 @@
  {
   "id": "m3_0074",
   "jp": "巣鴨「あなたには、あこがれている人がいる{n}　　　みたいね。{n}　　　学校内の年上。{k}{n}巣鴨「でも３年生ではないみたい。{n}　　　そんな・・・、もしかして。{n}　　　えっ、でも私の占いは絶対のはず。{k}{n}巣鴨「何か相談があったら、土曜日に実習棟{n}　　　へ来てね。{n}　　　いつでも待ってるから。",
-  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my fortunes are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
+  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my readings are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -973,7 +973,7 @@
  {
   "id": "m3_0081",
   "jp": "巣鴨「そうねぇ、彼女のあなたに対する感情{n}　　　は完ぺきよ。{n}　　　本当、文句はないわね。",
-  "en": "Sugamo: Let me see... Her feelings for you are perfect. Truly, I can find no fault with them.",
+  "en": "Sugamo: Let me see... Her feelings for you could not be better. Truly, I can find no fault with them.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -997,7 +997,7 @@
  {
   "id": "m3_0083",
   "jp": "巣鴨「彼女の感情は・・・最悪ね。{n}　　　何か彼女の気に障ることでもしたのか{n}　　　しら？{k}{n}巣鴨「胸に手を当てて考えてみる必要がある{n}　　　わね。",
-  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you place a hand on your heart and think it over.",
+  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you take a good, hard look at yourself.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1273,7 +1273,7 @@
  {
   "id": "m3_0106",
   "jp": "川崎「こんな所で何やってんだよ。{n}　　　まさか、俺に会いに来たなんて言うん{n}　　　じゃないだろうな。{k}{n}川崎「俺はおまえになんて用もなければ会い{n}　　　たくもないんだ。",
-  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure ain't got any wish to see you.",
+  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure don't wanna see your face.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1357,7 +1357,7 @@
  {
   "id": "m3_0113",
   "jp": "綾瀬「あれっ、{x00}。{n}　　　こんな所で何やってるんだよ。{k}{n}綾瀬「ホントにお前って暇そうだな。{n}　　　時々その性格がうらやましく思えてく{n}　　　るよ。",
-  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that about ya.",
+  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that easygoin' streak of yours.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1369,7 +1369,7 @@
  {
   "id": "m3_0114",
   "jp": "両国「オッス！{n}　　　{x00}、体鍛えてるか？{k}{n}両国「お前もちゃんとトレーニングさえすれ{n}　　　ば、俺のようにたくましい男になれる{n}　　　ぜ！{k}{n}両国「今から俺と一緒に筋トレするか。",
-  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a hunk of man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
+  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a big, strapping man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1381,7 +1381,7 @@
  {
   "id": "m3_0115",
   "jp": "神楽坂「ハロー、{x00}。{n}　　　　あなた、こんな所で何してんの？{k}{n}神楽坂「暇なんでしょ？{n}　　　　もし良かったらちょっと手伝ってく{n}　　　　れないかな。{k}{n}神楽坂「あっキミ、美女の前でエスケープは{n}　　　　いけないなぁ。",
-  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No escape in front of a beautiful woman!",
+  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No making your escape in front of a beautiful woman!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1393,7 +1393,7 @@
  {
   "id": "m3_0116",
   "jp": "新橋「あれっ、{x00}君。{n}　　　こんな所で何をしているの？{k}{n}新橋「もしかして、私に会いに来たの？{k}{n}新橋「残念だけど今はあなたの相手をしてる{n}　　　程、私は暇じゃないの。{k}{n}新橋「それじゃあまたね。",
-  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm on the clock. No time to keep you company.{k}{n}Shinbashi: Catch you later!",
+  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm swamped. No time to keep you company right now.{k}{n}Shinbashi: Catch you later!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1405,7 +1405,7 @@
  {
   "id": "m3_0117",
   "jp": "幕張「やあ、{x00}君。{n}　　　今日はいいものを見せてあげよう。{k}{n}幕張「えっ、何かって？{n}　　　今流行の少女漫画さ。{k}{n}幕張「え、今はいいって？{n}　　　じゃあ今度部室に来たときにでも見せ{n}　　　てあげようじゃないか。",
-  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Behold! The girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
+  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Why, none other than the girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1441,7 +1441,7 @@
  {
   "id": "m3_0120",
   "jp": "羽田「{x00}さん、こんにちは。{n}　　　今年もあと少しで終わってしまいます{n}　　　ね。{k}{n}羽田「私の高校生活も、あと数ヶ月。{n}　　　ちょっぴり、さみしい気がします。",
-  "en": "Haneda: Good day, {x00}-san. This year, too, will be over in just a little while.{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
+  "en": "Haneda: Good day, {x00}-san. The year will be over in just a little while, will it not?{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1465,7 +1465,7 @@
  {
   "id": "m3_0122",
   "jp": "川崎「なんだよ、俺に何か用でもあるのか？{k}{n}川崎「でも、俺はお前に用はない。{k}{n}川崎「わかったらとっとと神聖なフィールド{n}　　　から消えろよ。",
-  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
+  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' to do with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1645,7 +1645,7 @@
  {
   "id": "m3_0137",
   "jp": "幕張「{x00}君。{n}　　　僕ね、最近とっても可愛い子を見つけ{n}　　　たんだ。{k}{n}幕張「その子は神谷さんっていって、一年生{n}　　　なんだけどとっても可愛いんだ。{n}　　　でも、僕には関係ないけどね。",
-  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. Only a first-year, and yet so very cute! N-Not that it's any concern of mine, of course.",
+  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. She's a first-year, and oh, so very cute! N-Not that it's any concern of mine, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1861,7 +1861,7 @@
  {
   "id": "m3_0155",
   "jp": "九段「神谷さんって元気ですわね。{k}{n}九段「いつまでもあの元気を保っていて欲し{n}　　　いものですわ。{k}{n}九段「神谷さんを見ていると私まで元気にな{n}　　　ってしまいます。",
-  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find myself growing lively as well.",
+  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find my own spirits lifted as well.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1921,7 +1921,7 @@
  {
   "id": "m3_0160",
   "jp": "神保「やあ、{x00}君。{n}　　　君は武蔵野さんが好きなのかい？{k}{n}神保「なぁに、隠さなくてもわかってるよ。{n}　　　君と僕の仲じゃないか。{k}{n}神保「何かいい情報があったら教えてあげる{n}　　　よ。",
-  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We go back a ways, you and I.{k}{n}Jinbo: If I come across any good information, I'll let you know.",
+  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We're pals, aren't we?{k}{n}Jinbo: If I come across any good information, I'll let you know.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1945,7 +1945,7 @@
  {
   "id": "m3_0162",
   "jp": "吉祥寺「おや、{x00}君。{n}　　　　最近、武蔵野さんと仲がいいみたい{n}　　　　だね。{k}{n}吉祥寺「でも、それは君が幼なじみであるか{n}　　　　らであって、決して好意を持ってい{n}　　　　るわけではない。{k}{n}吉祥寺「彼女の目を見ればわかるよ。",
-  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she is fond of you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
+  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she has feelings for you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2089,7 +2089,7 @@
  {
   "id": "m3_0174",
   "jp": "吉祥寺「{x00}君。{n}　　　　どうやら武蔵野さんは神保君のこと{n}　　　　が好きらしい。{k}{n}吉祥寺「結局、彼女の瞳には君も、僕も映っ{n}　　　　ていなかったのか。",
-  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, neither you nor I was ever reflected in those eyes of hers.",
+  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, she had eyes for neither you nor me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2113,7 +2113,7 @@
  {
   "id": "m3_0176",
   "jp": "神保「{x00}君。{n}　　　友情と恋とは両立できなかったみたい{n}　　　だ。{k}{n}神保「そのことについては謝らせてくれ。{n}　　　でも彼女はゆずれない。{n}　　　今の僕には彼女が必要なんだ。",
-  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: Let me apologize for that much. But I can't give her up. Right now, I need her.",
+  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: For that, I owe you an apology. But I can't give her up. Right now, I need her.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2233,7 +2233,7 @@
  {
   "id": "m3_0186",
   "jp": "国立「{x00}先輩！{n}　　　いい加減に羽田先輩に付きまとうのは{n}　　　やめて下さい。{k}{n}国立「いい加減にしないと私達、羽田親衛隊{n}　　　が黙っていませんよ。",
-  "en": "Kunitachi: {x00}-senpai! Kindly put an end to this trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
+  "en": "Kunitachi: {x00}-senpai! Enough is enough. Kindly stop trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2269,7 +2269,7 @@
  {
   "id": "m3_0189",
   "jp": "両国「よっ、親友！{n}　　　体鍛えてるか？{k}{n}両国「そう言えばお前の好きな羽田のことで{n}　　　な、いい情報をつかんだぞ。{k}{n}両国「どうやら、あの羽田。{n}　　　恋占いが好きだって話だぜ。",
-  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Speaking of which, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
+  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Oh yeah, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2353,7 +2353,7 @@
  {
   "id": "m3_0196",
   "jp": "巣鴨「ねえ、{x00}君。{k}{n}巣鴨「この前、放課後に羽田さん見かけたん{n}　　　だけど、なんだか思いつめた顔をして{n}　　　いたわよ。{k}{n}巣鴨「そうそう。話は変わるけど、羽田さん{n}　　　から不思議な波動を感じるの。{k}{n}巣鴨「もちろん、私の直感だけどね。",
-  "en": "Sugamo: Tell me, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
+  "en": "Sugamo: A moment, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2485,7 +2485,7 @@
  {
   "id": "m3_0207",
   "jp": "新橋「あ、ちょっと待って。{n}　　　{x00}君、最近は誰の情報を集めて{n}　　　るのかしら？{k}{n}新橋「何か禁じられた愛ってやつの予感がす{n}　　　るんだけどなぁ。{k}{n}新橋「面白そうだから私もしばらくは赤坂先{n}　　　生のことを調べてみるけどね。",
-  "en": "Shinbashi: Hold it right there! {x00}-kun, whose information are you gathering these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
+  "en": "Shinbashi: Hold it right there! {x00}-kun, who've you been asking around about these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2605,7 +2605,7 @@
  {
   "id": "m3_0217",
   "jp": "羽田「{x00}さん。{n}　　　赤坂先生、今度お見合いするそうよ。{k}{n}羽田「でも諦めてはいけません。{n}　　　頑張ればきっと先生も気付いてくれる{n}　　　はずですわ。{k}{n}羽田「私も応援しますから頑張ってください{n}　　　ね。",
-  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to notice you.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
+  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to realize how you feel.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2805,7 +2805,7 @@
  {
   "id": "m3_0234",
   "jp": "{x00}（でも、僕は電車通学であることも{n}　　　　　あって、放課後に部活を行なう時{n}　　　　　間がなかった。{k}{n}{x00}（羽田さんの誘いもあったが、結局{n}　　　　　演劇部には入らなかった。{k}",
-  "en": "{x00}: (But I commute by train, among other things, so I had no time for a club after school.){k}{n}{x00}: (Haneda-san did invite me, but in the end I never joined the drama club.){k}",
+  "en": "{x00}: (But between my train commute and everything else, I had no time for a club after school.){k}{n}{x00}: (Haneda-san did invite me, but in the end I never joined the drama club.){k}",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2948,7 +2948,7 @@
  {
   "id": "m3_0247",
   "jp": "神谷「ありがとうございます！センパイ。",
-  "en": "Kamiya: Thank you so much! Senpai.",
+  "en": "Kamiya: Thank you so much, Senpai!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3157,7 +3157,7 @@
  {
   "id": "m3_0266",
   "jp": "{x00}（どうしたんだろう？{n}　　　　　羽田さん、元気がないな・・・。{k}{n}羽田「ところで、{x00}さん？{k}{n}{x00}「は、はいっ！！{k}{n}羽田「私の発声練習見ましたわよね？{k}{n}{x00}「い、いや・・・ほんのちょっと。{k}{n}羽田「見たんですね？{k}{n}{x00}「はっ、はいっ！{n}　　　　　拝見させていただきました！{k}{n}羽田「そう・・・見たのですね・・・。{k}{n}{x00}「・・・あのぅ・・・それが何か？{n}　　　　（やば・・・なんか怒ってる。{n}　　　　　逃げちゃおっかな。{k}{n}羽田「思い切って、お尋ねいたしますが。{n}　　　私・・・。{n}　　　変じゃありませんでしたか？{k}{n}{x00}「へっ？変って何が？{k}{n}羽田「とぼけないでください。{n}　　　私の声が、ですわ。",
-  "en": "{x00}: (What's wrong? Haneda-san seems kinda down...){k}{n}Haneda: By the way, {x00}-san?{k}{n}{x00}: Y-Yes!!{k}{n}Haneda: You saw my vocal exercises, did you not?{k}{n}{x00}: N-No... Well, just a tiny bit.{k}{n}Haneda: You did see them?{k}{n}{x00}: Y-Yes, ma'am! I had the honor of observing them!{k}{n}Haneda: I see... So you saw...{k}{n}{x00}: ...Um... Is that a problem? (Uh-oh... I think she's mad. Maybe I should make a run for it.){k}{n}Haneda: I shall be bold and ask you outright. Was I... Was I not strange?{k}{n}{x00}: Huh? Strange how?{k}{n}Haneda: Please do not play innocent. I am speaking of my voice.",
+  "en": "{x00}: (What's wrong? Haneda-san seems kinda down...){k}{n}Haneda: By the way, {x00}-san?{k}{n}{x00}: Y-Yes!!{k}{n}Haneda: You saw my vocal exercises, did you not?{k}{n}{x00}: N-No... Well, just a tiny bit.{k}{n}Haneda: You did see them?{k}{n}{x00}: Y-Yes, ma'am! I had the honor of observing them!{k}{n}Haneda: I see... So you saw...{k}{n}{x00}: ...Um... Is that a problem? (Uh-oh... I think she's mad. Maybe I should make a run for it.){k}{n}Haneda: I shall be bold and ask you outright. I... Did I not seem strange to you?{k}{n}{x00}: Huh? Strange how?{k}{n}Haneda: Please do not play innocent. I am speaking of my voice.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3234,7 +3234,7 @@
  {
   "id": "m3_0273",
   "jp": "羽田「そうですわね。{n}　　　私、あなたには、つい無理なお願いを{n}　　　してしまいますね。",
-  "en": "Haneda: You are right. With you, I always seem to end up asking the unreasonable.",
+  "en": "Haneda: You are right. I do seem to have a habit of asking too much of you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3267,7 +3267,7 @@
  {
   "id": "m3_0276",
   "jp": "羽田「実は、私・・・。{n}　　　最近、声がうまくでないんですの。{n}　　　努力しておりますのに・・・。{k}{n}羽田「声に張りがないというか、以前のよう{n}　　　な声がでなくって・・・。{n}　　　私、もうだめかもしれない。",
-  "en": "Haneda: The truth is, I... Lately, my voice will not come out as it should. And I have been working so hard...{k}{n}Haneda: It lacks strength, I suppose. I cannot produce the voice I used to have... Perhaps I am finished.",
+  "en": "Haneda: The truth is, I... Lately, my voice will not come out as it should. And I have been working so hard...{k}{n}Haneda: It lacks strength, I suppose. I cannot seem to bring forth the voice I once had... Perhaps I am finished.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3322,7 +3322,7 @@
  {
   "id": "m3_0281",
   "jp": "羽田「・・・おっしゃる通りですわ。{n}　　　私、甘えていました。{n}　　　もう少し・・・努力してみます。{k}{n}羽田「それでは、これで失礼いたします。{n}　　　ごめんなさいね、{n}　　　色々聞いてしまって・・・。",
-  "en": "Haneda: ...It is just as you say. I was relying on others too much. I shall try... a little harder.{k}{n}Haneda: Well then, please excuse me. I am sorry to have asked you so many things...",
+  "en": "Haneda: ...It is just as you say. I was relying on you too much. I shall try... a little harder.{k}{n}Haneda: Well then, please excuse me. I am sorry to have asked you so many things...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3421,7 +3421,7 @@
  {
   "id": "m3_0290",
   "jp": "羽田「チームの皆さんにご迷惑を{n}　　　かけないようになりたいんです。{n}　　　どうかお願いいたします。",
-  "en": "Haneda: I wish to stop being a burden to everyone on my team. I beg of you, please help me.",
+  "en": "Haneda: I wish to play well enough not to be a burden to my teammates. I beg of you, please help me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3443,7 +3443,7 @@
  {
   "id": "m3_0292",
   "jp": "羽田「おイヤですか？{n}　　　私、努力いたしますから、{n}　　　お願いいたします。",
-  "en": "Haneda: Does the idea displease you? I promise to work hard, so please, I ask you.",
+  "en": "Haneda: Does the idea displease you? I promise to work hard, so please, I implore you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3498,7 +3498,7 @@
  {
   "id": "m3_0297",
   "jp": "「とりあえず、レシーブから始めようか？」",
-  "en": "\"Shall we start with receiving, for now?\"",
+  "en": "\"First off, how about we start with receiving?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3652,7 +3652,7 @@
  {
   "id": "m3_0311",
   "jp": "羽田「そうですか・・・。{n}　　　努力はしたんですが・・・。{n}　　　まだ付き合っていただけますか？",
-  "en": "Haneda: I see... And I did try so hard... Would you keep me company a while longer?",
+  "en": "Haneda: I see... And I did try so hard... Would you practice with me a little longer?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3674,7 +3674,7 @@
  {
   "id": "m3_0313",
   "jp": "{x00}「あっ、羽田さん！{n}　　　　　羽田さんの試合、次だったよね。{n}　　　　　応援するから、がんばってね！！{k}{n}羽田「{x00}さん、私、がんばりますわ。{n}　　　でも、いやな予感がするんです。{n}　　　よくないことが起こりそうですわ。",
-  "en": "{x00}: Oh, Haneda-san! Your match is next, right? I'll be cheering, so go get 'em!!{k}{n}Haneda: {x00}-san, I shall do my best. And yet, I have an unpleasant premonition. Something bad is going to happen.",
+  "en": "{x00}: Oh, Haneda-san! Your match is next, right? I'll be cheering, so go get 'em!!{k}{n}Haneda: {x00}-san, I shall do my best. And yet, I have an unpleasant premonition. I feel as though something bad is about to happen.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3729,7 +3729,7 @@
  {
   "id": "m3_0318",
   "jp": "羽田「そうかしら？{n}　　　女の勘って、意外に当たりますのよ。{n}　　　きっと、何か事件が起こりますわ！",
-  "en": "Haneda: Will it, I wonder? A woman's intuition is surprisingly accurate. Some incident is sure to occur!",
+  "en": "Haneda: Will it, I wonder? A woman's intuition is surprisingly accurate. Something is bound to happen!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3751,7 +3751,7 @@
  {
   "id": "m3_0320",
   "jp": "羽田「私もそう思うのですが・・・。{n}　　　つい、考えてしまうのです。{n}　　　心が弱いのでしょうね。",
-  "en": "Haneda: I tell myself the same, and yet... I cannot help dwelling on it. I must be weak of heart.",
+  "en": "Haneda: I tell myself the same, and yet... I cannot help dwelling on it. I must be faint of heart.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3872,7 +3872,7 @@
  {
   "id": "m3_0331",
   "jp": "羽田「あわてると怪我をしますよ。{n}　　　それより、手を貸していただけると{n}　　　うれしいのですけれど？",
-  "en": "Haneda: You will hurt yourself if you panic. More importantly, I should be glad if you would lend me a hand.",
+  "en": "Haneda: You will hurt yourself if you panic. I should be glad if you would lend me a hand instead.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3894,7 +3894,7 @@
  {
   "id": "m3_0333",
   "jp": "{x00}「ごめん。{n}　　　　　なんか、僕って気がきかないね。{k}{n}羽田「あまり、気のききすぎる男性ですと、{n}　　　一緒にいて疲れますわ。{k}{n}{x00}「そうかな？{n}　　　　　ま、いいけど。{k}{n}{x00}「もう、手当てはすんだよね。{n}　　　　　まだ痛む？{k}{n}羽田「いえ、それほどは・・・。{n}　　　しばらくは痛いかもしれませんけど、{n}　　　大丈夫です。{k}{n}羽田「それより・・・。",
-  "en": "{x00}: Sorry. I guess I'm not very good at being considerate.{k}{n}Haneda: A man who is too considerate can be tiring to be with.{k}{n}{x00}: You think so? Well, okay.{k}{n}{x00}: They're done treating it, right? Does it still hurt?{k}{n}Haneda: No, not so very much... It may be sore for a while, but I am all right.{k}{n}Haneda: More importantly...",
+  "en": "{x00}: Sorry. I guess I'm not very considerate, huh?{k}{n}Haneda: A man who is too considerate can be tiring to be with.{k}{n}{x00}: You think so? Well, okay.{k}{n}{x00}: They're done treating it, right? Does it still hurt?{k}{n}Haneda: No, not so very much... It may be sore for a while, but I am all right.{k}{n}Haneda: More importantly...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3905,7 +3905,7 @@
  {
   "id": "m3_0334",
   "jp": "羽田「あの・・・、もしよろしければ、{n}　　　今日・・・家まで送っていただけま{n}　　　せんか？{k}{n}{x00}「そんなに悪いの・・・！{k}{n}羽田「そ、そういう訳ではないのですが。{n}　　　お願いできますか？{k}{n}{x00}「うん、わかった。{k}{n}{x00}（僕は羽田さんの手をとると、{n}　　　　　そのまま家まで送っていった。",
-  "en": "Haneda: Um... If it is not too much trouble, would you... see me home today?{k}{n}{x00}: Is it that bad...?!{k}{n}Haneda: N-No, it is not that, exactly. May I ask it of you?{k}{n}{x00}: Yeah, sure.{k}{n}{x00}: (I took Haneda-san by the hand, and walked her all the way home like that.)",
+  "en": "Haneda: Um... If it is not too much trouble, would you... see me home today?{k}{n}{x00}: Is it that bad...?!{k}{n}Haneda: N-No, it is not that, exactly. Would you be so kind?{k}{n}{x00}: Yeah, sure.{k}{n}{x00}: (I took Haneda-san by the hand, and walked her all the way home like that.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3971,7 +3971,7 @@
  {
   "id": "m3_0340",
   "jp": "武蔵野「あら、彼女におみやげ？{n}　　　　お安くないわねえ。{k}{n}{x00}「そっ、そんなんじゃないよ。{k}{n}武蔵野「あら、そのあわてかた。{n}　　　　ますますあやしいな。{k}{n}武蔵野「誰にも言わないから、白状しなさい{n}　　　　よ。{k}{n}{x00}「だから、{n}　　　　　そんなんじゃないってば・・・。{k}{n}武蔵野「無理しちゃって。{n}　　　　あの交換日記の人でしょう？{k}{n}{x00}「ち、違うよ。{k}{n}武蔵野「本当ね？信じちゃうよ。{k}{n}{x00}「・・・う、うん。{k}{n}武蔵野「それじゃ、私はもう行くね。",
-  "en": "Musashino: Ooh, a souvenir for your girlfriend? Well, aren't you two cozy!{k}{n}{x00}: I-It's not like that!{k}{n}Musashino: Oh? Look how flustered you are. Now I'm even more suspicious.{k}{n}Musashino: I won't tell a soul, so c'mon, confess.{k}{n}{x00}: I'm telling you, it's not like that...{k}{n}Musashino: Quit putting on a brave face. It's the exchange diary girl, right?{k}{n}{x00}: N-No, it isn't.{k}{n}Musashino: Really? I'm gonna believe you, you know.{k}{n}{x00}: ...Y-Yeah.{k}{n}Musashino: Okay then, I'm off.",
+  "en": "Musashino: Ooh, a souvenir for your girlfriend? Well, aren't you two cozy!{k}{n}{x00}: I-It's not like that!{k}{n}Musashino: Oh? Look how flustered you are. Now I'm even more suspicious.{k}{n}Musashino: I won't tell a soul, so c'mon, confess.{k}{n}{x00}: I'm telling you, it's not like that...{k}{n}Musashino: Oh, who do you think you're fooling? It's the exchange diary girl, right?{k}{n}{x00}: N-No, it isn't.{k}{n}Musashino: Really? I'm gonna believe you, you know.{k}{n}{x00}: ...Y-Yeah.{k}{n}Musashino: Okay then, I'm off.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3982,7 +3982,7 @@
  {
   "id": "m3_0341",
   "jp": "武蔵野「あら、彼女におみやげ？{n}　　　　うらやましいわねえ。{k}{n}{x00}（・・・見つかった・・・。{k}{n}武蔵野「あ、ひっどーい。{n}　　　　無視することないじゃない。{n}　　　　ねえねえ、誰のおみやげなの？{k}{n}{x00}「さあ、誰のでしょう？{k}{n}武蔵野「あのショートのかわいい後輩の子？{n}　　　　それとも、演劇部のキレイな先輩？{k}{n}{x00}「それよりさあ、こーいうのって{n}　　　　　プレゼントされるとどう？{k}{n}武蔵野「どれどれ・・・。{n}　　　　へー、キレイねえ。{n}　　　　うん、これだったら喜ぶと思うよ！{k}{n}{x00}「そっか、ありがと。{n}　　　　　参考になったよ。{k}{n}武蔵野「へへ、感謝しなさい。{n}　　　　ところで、私には何をプレゼントし{n}　　　　てくれるのかなあ？{k}{n}{x00}「へ？なんで僕が武蔵野さんにプレ{n}　　　　　ゼントしなきゃならないの？{k}{n}武蔵野「アドバイス料。{k}{n}{x00}「うーん・・・。{k}{n}武蔵野「なんてね。{n}　　　　冗談だから安心しなさい。{k}{n}武蔵野「それじゃ、私はもう行くよ。{n}　　　　彼女によろしくね！",
-  "en": "Musashino: Ooh, a souvenir for your girlfriend? Lucky girl!{k}{n}{x00}: (...Busted...){k}{n}Musashino: Hey, that's so mean! You don't have to ignore me. C'mon, c'mon, who's it for?{k}{n}{x00}: Who knows? Who could it be?{k}{n}Musashino: That cute junior with the short hair? Or the pretty senpai from the drama club?{k}{n}{x00}: Never mind that. How would you feel if someone gave you something like this?{k}{n}Musashino: Lemme see... Wow, it's so pretty. Yep, I think she'd be happy with this!{k}{n}{x00}: Yeah? Thanks. That's a big help.{k}{n}Musashino: Heh, you'd better be grateful. By the way, what are you gonna give me for a present, hmm?{k}{n}{x00}: Huh? Why do I have to give you a present, Musashino-san?{k}{n}Musashino: Consulting fee.{k}{n}{x00}: Hmm...{k}{n}Musashino: Just kidding. It's a joke, so relax.{k}{n}Musashino: Okay then, I'm off. Say hi to her for me!",
+  "en": "Musashino: Ooh, a souvenir for your girlfriend? Lucky girl!{k}{n}{x00}: (...Busted...){k}{n}Musashino: Hey, that's so mean! You don't have to ignore me. C'mon, c'mon, who's it for?{k}{n}{x00}: Who knows? Who could it be?{k}{n}Musashino: That cute first-year with the short hair? Or the pretty third-year from the drama club?{k}{n}{x00}: Never mind that. How would you feel if someone gave you something like this?{k}{n}Musashino: Lemme see... Wow, it's so pretty. Yep, I think she'd be happy with this!{k}{n}{x00}: Yeah? Thanks. That's a big help.{k}{n}Musashino: Heh, you'd better be grateful. By the way, what are you gonna give me for a present, hmm?{k}{n}{x00}: Huh? Why do I have to give you a present, Musashino-san?{k}{n}Musashino: Consulting fee.{k}{n}{x00}: Hmm...{k}{n}Musashino: Just kidding. It's a joke, so relax.{k}{n}Musashino: Okay then, I'm off. Say hi to her for me!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3993,7 +3993,7 @@
  {
   "id": "m3_0342",
   "jp": "武蔵野「あら、彼女におみやげ？{n}　　　　お安くないわねえ。{k}{n}{x00}「そっ、そんなんじゃないよ。{k}{n}武蔵野「あら、そのあわてかた。{n}　　　　ますますあやしいな。{k}{n}武蔵野「誰にも言わないから、白状しなさい{n}　　　　よ。{k}{n}{x00}「だから、{n}　　　　　そんなんじゃないってば・・・。{k}{n}武蔵野「無理しちゃって。{n}　　　　あの交換日記の人なんでしょう？{k}{n}{x00}「ち、違うよ。{k}{n}武蔵野「本当ね？信じちゃうよ。{k}{n}{x00}「・・・う、うん。{k}{n}武蔵野「それじゃ、私はもう行くね。",
-  "en": "Musashino: Ooh, a souvenir for your girlfriend? Well, aren't you two cozy!{k}{n}{x00}: I-It's not like that!{k}{n}Musashino: Oh? Look how flustered you are. Now I'm even more suspicious.{k}{n}Musashino: I won't tell a soul, so c'mon, confess.{k}{n}{x00}: I'm telling you, it's not like that...{k}{n}Musashino: Quit putting on a brave face. It's that exchange diary girl, isn't it?{k}{n}{x00}: N-No, it isn't.{k}{n}Musashino: Really? I'm gonna believe you, you know.{k}{n}{x00}: ...Y-Yeah.{k}{n}Musashino: Okay then, I'm off.",
+  "en": "Musashino: Ooh, a souvenir for your girlfriend? Well, aren't you two cozy!{k}{n}{x00}: I-It's not like that!{k}{n}Musashino: Oh? Look how flustered you are. Now I'm even more suspicious.{k}{n}Musashino: I won't tell a soul, so c'mon, confess.{k}{n}{x00}: I'm telling you, it's not like that...{k}{n}Musashino: Oh, who do you think you're fooling? It's that exchange diary girl, isn't it?{k}{n}{x00}: N-No, it isn't.{k}{n}Musashino: Really? I'm gonna believe you, you know.{k}{n}{x00}: ...Y-Yeah.{k}{n}Musashino: Okay then, I'm off.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4004,7 +4004,7 @@
  {
   "id": "m3_0343",
   "jp": "武蔵野「あら、彼女におみやげ？{n}　　　　うらやましいわねえ。{k}{n}{x00}（・・・見つかった・・・。{k}{n}武蔵野「あ、ひどーい。{n}　　　　無視することないじゃない。{n}　　　　ねえねえ、誰のおみやげなの？{k}{n}{x00}「さあ、誰のでしょう？{k}{n}武蔵野「あのショートのかわいい後輩の子？{n}　　　　それとも、演劇部のキレイな先輩？{k}{n}{x00}「それよりさあ、こーいうのって{n}　　　　　プレゼントされるとどう？{k}{n}武蔵野「どれどれ・・・。{n}　　　　わ、かわいい！{n}　　　　にゃーにゃーいってるよ！！{k}{n}武蔵野「うん、これだったら喜ぶと思うよ！{k}{n}{x00}「そっか、ありがと。{n}　　　　　参考になったよ。{k}{n}武蔵野「へへ、感謝しなさい。{n}　　　　ところで、私には何をプレゼントし{n}　　　　てくれるのかなあ？{k}{n}{x00}「へ？なんで僕が武蔵野さんにプレ{n}　　　　　ゼントしなきゃならないの？{k}{n}武蔵野「アドバイス料。{k}{n}{x00}「うーん・・・。{k}{n}武蔵野「なんてね、{n}　　　　冗談だから安心しなさい。{k}{n}武蔵野「それじゃ、私はもう行くね。{n}　　　　彼女によろしく！",
-  "en": "Musashino: Ooh, a souvenir for your girlfriend? Lucky girl!{k}{n}{x00}: (...Busted...){k}{n}Musashino: Hey, that's mean! You don't have to ignore me. C'mon, c'mon, who's it for?{k}{n}{x00}: Who knows? Who could it be?{k}{n}Musashino: That cute junior with the short hair? Or the pretty senpai from the drama club?{k}{n}{x00}: Never mind that. How would you feel if someone gave you something like this?{k}{n}Musashino: Lemme see... Aw, how cute! It's going \"meow, meow\"!!{k}{n}Musashino: Yep, I think she'd be happy with this!{k}{n}{x00}: Yeah? Thanks. That's a big help.{k}{n}Musashino: Heh, you'd better be grateful. By the way, what are you gonna give me for a present, hmm?{k}{n}{x00}: Huh? Why do I have to give you a present, Musashino-san?{k}{n}Musashino: Consulting fee.{k}{n}{x00}: Hmm...{k}{n}Musashino: Just kidding, it's a joke, so relax.{k}{n}Musashino: Okay then, I'm off. Say hi to her for me!",
+  "en": "Musashino: Ooh, a souvenir for your girlfriend? Lucky girl!{k}{n}{x00}: (...Busted...){k}{n}Musashino: Hey, that's mean! You don't have to ignore me. C'mon, c'mon, who's it for?{k}{n}{x00}: Who knows? Who could it be?{k}{n}Musashino: That cute first-year with the short hair? Or the pretty third-year from the drama club?{k}{n}{x00}: Never mind that. How would you feel if someone gave you something like this?{k}{n}Musashino: Lemme see... Aw, how cute! It's going \"meow, meow\"!!{k}{n}Musashino: Yep, I think she'd be happy with this!{k}{n}{x00}: Yeah? Thanks. That's a big help.{k}{n}Musashino: Heh, you'd better be grateful. By the way, what are you gonna give me for a present, hmm?{k}{n}{x00}: Huh? Why do I have to give you a present, Musashino-san?{k}{n}Musashino: Consulting fee.{k}{n}{x00}: Hmm...{k}{n}Musashino: Just kidding! You can relax.{k}{n}Musashino: Okay then, I'm off. Say hi to her for me!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4092,7 +4092,7 @@
  {
   "id": "m3_0351",
   "jp": "羽田「あら、改まってなにかしら？{k}{n}{x00}「今日の遠足のおみやげです。{k}{n}羽田「くすっ。{n}　　　照れているのかしら、{x00}さんっ{n}　　　たら・・・。{k}{n}{x00}「そ、そう？{k}{n}羽田「わざわざ、私のために買ってきてくだ{n}　　　さったのね。{n}　　　うれしいですわ。{k}{n}{x00}「どういたしまして・・・。{k}{n}羽田「どうも、ありがとうございます。{k}{n}{x00}「めっそうもございません。{k}{n}羽田「もう、だめ・・・ごめんなさい。{n}　　　うふふふふ。{n}　　　なんだかおかしいわ。{k}{n}{x00}「そんなに笑うことないじゃない、{n}　　　　　・・・くく、わはははっ、僕まで{n}　　　　　おかしくなって来ちゃったよ。",
-  "en": "Haneda: Oh my, why so formal all of a sudden?{k}{n}{x00}: It is a souvenir of today's outing.{k}{n}Haneda: Tee-hee. Could it be that you are shy, {x00}-san?{k}{n}{x00}: Y-You think so?{k}{n}Haneda: You went to the trouble of buying this just for me. I am delighted.{k}{n}{x00}: You are most welcome...{k}{n}Haneda: I thank you very kindly.{k}{n}{x00}: Perish the thought, my lady.{k}{n}Haneda: Oh, I cannot... Forgive me. Hahahaha! This is simply too funny.{k}{n}{x00}: You don't have to laugh that hard... Pfft, wahahaha! Now you've got me doing it, too.",
+  "en": "Haneda: Oh my, why so formal all of a sudden?{k}{n}{x00}: It is a souvenir of today's outing.{k}{n}Haneda: Tee-hee. Could it be that you are shy, {x00}-san?{k}{n}{x00}: Y-You think so?{k}{n}Haneda: You went to the trouble of buying this just for me. I am delighted.{k}{n}{x00}: You are most welcome...{k}{n}Haneda: I thank you very kindly.{k}{n}{x00}: Oh, the honor is all mine, my lady.{k}{n}Haneda: Oh, I cannot... Forgive me. Hahahaha! This is simply too funny.{k}{n}{x00}: You don't have to laugh that hard... Pfft, wahahaha! Now you've got me doing it, too.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4103,7 +4103,7 @@
  {
   "id": "m3_0352",
   "jp": "羽田「あら、本当？{n}　　　どうもありがとう。{k}{n}{x00}「・・・それだけ？{k}{n}羽田「もちろん、とてもうれしいわ。{k}{n}{x00}「それから？{k}{n}羽田「それからって？何かしら？{k}{n}{x00}「なんか、こう全身で喜びを表現す{n}　　　　　るとか、・・・あるでしょ？{k}{n}羽田「喜び方が足りない、とおっしゃるの？{n}　　　変な{x00}さん。{k}{n}羽田「わかっているでしょう？{n}　　　どれだけうれしいか。{k}{n}{x00}「・・・買うのにすごく勇気がいっ{n}　　　　　たのに。{n}　　　　　なんだか、つまんないや・・・。{k}{n}羽田「ごめんなさい。{n}　　　人目が少し気になるの。{n}　　　勇気がないのね、私。",
-  "en": "Haneda: Oh, really? Thank you very much.{k}{n}{x00}: ...That's it?{k}{n}Haneda: I am very happy, of course.{k}{n}{x00}: And?{k}{n}Haneda: And? And what, might I ask?{k}{n}{x00}: You know, like, expressing your joy with your whole body... Something like that?{k}{n}Haneda: Are you saying I do not show my happiness enough? How odd you are, {x00}-san.{k}{n}Haneda: Surely you know? Just how happy I am.{k}{n}{x00}: ...It took me a ton of courage to buy that. Man, what a letdown...{k}{n}Haneda: I am sorry. I am a little conscious of the people around us. I have no courage, do I?",
+  "en": "Haneda: Oh, really? Thank you very much.{k}{n}{x00}: ...That's it?{k}{n}Haneda: I am very happy, of course.{k}{n}{x00}: And?{k}{n}Haneda: And? And what, might I ask?{k}{n}{x00}: You know, like, expressing your joy with your whole body... Something like that?{k}{n}Haneda: Are you saying I do not show my happiness enough? How odd you are, {x00}-san.{k}{n}Haneda: Surely you know just how happy I am?{k}{n}{x00}: ...It took me a ton of courage to buy that. Man, what a letdown...{k}{n}Haneda: I am sorry. I am a little conscious of the people around us. I have no courage, do I?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4125,7 +4125,7 @@
  {
   "id": "m3_0354",
   "jp": "羽田「あっ、{x00}さん！{n}　　　ちょっとお願いがあって、{n}　　　あなたを捜していたんです。{k}{n}{x00}「えっ、なになに？{n}　　　　　羽田さんが僕にお願い？{n}　　　　　何でも言ってください。{k}{n}羽田「このあと、お暇かしら？{k}{n}{x00}「ん、どうして？{n}　　　　　もしや、デートのお誘いですか？{k}{n}羽田「そういうことではないのですが、{n}　　　今度の発表会の練習を見ていただきた{n}　　　くて・・・。{k}{n}{x00}「僕でよければ・・・。{k}{n}羽田「それでは２時に駅前で。{k}{n}{x00}「午後の２時だね・・・。{n}　　　　　って、え！{n}　　　　　じゃ、午後の授業は？{k}{n}羽田「サボタージュ、ってやつですわ。",
-  "en": "Haneda: Ah, {x00}-san! I have a small favor to ask, so I was looking for you.{k}{n}{x00}: Huh, what, what? You need a favor from me, Haneda-san? Ask me anything.{k}{n}Haneda: Are you free after this?{k}{n}{x00}: Hm, why? Could it be you're asking me on a date?{k}{n}Haneda: It is not quite that. I was hoping you would watch me rehearse for our next recital...{k}{n}{x00}: If you're okay with me...{k}{n}Haneda: Then let us meet in front of the station at 2.{k}{n}{x00}: 2 in the afternoon, got it... Wait, what?! Then what about afternoon classes?{k}{n}Haneda: We shall be \"playing hooky,\" as they say.",
+  "en": "Haneda: Ah, {x00}-san! I have a small favor to ask, so I was looking for you.{k}{n}{x00}: Huh, what, what? You need a favor from me, Haneda-san? Ask me anything.{k}{n}Haneda: Are you free after this?{k}{n}{x00}: Hm, why? Could it be you're asking me on a date?{k}{n}Haneda: It is not quite that. I was hoping you would watch me rehearse for our next performance...{k}{n}{x00}: If you're okay with me...{k}{n}Haneda: Then let us meet in front of the station at 2.{k}{n}{x00}: 2 in the afternoon, got it... Wait, what?! Then what about afternoon classes?{k}{n}Haneda: We shall be \"playing hooky,\" as they say.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4180,7 +4180,7 @@
  {
   "id": "m3_0359",
   "jp": "羽田「え、そ、そうでしたか。{n}　　　それはきっと{x00}さんの言葉遣い{n}　　　がうつったのですわ。{k}{n}羽田「あら？うかない顔をして・・・。{n}　　　ほかに、ご用がおありかしら？{k}{n}{x00}「あ。{n}　　　　　いや、ワタクシ永遠に暇でござい{n}　　　　　ます。{k}{n}羽田「では、２時に・・・。",
-  "en": "Haneda: Oh, d-did it? Then I must surely have caught it from your way of speaking, {x00}-san.{k}{n}Haneda: Oh? You look rather glum... Do you have some other engagement?{k}{n}{x00}: Oh. No, ma'am, yours truly is free for all eternity.{k}{n}Haneda: Then I shall see you at 2...",
+  "en": "Haneda: Oh, d-did it? Then your way of speaking must surely have rubbed off on me, {x00}-san.{k}{n}Haneda: Oh? You look rather glum... Do you have some other engagement?{k}{n}{x00}: Oh. No, ma'am, yours truly is free for all eternity.{k}{n}Haneda: Then I shall see you at 2...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4191,7 +4191,7 @@
  {
   "id": "m3_0360",
   "jp": "羽田「え！{n}　　　では・・・最近は何と・・・？{k}{n}{x00}「ええと、ふけるとか・・・。{n}　　　　　あと女子は難しい言葉を使ってる{n}　　　　　よ。{k}{n}羽田「では、フケルにしましょう。{k}{n}{x00}「はあ、でもいいんですか？{k}{n}羽田「ふふふ、大丈夫ですわ。{n}　　　{x00}さんもうまくフケルしてきて{n}　　　くださいね。{k}{n}{x00}（なんか・・・不敵な・・・。",
-  "en": "Haneda: Oh! Then... what do they say these days...?{k}{n}{x00}: Uh, \"ditch,\" I guess... And the girls use some trickier words.{k}{n}Haneda: Then let us \"do a ditch.\"{k}{n}{x00}: Uh, sure, but is that really okay?{k}{n}Haneda: Hehehe, it will be quite all right. Do be sure to do a ditch skillfully yourself, {x00}-san.{k}{n}{x00}: (She's kinda... fearless...)",
+  "en": "Haneda: Oh! Then... what do they say these days...?{k}{n}{x00}: Uh, \"ditch,\" I guess... And the girls use some trickier words.{k}{n}Haneda: Then \"ditch\" it shall be.{k}{n}{x00}: Uh, sure, but is that really okay?{k}{n}Haneda: Hehehe, it will be quite all right. Do be sure to do your ditch skillfully as well, {x00}-san.{k}{n}{x00}: (She's kinda... fearless...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4213,7 +4213,7 @@
  {
   "id": "m3_0362",
   "jp": "羽田「でも、{x00}さんの方が、こういう{n}　　　のはお得意でしょう？{k}{n}{x00}「いや・・・、{n}　　　　　それとこれとは・・・。{k}{n}羽田「うふふ。では、お待ちしてます。",
-  "en": "Haneda: But is this sort of thing not your own specialty, {x00}-san?{k}{n}{x00}: Well... That's one thing, and this is another...{k}{n}Haneda: Hehehe. Then I shall be waiting for you.",
+  "en": "Haneda: But is this sort of thing not your own specialty, {x00}-san?{k}{n}{x00}: Well... That's not really the same thing...{k}{n}Haneda: Hehehe. Then I shall be waiting for you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4235,7 +4235,7 @@
  {
   "id": "m3_0364",
   "jp": "羽田「んもうっ、{x00}さんったら、どう{n}　　　なさったのかしら？{k}{n}羽田「もう、３０分も遅れていますわ。{n}　　　時間にルーズな方なのかしら？{k}{n}羽田「あっ、{x00}さんだわ。{n}　　　あらあら、あんなに走って・・・。",
-  "en": "Haneda: Honestly, {x00}-san! Whatever could have happened to him?{k}{n}Haneda: He is already 30 minutes late. Is he the sort who is careless about time?{k}{n}Haneda: Ah, there is {x00}-san. My, my, look at him run...",
+  "en": "Haneda: Honestly, {x00}-san! Whatever could have happened to him?{k}{n}Haneda: He is already 30 minutes late. Could it be that he is not the punctual sort?{k}{n}Haneda: Ah, there is {x00}-san. My, my, look at him run...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4323,7 +4323,7 @@
  {
   "id": "m3_0372",
   "jp": "羽田「人を待つのも楽しいものですわね。{n}　　　事故にでも遭っているのではと心配で{n}　　　もありましたけれど、ね？",
-  "en": "Haneda: Waiting for someone has its own pleasures. Though I did worry that you might have met with an accident, you see?",
+  "en": "Haneda: Waiting for someone has its own pleasures. Though I did also worry that you might have met with an accident.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4444,7 +4444,7 @@
  {
   "id": "m3_0383",
   "jp": "羽田「なかなか充実した一日でしたわ。{n}　　　どうもありがとうございました。{k}{n}{x00}「いや、僕の方こそ遅れてごめん。{n}　　　　　お詫びにおごるからさ、よかった{n}　　　　　ら、お茶でもしていかない？{k}{n}羽田「本当ですか、うれしいです・・・。{n}　　　感じのいい店を知っているので、{n}　　　私がご案内いたしますわ。",
-  "en": "Haneda: It has been quite a rewarding day. Thank you very much.{k}{n}{x00}: No, I'm the one who should apologize for being late. Let me make it up to you. If you'd like, how about some tea, my treat?{k}{n}Haneda: Really? I should be delighted... I know a rather pleasant place, so allow me to show you the way.",
+  "en": "Haneda: It has been quite a rewarding day. Thank you very much.{k}{n}{x00}: No, no, I'm sorry I was so late. Let me make it up to you. If you'd like, how about some tea, my treat?{k}{n}Haneda: Really? I should be delighted... I know a rather pleasant place, so allow me to show you the way.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4455,7 +4455,7 @@
  {
   "id": "m3_0384",
   "jp": "羽田「おはようございます。{n}　　　今日は、わざわざ来ていただいて、{n}　　　どうもありがとうございます。{k}{n}{x00}「おはよう！{n}　　　　　で、今日はなんなの？{k}{n}羽田「はあ・・・それが・・・。{k}{n}羽田「実は私も、よくは知りませんの。{n}　　　友人に、誰か誘って来るように頼まれ{n}　　　ただけなもので・・・。{k}{n}羽田「あっ、彼女ですわ。{k}{n}友人「みゆきちゃん！サンキュッ！{n}　　　ちゃんと助っ人まで連れてきたか。{k}{n}友人「ご苦労、ご苦労。{n}　　　さっ、行こうか。{k}{n}羽田「あ、あの。{n}　　　どこへ何をしに行くのでしょうか？{k}{n}友人「あれっ、言ってなかったっけ？{k}{n}羽田「はい、うかがってませんわ。{k}{n}友人「教えてなかった？{n}　　　同人誌即売会の手伝いよ。{n}　　　とにかく、会場に行くよ！{k}{n}{x00}（・・・。{k}{n}羽田「あのぅ、お嫌いでしたか？",
-  "en": "Haneda: Good morning. Thank you so much for coming all this way today.{k}{n}{x00}: Morning! So, what's going on today?{k}{n}Haneda: Well... About that...{k}{n}Haneda: To tell the truth, I do not really know, either. A friend merely asked me to bring someone along...{k}{n}Haneda: Ah, there she is.{k}{n}Friend: Miyuki-chan! Thanks a bunch! And you even brought a helper, good girl.{k}{n}Friend: Nice work, nice work. Okay, let's roll!{k}{n}Haneda: U-Um. Where are we going, and what are we to do there?{k}{n}Friend: Huh, didn't I say?{k}{n}Haneda: No, I was not told.{k}{n}Friend: I never told you? We're helping out at a doujinshi fair. Anyway, off to the hall!{k}{n}{x00}: (......){k}{n}Haneda: Um, is it not to your liking?",
+  "en": "Haneda: Good morning. Thank you so much for coming all this way today.{k}{n}{x00}: Morning! So, what's going on today?{k}{n}Haneda: Well... About that...{k}{n}Haneda: To tell the truth, I do not really know, either. A friend merely asked me to bring someone along...{k}{n}Haneda: Ah, there she is.{k}{n}Friend: Miyuki-chan! Thanks a bunch! And you even brought a helper, just like I asked.{k}{n}Friend: Nice work, nice work. Okay, let's roll!{k}{n}Haneda: U-Um. Where are we going, and what are we to do there?{k}{n}Friend: Huh, didn't I say?{k}{n}Haneda: No, I was not told.{k}{n}Friend: I never told you? We're helping out at a doujinshi fair. Anyway, off to the hall!{k}{n}{x00}: (......){k}{n}Haneda: Um, is it not to your liking?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4620,7 +4620,7 @@
  {
   "id": "m3_0399",
   "jp": "「どちらかと言えば、嫌いかな」",
-  "en": "\"If anything, I guess I don't like them.\"",
+  "en": "\"If I had to say, I guess I don't like them.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -4664,7 +4664,7 @@
  {
   "id": "m3_0403",
   "jp": "羽田「私、知っていたら誘いませんでしたの{n}　　　に。{k}{n}{x00}「羽田さんのせいじゃないでしょ？{n}　　　　　気にしないで。{k}{n}{x00}「それよりさ、今日はこれを売らな{n}　　　　　きゃならないんだよ？{k}{n}羽田「そうでしたわね・・・。",
-  "en": "Haneda: Had I known, I would never have invited you.{k}{n}{x00}: It's not your fault, Haneda-san. Don't worry about it.{k}{n}{x00}: Besides, we've gotta sell these today, remember?{k}{n}Haneda: So we do, do we not...",
+  "en": "Haneda: Had I known, I would never have invited you.{k}{n}{x00}: It's not your fault, Haneda-san. Don't worry about it.{k}{n}{x00}: Besides, we've gotta sell these today, remember?{k}{n}Haneda: Oh, yes. So we do...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4708,7 +4708,7 @@
  {
   "id": "m3_0407",
   "jp": "「いいえ、どういたしまして」",
-  "en": "\"Oh, you're very welcome.\"",
+  "en": "\"Not at all.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -4752,7 +4752,7 @@
  {
   "id": "m3_0411",
   "jp": "羽田「私、少し疲れましたわ。{k}{n}友人「大丈夫？　休んでいこうか？{k}{n}羽田「{x00}さん、送って下さる？{k}{n}{x00}「もちろん、喜んで。{k}{n}羽田「ではお先に失礼させていただきます。{n}　　　また、誘ってくださいね。",
-  "en": "Haneda: I am a little tired.{k}{n}Friend: You okay? Wanna rest up before you go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then please forgive us for leaving first. Do invite me again.",
+  "en": "Haneda: I am a little tired.{k}{n}Friend: You okay? Wanna take a break before we go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then please forgive us for leaving first. Do invite me again.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4774,7 +4774,7 @@
  {
   "id": "m3_0413",
   "jp": "羽田「すごかったですね。それにこんなに大{n}　　　勢の人と話をしたのも、初めての経験{n}　　　でしたわ。{k}{n}{x00}「僕もだよ。{k}{n}羽田「本当に、すごい人出でしたものね。{n}　　　私、なんだか酔ったみたいですわ。{k}{n}友人「大丈夫？　休んでいこうか？{k}{n}羽田「{x00}さん、送って下さる？{k}{n}{x00}「もちろん、喜んで。{k}{n}羽田「では、お先に失礼させていただきます{n}　　　わ。{k}{n}羽田「{x00}さん行きましょう。",
-  "en": "Haneda: That was quite something. And it was the first time I have ever spoken with so many people.{k}{n}{x00}: Same here.{k}{n}Haneda: There really was such a crowd. I feel a bit light-headed from it all.{k}{n}Friend: You okay? Wanna rest up before you go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then we shall take our leave before you.{k}{n}Haneda: Shall we go, {x00}-san?",
+  "en": "Haneda: That was quite something. And it was the first time I have ever spoken with so many people.{k}{n}{x00}: Same here.{k}{n}Haneda: There really was such a crowd. I feel a bit light-headed from it all.{k}{n}Friend: You okay? Wanna take a break before we go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then we shall take our leave before you.{k}{n}Haneda: Shall we go, {x00}-san?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4785,7 +4785,7 @@
  {
   "id": "m3_0414",
   "jp": "羽田「みなさん、お疲れのようですわね。{n}　　　私も、こんな大勢の人と話をするのは{n}　　　初めてで疲れましたわ。{k}{n}{x00}「僕もだよ。{k}{n}羽田「あなたも、ですか？{n}　　　私、人波に酔ったみたいです。{k}{n}友人「大丈夫？　休んでいこうか？{k}{n}羽田「{x00}さん、送って下さる？{k}{n}{x00}「もちろん、喜んで。{k}{n}羽田「では、お先に失礼いたします。{k}{n}羽田「お疲れのところ、わがままを言って、{n}　　　本当にごめんなさいね？",
-  "en": "Haneda: Everyone seems to be tired. I am as well. I had never spoken with so many people before.{k}{n}{x00}: Me neither.{k}{n}Haneda: You, too? The sea of people seems to have made me dizzy.{k}{n}Friend: You okay? Wanna rest up before you go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then please excuse us for leaving first.{k}{n}Haneda: I am truly sorry to be so selfish when you are tired yourself. Do you mind very much?",
+  "en": "Haneda: Everyone seems to be tired. I am as well. I had never spoken with so many people before.{k}{n}{x00}: Me neither.{k}{n}Haneda: You, too? The sea of people seems to have made me dizzy.{k}{n}Friend: You okay? Wanna take a break before we go?{k}{n}Haneda: {x00}-san, would you see me home?{k}{n}{x00}: Of course, I'd love to.{k}{n}Haneda: Then please excuse us for leaving first.{k}{n}Haneda: I am truly sorry to be so selfish when you are tired yourself. Do forgive me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5104,7 +5104,7 @@
  {
   "id": "m3_0443",
   "jp": "羽田「大丈夫ですよ。{n}　　　それより、舞台をちゃんと見てくださ{n}　　　いね。",
-  "en": "Haneda: I shall be quite all right. More importantly, please be sure to watch the show properly.",
+  "en": "Haneda: I shall be quite all right. More importantly, do be sure to watch the show, won't you?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5115,7 +5115,7 @@
  {
   "id": "m3_0444",
   "jp": "{x00}（さぁ！観客席に行くか。{k}{n}アナウンス「{x00}君。赤坂先生がお呼び{n}　　　　　　です。至急職員室まで来て下さ{n}　　　　　　い。",
-  "en": "{x00}: (All right! Time to head for the audience seats.){k}{n}Announcement: {x00}-kun. Akasaka-sensei is asking for you. Please come to the faculty room at once.",
+  "en": "{x00}: (All right! Time to go find my seat.){k}{n}Announcement: {x00}-kun. Akasaka-sensei is asking for you. Please come to the faculty room at once.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5192,7 +5192,7 @@
  {
   "id": "m3_0451",
   "jp": "場内放送「ただいまより、{n}　　　　　１５分間の休憩に入ります。{k}{n}場内放送「化粧室はロビー右にございます。{n}　　　　　混み合いますので、順序よくご利{n}　　　　　用お願い申し上げます。",
-  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are to the right of the lobby. As they may be crowded, please take turns in an orderly manner.",
+  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are on the right side of the lobby. As they may be crowded, please take turns in an orderly manner.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5203,7 +5203,7 @@
  {
   "id": "m3_0452",
   "jp": "　　　　　　　　　ロビー{k}{n}観客１「ここの高校って、レベル高いよね。{n}　　　　なんか、圧倒されちゃったよ。{k}{n}観客２「ほんと、ほんと。{n}　　　　特に主役のほら・・・羽田みゆきだ{n}　　　　っけ？{k}{n}観客２「オレ、ファンになっちゃったよ。{k}{n}{x00}「ふふん、うらやましいか。{n}　　　　　僕なんか彼女と仲良しなんだぜ。{k}{n}観客１「な、なんだ、こいつ？{n}　　　　気色わりぃな。{n}　　　　あっち行けよ。{k}{n}観客２「ときどきいるんだよね。{n}　　　　なんか勘違いしてる奴ってさ。{n}　　　　早く席に戻ろうぜ。",
-  "en": "Lobby{k}{n}Spectator 1: The level here's pretty high for a high school, huh? Kinda blew me away.{k}{n}Spectator 2: Totally, totally. Especially the lead, what's-her-name... Miyuki Haneda?{k}{n}Spectator 2: Dude, I'm a fan now.{k}{n}{x00}: Heh heh, jealous? I'll have you know she and I are good friends.{k}{n}Spectator 1: Wh-What's with this guy? What a creep. Get lost.{k}{n}Spectator 2: You run into 'em sometimes. Guys who've got the wrong idea. C'mon, let's get back to our seats.",
+  "en": "Lobby{k}{n}Spectator 1: Man, the acting at this school's top-notch, huh? Kinda blew me away.{k}{n}Spectator 2: Totally, totally. Especially the lead, what's-her-name... Miyuki Haneda?{k}{n}Spectator 2: Dude, I'm a fan now.{k}{n}{x00}: Heh heh, jealous? I'll have you know she and I are good friends.{k}{n}Spectator 1: Wh-What's with this guy? What a creep. Get lost.{k}{n}Spectator 2: You run into 'em sometimes. Guys who've got the wrong idea. C'mon, let's get back to our seats.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5214,7 +5214,7 @@
  {
   "id": "m3_0453",
   "jp": "場内放送「ただいまより、{n}　　　　　１５分間の休憩に入ります。{k}{n}場内放送「化粧室はロビー右にございます。{n}　　　　　混み合いますので、順序よくご利{n}　　　　　用お願い申し上げます。",
-  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are to the right of the lobby. As they may be crowded, please take turns in an orderly manner.",
+  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are on the right side of the lobby. As they may be crowded, please take turns in an orderly manner.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5236,7 +5236,7 @@
  {
   "id": "m3_0455",
   "jp": "場内放送「ただいまより、{n}　　　　　１５分間の休憩に入ります。{k}{n}場内放送「化粧室はロビー右にございます。{n}　　　　　混み合いますので、順序よくご利{n}　　　　　用お願い申し上げます。",
-  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are to the right of the lobby. As they may be crowded, please take turns in an orderly manner.",
+  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are on the right side of the lobby. As they may be crowded, please take turns in an orderly manner.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5258,7 +5258,7 @@
  {
   "id": "m3_0457",
   "jp": "場内放送「ただいまより、{n}　　　　　１５分間の休憩に入ります。{k}{n}場内放送「化粧室はロビー右にございます。{n}　　　　　混み合いますので、順序よくご利{n}　　　　　用お願い申し上げます。",
-  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are to the right of the lobby. As they may be crowded, please take turns in an orderly manner.",
+  "en": "PA System: There will now be a 15-minute intermission.{k}{n}PA System: The restrooms are on the right side of the lobby. As they may be crowded, please take turns in an orderly manner.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5357,7 +5357,7 @@
  {
   "id": "m3_0466",
   "jp": "羽田「怪我はありませんが、心が痛くなりま{n}　　　すわ。大事な舞台で転ぶなんて。{n}　　　でも、大丈夫です。{k}{n}羽田「心配してくれてうれしいです・・・。{k}{n}{x00}「そっか、怪我がなくてよかった。{n}　　　　　でも、あのアドリブ、なかなか良{n}　　　　　かったよ。{k}{n}羽田「くすっ・・・、そうですか？{n}　　　ありがとうございます。",
-  "en": "Haneda: I am not injured, but my heart aches. To think I fell in such an important performance. But I am all right.{k}{n}Haneda: I am happy that you worried about me...{k}{n}{x00}: Okay, I'm glad you're not hurt. But hey, that ad-lib was really something.{k}{n}Haneda: Tee-hee... Do you think so? Thank you very much.",
+  "en": "Haneda: I am not injured, but my heart aches. To think I fell in such an important performance. But I am all right.{k}{n}Haneda: It makes me so happy that you worried about me...{k}{n}{x00}: Okay, I'm glad you're not hurt. But hey, that ad-lib was really something.{k}{n}Haneda: Tee-hee... Do you think so? Thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5368,7 +5368,7 @@
  {
   "id": "m3_0467",
   "jp": "部員「済んだことは仕方がないわ。{n}　　　くよくよするのは、やめなさいよ。{k}{n}部員「それに、あのアドリブで、うまく切り{n}　　　抜けたじゃない。{k}{n}羽田「でも・・・。{k}{n}部員「ほら、あそこで心配してる人がいるわ{n}　　　よ。元気だしなさい！{k}{n}{x00}「見つかっちゃった・・・。{k}{n}羽田「{x00}さん・・・？{n}　　　なんだか、ほっとしたら涙がでてきま{n}　　　したわ・・・。",
-  "en": "Club Member: What's done is done. Stop moping about it.{k}{n}Club Member: Besides, that ad-lib got you through it beautifully, didn't it?{k}{n}Haneda: But...{k}{n}Club Member: Look, there's someone over there who's worried about you. Cheer up!{k}{n}{x00}: Busted...{k}{n}Haneda: {x00}-san...? Oh, I was so relieved that now I find myself in tears...",
+  "en": "Club Member: What's done is done. Stop moping about it.{k}{n}Club Member: Besides, that ad-lib got you through it beautifully, didn't it?{k}{n}Haneda: But...{k}{n}Club Member: Look, there's someone over there who's worried about you. Cheer up!{k}{n}{x00}: Busted...{k}{n}Haneda: {x00}-san...? Oh, I feel so relieved, and now the tears have come...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5478,7 +5478,7 @@
  {
   "id": "m3_0477",
   "jp": "羽田「でも、ただ暗記するだけの勉強では、{n}　　　身にはつきませんよ。{k}{n}羽田「今の実力で精一杯勝負してみません？",
-  "en": "Haneda: But studying by mere memorization will never truly stay with you.{k}{n}Haneda: Why not give your all in a contest, with the ability you have now?",
+  "en": "Haneda: But if you simply memorize everything, you will never truly learn it.{k}{n}Haneda: Why not take up the challenge and give it your best with what you already know?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5577,7 +5577,7 @@
  {
   "id": "m3_0486",
   "jp": "羽田「{x00}さん、結果はどうでしたか。{k}{n}{x00}「テストが終わったその日に結果が{n}　　　　　出るなんて、あいかわらずウチの{n}　　　　　高校って性格いいよな。",
-  "en": "Haneda: {x00}-san, how did you do?{k}{n}{x00}: Results on the very same day the exams end. Our school's as sweet-natured as ever, huh?",
+  "en": "Haneda: {x00}-san, how did you do?{k}{n}{x00}: Results on the very same day the exams end. Our school's as considerate as ever, huh?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5654,7 +5654,7 @@
  {
   "id": "m3_0493",
   "jp": "羽田「実は、もう廊下に順位が張り出してあ{n}　　　りまして、拝見させて頂きました。{n}　　　私の目はごまかせませんよ。{k}{n}羽田「さぁ、多少は奮発していただけますわ{n}　　　よね。{k}{n}{x00}（しまった、正直に言っておけばよ{n}　　　　　かった。",
-  "en": "Haneda: As a matter of fact, the rankings are already posted in the hallway, and I have seen them. You cannot fool my eyes.{k}{n}Haneda: Now then, I trust you will be a little generous with the treat?{k}{n}{x00}: (Crap, I should've just been honest.)",
+  "en": "Haneda: As a matter of fact, the rankings are already posted in the hallway, and I have seen them. You cannot fool me.{k}{n}Haneda: Now then, I trust you will be a little generous with the treat?{k}{n}{x00}: (Crap, I should've just been honest.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5665,7 +5665,7 @@
  {
   "id": "m3_0494",
   "jp": "羽田「実は、もう廊下に順位が張り出してあ{n}　　　るんですよ。ふふ。{k}{n}羽田「その潔さに免じて今回は許して差し上{n}　　　げますわ。{k}{n}{x00}（くそー、ぐやじぃー。",
-  "en": "Haneda: As a matter of fact, the rankings are already posted in the hallway. Hehe.{k}{n}Haneda: In honor of how gracefully you admitted it, I shall let you off this time.{k}{n}{x00}: (Damn it, this is sooo fwustrating!)",
+  "en": "Haneda: As a matter of fact, the rankings are already posted in the hallway. Hehe.{k}{n}Haneda: Since you admitted it so gracefully, I shall let you off this time.{k}{n}{x00}: (Damn it, this is sooo fwustrating!)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5720,7 +5720,7 @@
  {
   "id": "m3_0499",
   "jp": "羽田「先ほど、廊下に貼り出してある順位を{n}　　　確認いたしましたわ。{k}{n}羽田「そんなに隠さなくてもいいじゃありま{n}　　　せんか。{k}{n}羽田「私、別に負けを認めないわけじゃない{n}　　　のですから・・・。",
-  "en": "Haneda: I checked the rankings posted in the hallway a little while ago.{k}{n}Haneda: You need not hide it so, need you?{k}{n}Haneda: It is not as though I refuse to admit defeat...",
+  "en": "Haneda: I checked the rankings posted in the hallway a little while ago.{k}{n}Haneda: There is no need to hide it so, is there?{k}{n}Haneda: It is not as though I refuse to admit defeat...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5797,7 +5797,7 @@
  {
   "id": "m3_0506",
   "jp": "「僕で良ければ相談に乗るよ」",
-  "en": "\"If I'll do, I'm happy to listen.\"",
+  "en": "\"If you need to talk, I'm happy to listen.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5830,7 +5830,7 @@
  {
   "id": "m3_0509",
   "jp": "羽田「そうですね。{n}　　　今日の天気は暖かい日差しで、お昼寝{n}　　　には最適の日ですわ。{k}{n}羽田「ではなくて・・・。{k}{n}羽田「実は私、大学に進むべきか演劇の道に{n}　　　進むべきか迷っているのです。{k}{n}羽田「両親は私が演劇の道に進むことを反対{n}　　　しています。",
-  "en": "Haneda: Let me see. Today we have warm sunshine, making it a perfect day for a nap.{k}{n}Haneda: No, that is not it...{k}{n}Haneda: The truth is, I cannot decide whether to go on to university or to follow the path of acting.{k}{n}Haneda: My parents are against my taking the path of acting.",
+  "en": "Haneda: Let me see. Today we have warm sunshine, making it a perfect day for a nap.{k}{n}Haneda: No, that is not it...{k}{n}Haneda: The truth is, I cannot decide whether to go on to university or to pursue a career in acting.{k}{n}Haneda: My parents are against my going into acting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5841,7 +5841,7 @@
  {
   "id": "m3_0510",
   "jp": "羽田「ありがとうございます。{n}　　　実は私、演劇の道に進むか大学へ進学{n}　　　するかどうか悩んでるのです。{k}{n}羽田「私の両親は演劇の道に進むことを反対{n}　　　して大学へ行きなさいというのです。",
-  "en": "Haneda: Thank you very much. The truth is, I am torn between pursuing acting and going on to university.{k}{n}Haneda: My parents oppose my pursuing acting. They tell me to go to university.",
+  "en": "Haneda: Thank you very much. The truth is, I am torn between pursuing acting and going on to university.{k}{n}Haneda: My parents are against a career in acting. They tell me to go to university.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5852,7 +5852,7 @@
  {
   "id": "m3_0511",
   "jp": "羽田「はい・・・。{n}　　　実は私、演劇の道と大学とどちらに進{n}　　　むべきか悩んでいるのです。{k}{n}羽田「両親は演劇の道へ進むことに反対して{n}　　　いますの。",
-  "en": "Haneda: Yes... The truth is, I am struggling over which path to take, acting or university.{k}{n}Haneda: My parents are opposed to my choosing the path of acting.",
+  "en": "Haneda: Yes... The truth is, I am struggling over which path to take, acting or university.{k}{n}Haneda: My parents are opposed to my becoming an actress.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5973,7 +5973,7 @@
  {
   "id": "m3_0522",
   "jp": "羽田「やっぱりそれが無難ですね。{n}　　　私、もう一度よく考えてみますわ。{k}{n}羽田「ごめんなさい、{n}　　　今の話は忘れてください。",
-  "en": "Haneda: That would be the safe choice, wouldn't it? I shall give it another good, long thought.{k}{n}Haneda: I am sorry. Please forget we ever spoke of this.",
+  "en": "Haneda: That would be the safe choice, wouldn't it? I shall think it over carefully once more.{k}{n}Haneda: I am sorry. Please forget we ever spoke of this.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6061,7 +6061,7 @@
  {
   "id": "m3_0530",
   "jp": "羽田「私、今まで両親のいうことには、{n}　　　反抗したことがありませんでした。",
-  "en": "Haneda: Until now, I had never once defied anything my parents told me.",
+  "en": "Haneda: Until now, I had never once defied my parents.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6138,7 +6138,7 @@
  {
   "id": "m3_0537",
   "jp": "{x00}（羽田さんの結論を聞くため、{n}　　　　　そして僕のすべてを告げるため、{n}　　　　　僕は公園にやってきた。",
-  "en": "{x00}: (To hear Haneda-san's decision, and to tell her everything that's in my heart, I've come to the park.)",
+  "en": "{x00}: (I've come to the park to hear Haneda-san's decision, and to tell her everything that's in my heart.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6149,7 +6149,7 @@
  {
   "id": "m3_0538",
   "jp": "羽田「やっぱり来てくれたんですね。{n}　　　この前は私の相談に乗っていただきま{n}　　　してありがとうございました。",
-  "en": "Haneda: So you did come. Thank you very much for letting me seek your advice the other day.",
+  "en": "Haneda: So you did come. Thank you very much for hearing me out the other day.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6204,7 +6204,7 @@
  {
   "id": "m3_0543",
   "jp": "羽田「私、大学へ行くことにいたしました。{k}{n}羽田「演劇をあきらめてしまうのはちょっと{n}　　　残念ですが、大学に行きながらもお芝{n}　　　居はできます。{k}{n}羽田「色々わがままを言いまして、申し訳ご{n}　　　ざいませんでした。{k}{n}羽田「今まで楽しくさせていただきました。{n}　　　ありがとうございます。",
-  "en": "Haneda: I have decided to go to college.{k}{n}Haneda: It is a little sad to give up on the theater, but I can still act while I am at college.{k}{n}Haneda: I am terribly sorry for having been so selfish about all of this.{k}{n}Haneda: I have enjoyed our time together very much. Thank you.",
+  "en": "Haneda: I have decided to go to college.{k}{n}Haneda: It is a little sad to give up on a career in the theater, but I can still act while I am at college.{k}{n}Haneda: I am terribly sorry for having been so selfish about all of this.{k}{n}Haneda: I have enjoyed our time together very much. Thank you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6215,7 +6215,7 @@
  {
   "id": "m3_0544",
   "jp": "{x00}（羽田さんはそういうと僕に背を向{n}　　　　　けて歩いていってしまった。{k}{n}{x00}（僕はただ、呆然と立ち尽くしてい{n}　　　　　た。羽田さんにとって僕は一体ど{n}　　　　　ういう存在だったのだろうか。{k}{n}{x00}（それに、彼女の演劇に対する熱意{n}　　　　　はそんなものだったのかと呆れ返{n}　　　　　ってしまった。",
-  "en": "{x00}: (With that, Haneda-san turned her back on me and walked away.){k}{n}{x00}: (I could only stand there, stunned. Just what was I to her, anyway?){k}{n}{x00}: (And was that all her passion for the theater ever amounted to? I was completely appalled.)",
+  "en": "{x00}: (With that, Haneda-san turned her back on me and walked away.){k}{n}{x00}: (I could only stand there, stunned. Just what was I to her, anyway?){k}{n}{x00}: (And was that all her passion for the theater ever amounted to? I couldn't believe it.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6292,7 +6292,7 @@
  {
   "id": "m3_0551",
   "jp": "{x00}（羽田さんの瞳に普段のまじめさと{n}　　　　　は、全く違う緊張があらわれた。{k}{n}{x00}（開きかけた、羽田さんのくちびる{n}　　　　　は一体、何を告げるというのだろ{n}　　　　　うか・・・。{k}{n}羽田「実は、私は・・・この星の住人ではな{n}　　　いのです。{k}{n}羽田「あなたの知らない星から、この地球へ{n}　　　の使者として来た・・・。{k}{n}羽田「宇宙人なのです。",
-  "en": "{x00}: (A tension came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: The truth is, I... I am not an inhabitant of this planet.{k}{n}Haneda: I came to Earth as an emissary from a planet you have never heard of...{k}{n}Haneda: I am an alien.",
+  "en": "{x00}: (A tense look came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: The truth is, I... I am not an inhabitant of this planet.{k}{n}Haneda: I came to Earth as an emissary from a planet you have never heard of...{k}{n}Haneda: I am an alien.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6303,7 +6303,7 @@
  {
   "id": "m3_0552",
   "jp": "{x00}（羽田さんの瞳に普段のまじめさと{n}　　　　　は、全く違う緊張があらわれた。{k}{n}{x00}（開きかけた、羽田さんのくちびる{n}　　　　　は一体、何を告げるというのだろ{n}　　　　　うか・・・。{k}{n}羽田「そう、そうかも知れません。{n}　　　実は私、地球人ではないのです。{k}{n}羽田「ですから、あなた達から見た場合、{n}　　　変に見えてしまうかも知れません。",
-  "en": "{x00}: (A tension came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Yes, perhaps I have been. The truth is, I am not an Earthling.{k}{n}Haneda: And so, to all of you, I may very well seem strange.",
+  "en": "{x00}: (A tense look came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Yes, perhaps I have been. The truth is, I am not an Earthling.{k}{n}Haneda: And so, to all of you, I may very well seem strange.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6314,7 +6314,7 @@
  {
   "id": "m3_0553",
   "jp": "{x00}（羽田さんの瞳に普段のまじめさと{n}　　　　　は、全く違う緊張があらわれた。{k}{n}{x00}（開きかけた、羽田さんのくちびる{n}　　　　　は一体、何を告げるというのだろ{n}　　　　　うか・・・。{k}{n}羽田「ごめんなさい。{n}　　　{x00}さんに隠しておくつもりはな{n}　　　かったのですが。{k}{n}羽田「私、地球人ではないのです。{k}{n}羽田「こんなことを言いましても、信じても{n}　　　らえないかも知れませんが・・・。",
-  "en": "{x00}: (A tension came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Forgive me. I never meant to keep it from you, {x00}-san.{k}{n}Haneda: I am not an Earthling.{k}{n}Haneda: I realize you may not believe me, even when I tell you so...",
+  "en": "{x00}: (A tense look came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Forgive me. I never meant to keep it from you, {x00}-san.{k}{n}Haneda: I am not an Earthling.{k}{n}Haneda: I realize you may not believe me, even when I tell you so...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6325,7 +6325,7 @@
  {
   "id": "m3_0554",
   "jp": "{x00}（羽田さんの瞳に普段のまじめさと{n}　　　　　は、全く違う緊張があらわれた。{k}{n}{x00}（開きかけた、羽田さんのくちびる{n}　　　　　は一体、何を告げるというのだろ{n}　　　　　うか・・・。{k}{n}羽田「ありがとう。{n}　　　{x00}さんって優しいのですね。{k}{n}羽田「このようなことを言っても信じてもら{n}　　　えないでしょうけど。{n}　　　私、この星の人間ではないのです。",
-  "en": "{x00}: (A tension came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Thank you. You are so kind, {x00}-san.{k}{n}Haneda: I doubt you will believe me when I say this, but... I am not a human of this planet.",
+  "en": "{x00}: (A tense look came into Haneda-san's eyes, nothing at all like her usual seriousness.){k}{n}{x00}: (Her lips began to part. Just what was she about to tell me...?){k}{n}Haneda: Thank you. You are so kind, {x00}-san.{k}{n}Haneda: I doubt you will believe me when I say this, but... I am not from this planet.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6402,7 +6402,7 @@
  {
   "id": "m3_0561",
   "jp": "羽田「私はこの星の人間ではないのですよ。{n}　　　それでもあなたは平気なのですか？{k}{n}羽田「おかしいですわ。{n}　　　絶対におかしいですわ。{k}{n}{x00}（羽田さんはそう言うと走り去って{n}　　　　　しまった。{k}{n}{x00}（僕には彼女を追うことができなか{n}　　　　　った・・・。{k}{n}{x00}「・・・なんてこった。",
-  "en": "Haneda: I am not a human of this planet! And even so, it does not bother you?{k}{n}Haneda: That is absurd. It is utterly absurd!{k}{n}{x00}: (And with that, Haneda-san ran away.){k}{n}{x00}: (I couldn't bring myself to go after her...){k}{n}{x00}: ...What a mess.",
+  "en": "Haneda: I am not from this planet! And even so, it does not bother you?{k}{n}Haneda: That is absurd. It is utterly absurd!{k}{n}{x00}: (And with that, Haneda-san ran away.){k}{n}{x00}: (I couldn't bring myself to go after her...){k}{n}{x00}: ...What a mess.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6468,7 +6468,7 @@
  {
   "id": "m3_0567",
   "jp": "羽田「{x00}さん、この前もお話しました{n}　　　通り、私、この星の人間ではないので{n}　　　す。",
-  "en": "Haneda: {x00}-san, as I told you the other day, I am not a human of this planet.",
+  "en": "Haneda: {x00}-san, as I told you the other day, I am not from this planet.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6589,7 +6589,7 @@
  {
   "id": "m3_0578",
   "jp": "羽田「でも、私がこの星の人間ではないとい{n}　　　うのは本当のことなのです。",
-  "en": "Haneda: But it is quite true that I am not a human of this planet.",
+  "en": "Haneda: But it is quite true that I am not from this planet.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6644,7 +6644,7 @@
  {
   "id": "m3_0583",
   "jp": "{x00}「羽田さん！！！{k}{n}{x00}（そう言い終えると、羽田さんは光{n}　　　　　に包まれて消えた。{k}{n}{x00}（数日後、僕は羽田さんの顔を忘れ{n}　　　　　てしまっていた・・・。{k}{n}{x00}（それでも、羽田さんを一つ忘れる{n}　　　　　たびに、胸に痛みが残るのは、{k}{n}{x00}（彼女の最後の優しさだろうか。",
-  "en": "{x00}: Haneda-san!!!{k}{n}{x00}: (As she finished speaking, Haneda-san was wrapped in light, and vanished.){k}{n}{x00}: (A few days later, I could no longer remember Haneda-san's face...){k}{n}{x00}: (And still, each time I forget one more thing about her, a pain stays behind in my chest.){k}{n}{x00}: (I wonder if that's her one last kindness to me.)",
+  "en": "{x00}: Haneda-san!!!{k}{n}{x00}: (As she finished speaking, Haneda-san was wrapped in light, and vanished.){k}{n}{x00}: (A few days later, I could no longer remember Haneda-san's face...){k}{n}{x00}: (And still, each time I forget one more thing about her, it leaves an ache in my chest.){k}{n}{x00}: (I wonder if that's her one last kindness to me.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6721,7 +6721,7 @@
  {
   "id": "m3_0590",
   "jp": "羽田「実は私、まだ幼いときインドに住んで{n}　　　おりましたの。{k}{n}羽田「こちらにはお父様のお仕事の関係で来{n}　　　ていたのですが、この度インドに戻る{n}　　　ことになってしまいました。",
-  "en": "Haneda: The truth is, when I was still very small, I lived in India.{k}{n}Haneda: We came here on account of Father's work, but now it has been settled that we are to go back to India.",
+  "en": "Haneda: The truth is, when I was still very small, I lived in India.{k}{n}Haneda: We came here on account of Father's work, but I am afraid we must now go back to India.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6732,7 +6732,7 @@
  {
   "id": "m3_0591",
   "jp": "羽田「ありがとう。{n}　　　実は私、昔インドに住んでたのです。{k}{n}{x00}（・・・なんか、うなずけるよ。{n}　　　　　でも、相談って・・・？{k}{n}羽田「それで、今度両親の都合でまたインド{n}　　　に戻ることになりましたの。",
-  "en": "Haneda: Thank you. As a matter of fact, I used to live in India, long ago.{k}{n}{x00}: (...Somehow, I can believe that. But what does she need advice about...?){k}{n}Haneda: And now, owing to my parents' circumstances, I am to go back to India once more.",
+  "en": "Haneda: Thank you. As a matter of fact, I used to live in India, long ago.{k}{n}{x00}: (...Somehow, I can believe that. But what does she need advice about...?){k}{n}Haneda: And now, for family reasons, I must go back to India once more.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6743,7 +6743,7 @@
  {
   "id": "m3_0592",
   "jp": "羽田「ええ・・・実は・・・。{n}　　　私が幼少の頃インドに住んでいたのは{n}　　　知っていらしたでしょうか・・・。{k}{n}{x00}（え？そんなの初耳だよ・・・。{k}{n}羽田「こちらにはお父さんのお仕事の関係で{n}　　　来ていたのですが、この度インドに戻{n}　　　ることになってしまいました。",
-  "en": "Haneda: Yes... The truth is... Were you aware that I lived in India when I was a small child...?{k}{n}{x00}: (Huh? That's the first I've heard of it...){k}{n}Haneda: My father's work is what brought us here, but it has now been decided that we shall be returning to India.",
+  "en": "Haneda: Yes... The truth is... Were you aware that I lived in India when I was a small child...?{k}{n}{x00}: (Huh? That's the first I've heard of it...){k}{n}Haneda: My father's work is what brought us here, but now, I regret to say, we must return to India.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6820,7 +6820,7 @@
  {
   "id": "m3_0599",
   "jp": "羽田「ありがとうございます。{n}　　　{x00}さんなら、そうおっしゃって{n}　　　下さると思っていました。{k}{n}羽田「でも・・・。",
-  "en": "Haneda: Thank you so much. I thought that you would say that to me, {x00}-san.{k}{n}Haneda: But...",
+  "en": "Haneda: Thank you so much. I knew you would say that, {x00}-san.{k}{n}Haneda: But...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6853,7 +6853,7 @@
  {
   "id": "m3_0602",
   "jp": "{x00}「羽田さん！{k}{n}{x00}（羽田さんはそう言い残して走り去{n}　　　　　ってしまった。",
-  "en": "{x00}: Haneda-san!{k}{n}{x00}: (Leaving only those words behind, Haneda-san ran off.)",
+  "en": "{x00}: Haneda-san!{k}{n}{x00}: (With that, Haneda-san ran off.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6864,7 +6864,7 @@
  {
   "id": "m3_0603",
   "jp": "羽田「驚かそうと思って、黙っていたんじゃ{n}　　　ないんです・・・でも・・・。{k}{n}{x00}（・・・羽田さんの声と、僕の心臓{n}　　　　　の音が重なっていく。{k}{n}羽田「インドに行ってしまったら、今度はい{n}　　　つ帰ってこれるかわからないのです！",
-  "en": "Haneda: I did not keep silent because I wanted to surprise you... But...{k}{n}{x00}: (...Haneda-san's voice and the pounding of my heart begin to overlap.){k}{n}Haneda: Once I go to India, I have no idea when I will be able to come back!",
+  "en": "Haneda: It was not to surprise you that I kept silent... But...{k}{n}{x00}: (...Haneda-san's voice and the pounding of my heart begin to overlap.){k}{n}Haneda: Once I go to India, I have no idea when I will be able to come back!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6886,7 +6886,7 @@
  {
   "id": "m3_0605",
   "jp": "羽田「・・・嘘じゃないの。{n}　　　本当はこのまま黙っていこうと思って{n}　　　いたのですけど・・・。{k}{n}{x00}（僕の手の平に、ゆっくりと汗がに{n}　　　　　じんでゆく・・・。{k}{n}羽田「今度インドに行ったら、日本にいつ戻{n}　　　れるかわからないの・・・。",
-  "en": "Haneda: ...It isn't a lie. To be honest, I had meant to leave without saying a word...{k}{n}{x00}: (Slowly, sweat seeps into the palms of my hands...){k}{n}Haneda: If I go to India now, I don't know when I can ever return to Japan...",
+  "en": "Haneda: ...It isn't a lie. To be honest, I had meant to leave without saying a word...{k}{n}{x00}: (I can feel my palms slowly getting sweaty...){k}{n}Haneda: Once I go back to India, I do not know when I will be able to return to Japan...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6908,7 +6908,7 @@
  {
   "id": "m3_0607",
   "jp": "{x00}（・・・僕一人取り残された教室は{n}　　　　　まるで、時間が止まってしまった{n}　　　　　ようだった・・・。{k}{n}{x00}「・・・羽田さんが、{n}　　　　　いなくなるなんて・・・。{k}{n}{x00}（僕は、そのことが真実であること{n}　　　　　を実感することができなかった。{k}{n}{x00}（何かの間違いであってほしい。{n}　　　　　何かの・・・。",
-  "en": "{x00}: (...Left all alone in the classroom, I felt as though time itself had stopped...){k}{n}{x00}: ...Haneda-san's going to be gone...?{k}{n}{x00}: (I just couldn't make it feel real.){k}{n}{x00}: (Let it be some kind of mistake. Some kind of...)",
+  "en": "{x00}: (...Left all alone in the classroom, I felt as though time itself had stopped...){k}{n}{x00}: ...Haneda-san's going to be gone...?{k}{n}{x00}: (I just couldn't grasp that it was really happening.){k}{n}{x00}: (Let it be some kind of mistake. Some kind of...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6941,7 +6941,7 @@
  {
   "id": "m3_0610",
   "jp": "羽田「{x00}さん。{k}{n}羽田「私、日本が好きだから、あなたが住ん{n}　　　でいる日本が好きだから、インドには{n}　　　戻りたくないのです。",
-  "en": "Haneda: {x00}-san.{k}{n}Haneda: I love Japan. I love the Japan that you live in. And so I do not want to go back to India.",
+  "en": "Haneda: {x00}-san.{k}{n}Haneda: I love Japan. I love it because you live here. And so I do not want to go back to India.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7084,7 +7084,7 @@
  {
   "id": "m3_0623",
   "jp": "羽田「両親を説得できなかったのです。{n}　　　両親に反対する理由に確固たるものが{n}　　　なかったのです。",
-  "en": "Haneda: I could not persuade my parents. I had no truly firm reason to give them for opposing their decision.",
+  "en": "Haneda: I could not persuade my parents. I had no reason firm enough to stand against them.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7260,7 +7260,7 @@
  {
   "id": "m3_0639",
   "jp": "「なんだ、そういうことなら早く言ってよ」",
-  "en": "\"Oh, so that's how it is. You could've said so.\"",
+  "en": "\"Oh, so that's it. You could've told me sooner.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7447,7 +7447,7 @@
  {
   "id": "m3_0656",
   "jp": "羽田「私ね、確かに最近吉祥寺さんとは仲よ{n}　　　くしてはいますけど、それはあくまで{n}　　　友達としてなんです。",
-  "en": "Haneda: You see, it is true that Kichijoji-san and I have been on good terms lately, but only ever as friends.",
+  "en": "Haneda: You see, it is true that Kichijoji-san and I have grown close lately, but only ever as friends.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7557,7 +7557,7 @@
  {
   "id": "m3_0666",
   "jp": "羽田「{x00}さん、最近変わりましたね。{n}　　　前のあなたはあのようなことを言う人{n}　　　じゃありませんでしたのに。",
-  "en": "Haneda: {x00}-san, you have changed lately. You never used to be a person who would say such things.",
+  "en": "Haneda: {x00}-san, you have changed lately. You would never have said such a thing before.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7579,7 +7579,7 @@
  {
   "id": "m3_0668",
   "jp": "　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}羽田「あの時は、本当に偶然で、私が買い物{n}　　　をしている時に、吉祥寺さんと会って{n}　　　話をしていただけなの。{k}{n}羽田「・・・。",
-  "en": ".{n}.{n}.{k}{n}Haneda: That day truly was a coincidence. I was out shopping, I met Kichijoji-san, and we were only talking.{k}{n}Haneda: ...",
+  "en": ".{n}.{n}.{k}{n}Haneda: It truly was a coincidence that day. I ran into Kichijoji-san while I was out shopping, and we were only talking.{k}{n}Haneda: ...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7689,7 +7689,7 @@
  {
   "id": "m3_0678",
   "jp": "羽田「本屋さんって、落ち着きますよね。{n}　　　私、好きなんです。{k}{n}羽田「本が並んでいるのを見ると、落ち着き{n}　　　ます。{k}{n}羽田「私、ゲーテの作品が好きでよく読んだ{n}　　　りするのですが・・・。{k}{n}羽田「{x00}さんは、誰がお好みですか？{k}{n}{x00}「ゲーテですか？{n}　　　　　ぼ、僕はマンガとか、ＳＦが多い{n}　　　　　かな？{k}{n}羽田「あら、私だって、マンガくらい読みま{n}　　　すよ。{k}{n}羽田「ＳＦはあまり知りませんが、興味あり{n}　　　ますわ。{k}{n}羽田「もしよかったら、面白いＳＦを教えて{n}　　　くださいませんか。",
-  "en": "Haneda: Bookstores are so soothing, are they not? I am fond of them.{k}{n}Haneda: The sight of books all in a row puts me at ease.{k}{n}Haneda: I love the works of Goethe, and I read them quite often...{k}{n}Haneda: Whose work do you enjoy, {x00}-san?{k}{n}{x00}: Goethe, huh? I-I guess with me it's mostly manga, or sci-fi.{k}{n}Haneda: Oh, but even I read manga, you know.{k}{n}Haneda: I know little about science fiction, but it does interest me.{k}{n}Haneda: If it is no trouble, might I ask you to recommend me some good science fiction?",
+  "en": "Haneda: Bookstores are so soothing, are they not? I am fond of them.{k}{n}Haneda: The sight of books all in a row puts me at ease.{k}{n}Haneda: I love the works of Goethe, and I read them quite often...{k}{n}Haneda: Whose work do you enjoy, {x00}-san?{k}{n}{x00}: Goethe, huh? I-I guess with me it's mostly manga, or sci-fi.{k}{n}Haneda: Oh, but even I read manga, you know.{k}{n}Haneda: I know little about science fiction, but it does interest me.{k}{n}Haneda: If it is no trouble, might I ask you to recommend some good science fiction?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7711,7 +7711,7 @@
  {
   "id": "m3_0680",
   "jp": "羽田「おもちゃ屋さんなんて、本当にひさし{n}　　　ぶり・・・。{k}{n}羽田「子供の頃を思い出しますわ。{n}　　　今も、子供ですけれど・・・。{k}{n}羽田「楽しそう・・・。{k}{n}{x00}「そうだね。",
-  "en": "Haneda: It has been such a long time since I was last in a toy store...{k}{n}Haneda: It brings back my childhood. Not that I am not still a child now...{k}{n}Haneda: What fun it all looks...{k}{n}{x00}: Yeah, it does.",
+  "en": "Haneda: It has been such a long time since I was last in a toy store...{k}{n}Haneda: It brings back my childhood. Though I suppose I am still a child even now...{k}{n}Haneda: What fun it all looks...{k}{n}{x00}: Yeah, it does.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7722,7 +7722,7 @@
  {
   "id": "m3_0681",
   "jp": "羽田「ただ、街をブラブラするのもいいです{n}　　　よね。{k}{n}羽田「思わぬところにステキなお店なんかを{n}　　　発見できたり・・・。{k}{n}{x00}「羽田さんといれば、いつでもステ{n}　　　　　キな気分でいられるよ、僕は。{k}{n}羽田「まぁ、おじょうずね。{n}　　　くすっ。",
-  "en": "Haneda: Simply strolling about town is nice too, isn't it?{k}{n}Haneda: One might come upon a lovely shop where one least expects it...{k}{n}{x00}: As long as I'm with you, Haneda-san, I feel lovely all the time.{k}{n}Haneda: My, what a flatterer you are. Tee hee.",
+  "en": "Haneda: Simply strolling about town is nice too, isn't it?{k}{n}Haneda: One might come upon a lovely shop where one least expects it...{k}{n}{x00}: Everything seems lovely when I'm with you, Haneda-san.{k}{n}Haneda: My, what a flatterer you are. Tee-hee.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7865,7 +7865,7 @@
  {
   "id": "m3_0694",
   "jp": "{x00}（今日は羽田さんと、遊園地に来て{n}　　　　　いる。{k}{n}{x00}（ここは、大きく分けると、{n}　　　　　アトラクションのゾーンと、{k}{n}{x00}（室内プールのゾーンの２つに分か{n}　　　　　れるみたいだ。",
-  "en": "{x00}: (Today I'm at the amusement park with Haneda-san.){k}{n}{x00}: (Looks like the place is split into two main zones: one with all the rides and attractions,){k}{n}{x00}: (and one with the indoor pool.)",
+  "en": "{x00}: (Today I'm at the amusement park with Haneda-san.){k}{n}{x00}: (Looks like the place is split into two main zones. One has all the rides and attractions.){k}{n}{x00}: (The other has the indoor pool.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8030,7 +8030,7 @@
  {
   "id": "m3_0709",
   "jp": "{x00}（ひととおり回った後で、僕と羽田{n}　　　　　さんは、観覧車に乗ることになっ{n}　　　　　た。",
-  "en": "{x00}: (After we'd been around pretty much everything, Haneda-san and I ended up at the Ferris wheel.)",
+  "en": "{x00}: (After we'd been around pretty much everything, Haneda-san and I decided to ride the Ferris wheel.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8162,7 +8162,7 @@
  {
   "id": "m3_0721",
   "jp": "{x00}（やった！こういう展開になるとは{n}　　　　　ついてるなあ・・・。",
-  "en": "{x00}: (Yes! I can't believe my luck, things turning out like this...)",
+  "en": "{x00}: (Yes! Things turning out like this... I can't believe my luck...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8250,7 +8250,7 @@
  {
   "id": "m3_0729",
   "jp": "羽田「意外に静かなんですね。{k}{n}{x00}「しっかり防音されてるからね。{k}{n}{x00}「ところで何を歌う？{k}{n}羽田「急に言われましても・・・。{k}{n}{x00}「じゃあ、僕が先に歌うからさ、そ{n}　　　　　の間に考えててよ。{k}{n}羽田「はい、なんだか、ドキドキします。{k}{n}{x00}「さて何を歌おうか？",
-  "en": "Haneda: It is quieter in here than I expected.{k}{n}{x00}: That's because the place is totally soundproof.{k}{n}{x00}: So, what are you going to sing?{k}{n}Haneda: You ask me so suddenly, I hardly know...{k}{n}{x00}: Then I'll go first, and you can think it over while I'm singing.{k}{n}Haneda: Very well. Oh my, my heart is pounding.{k}{n}{x00}: Now, what should I sing?",
+  "en": "Haneda: It is quieter in here than I expected.{k}{n}{x00}: That's because the place is totally soundproof.{k}{n}{x00}: So, what are you going to sing?{k}{n}Haneda: This is so sudden, I hardly know...{k}{n}{x00}: Then I'll go first, and you can think it over while I'm singing.{k}{n}Haneda: Very well. Oh my, my heart is pounding.{k}{n}{x00}: Now, what should I sing?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8327,7 +8327,7 @@
  {
   "id": "m3_0736",
   "jp": "羽田「演歌って少し苦手ですわ。{n}　　　なんだか暗くって・・・。{k}{n}{x00}「それは偏見だよ。{n}　　　　　演歌は日本人の心だよ。{k}{n}羽田「そうかも知れませんが、今の私には理{n}　　　解できない世界ですわ。{k}{n}{x00}「大人になれば、わかるよ。{k}{n}羽田「そうなんですか。{k}{n}{x00}「ま、とにかく歌おうよ。{k}{n}羽田「私、演歌は歌いませんから。{k}{n}{x00}「もう、すぐむきになるんだから。{k}{n}羽田「そんなこと、ありません。{k}{n}{x00}「はいはい、お好きにどうぞ。",
-  "en": "Haneda: I am not very fond of enka. It is so gloomy, somehow...{k}{n}{x00}: That's just prejudice. Enka is the soul of the Japanese people.{k}{n}Haneda: That may be so, but it is a world I cannot understand as I am now.{k}{n}{x00}: You'll get it when you grow up.{k}{n}Haneda: Is that so?{k}{n}{x00}: Well, anyway, let's sing.{k}{n}Haneda: I will not be singing any enka.{k}{n}{x00}: Jeez, you're so quick to get worked up.{k}{n}Haneda: I most certainly am not.{k}{n}{x00}: Okay, okay, suit yourself.",
+  "en": "Haneda: I am not very fond of enka. It is so gloomy, somehow...{k}{n}{x00}: That's just prejudice. Enka is the soul of the Japanese people.{k}{n}Haneda: That may be so, but for now, it is a world quite beyond me.{k}{n}{x00}: You'll get it when you grow up.{k}{n}Haneda: Is that so?{k}{n}{x00}: Well, anyway, let's sing.{k}{n}Haneda: I will not be singing any enka.{k}{n}{x00}: Jeez, you're so quick to get worked up.{k}{n}Haneda: I most certainly am not.{k}{n}{x00}: Okay, okay, suit yourself.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8349,7 +8349,7 @@
  {
   "id": "m3_0738",
   "jp": "　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}{x00}「・・・さすが演劇部。{n}　　　　　すごい声量だね。{n}　　　　　マイクなんて必要ないみたい。{k}{n}羽田「うるさかったかしら？{k}{n}{x00}「大丈夫。感心したの。{k}{n}羽田「普段は、声をちゃんと出して歌う機会{n}　　　が少ないんですよ。{n}　　　近所迷惑になりますので・・・。{k}{n}{x00}「ここなら平気だよ。{n}　　　　　防音もしっかりしてるから、{n}　　　　　安心して声を出せるよ。",
-  "en": ".{n}.{n}.{k}{n}{x00}: ...That's the drama club for you. What a powerful voice! You hardly even need the mic.{k}{n}Haneda: Was I too loud?{k}{n}{x00}: Not at all. I was impressed.{k}{n}Haneda: I seldom have the chance to sing in full voice. It would disturb the neighbors, you see...{k}{n}{x00}: No problem here. The soundproofing's solid, so you can let your voice out all you want.",
+  "en": ".{n}.{n}.{k}{n}{x00}: ...That's the drama club for you. What a powerful voice! You hardly even need the mic.{k}{n}Haneda: Was I too loud?{k}{n}{x00}: Not at all. I was impressed.{k}{n}Haneda: I seldom have the chance to sing in full voice. It would disturb the neighbors, you see...{k}{n}{x00}: No problem here. The soundproofing's solid, so you can sing as loud as you like.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8360,7 +8360,7 @@
  {
   "id": "m3_0739",
   "jp": "羽田「はい、気持ちがいいですね。{n}　　　ちゃんと声を出して歌うのは・・・。{k}{n}{x00}「気に入った？{k}{n}羽田「はい、とても。{k}{n}{x00}「それはよかった。{n}　　　　　それより、のど渇かない？{n}　　　　　何か頼もうか？{k}{n}羽田「ええ、そうですね。{n}　　　私も、なんだかのどが渇きました。",
-  "en": "Haneda: Yes, it does feel good. To really let my voice out and sing...{k}{n}{x00}: So you like it?{k}{n}Haneda: Yes, very much.{k}{n}{x00}: I'm glad. By the way, aren't you thirsty? Want to order something?{k}{n}Haneda: Yes, let's. I seem to have grown thirsty, too.",
+  "en": "Haneda: Yes, it does feel good. Singing in full voice like this...{k}{n}{x00}: So you like it?{k}{n}Haneda: Yes, very much.{k}{n}{x00}: I'm glad. By the way, aren't you thirsty? Want to order something?{k}{n}Haneda: Yes, let's. I seem to have grown thirsty, too.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8415,7 +8415,7 @@
  {
   "id": "m3_0744",
   "jp": "羽田「未成年でしょ？{n}　　　だめよ。{k}{n}{x00}「冗談だって。{n}　　　　　一度言ってみたかったの。{k}{n}羽田「ひどい冗談ね。{n}　　　笑えないわ。{k}{n}{x00}「ごめん。{n}　　　　　怒った？{k}{n}羽田「もうしないなら、許してあげます。{k}{n}{x00}「はーい、もうしません。{k}{n}羽田「くすっ。{n}　　　おかしな人。",
-  "en": "Haneda: You are underage, aren't you? You mustn't.{k}{n}{x00}: I'm just kidding. I've always wanted to say that once.{k}{n}Haneda: What a dreadful joke. I am not laughing.{k}{n}{x00}: Sorry. Are you mad?{k}{n}Haneda: If you promise not to do it again, I shall forgive you.{k}{n}{x00}: Yes, ma'am. Never again.{k}{n}Haneda: Tee hee. What a funny person you are.",
+  "en": "Haneda: You are underage, aren't you? You mustn't.{k}{n}{x00}: I'm just kidding. I've always wanted to say that once.{k}{n}Haneda: What a dreadful joke. I am not laughing.{k}{n}{x00}: Sorry. Are you mad?{k}{n}Haneda: If you promise not to do it again, I shall forgive you.{k}{n}{x00}: Yes, ma'am. Never again.{k}{n}Haneda: Tee-hee. What a funny person you are.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8448,7 +8448,7 @@
  {
   "id": "m3_0747",
   "jp": "羽田「炭酸飲料は、のどによくないですよ。{k}{n}{x00}「じゃ、やめよう。{n}　　　　　何がいいの？{k}{n}羽田「私はアイスティをいただきますわ。{k}{n}{x00}「のどにいいの？{k}{n}羽田「のどにいいかは、知りませんけれど。{n}　　　少なくとも悪くはないと思います。{k}{n}{x00}「ハーブティの方がいいよ。{k}{n}羽田「あまり熱いものもよくないですよ。{k}{n}{x00}「面倒になっちゃった。僕もアイス{n}　　　　　ティにするっ！",
-  "en": "Haneda: Carbonated drinks are not good for your throat.{k}{n}{x00}: I'll skip it, then. What would be good?{k}{n}Haneda: I am going to have an iced tea.{k}{n}{x00}: Is that good for your throat?{k}{n}Haneda: Whether it is good for it, I could not say. But I do not think it is bad for it, at least.{k}{n}{x00}: Herbal tea would be better.{k}{n}Haneda: Very hot drinks are not good for it either.{k}{n}{x00}: This is getting to be a pain. I'm having iced tea, too!",
+  "en": "Haneda: Carbonated drinks are not good for your throat.{k}{n}{x00}: I'll skip it, then. What would be good?{k}{n}Haneda: I am going to have an iced tea.{k}{n}{x00}: Is that good for your throat?{k}{n}Haneda: Whether it helps, I could not say. But I do not think it does any harm, at least.{k}{n}{x00}: Herbal tea would be better.{k}{n}Haneda: Very hot drinks are not good for it either.{k}{n}{x00}: This is getting to be a pain. I'm having iced tea, too!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8459,7 +8459,7 @@
  {
   "id": "m3_0748",
   "jp": "　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}{x00}「もう、のどガラガラ・・・。{k}{n}羽田「ずいぶん歌いましたものね。{n}　　　感心しましたわ。{k}{n}羽田「古い歌から、新しい歌まで、本当によ{n}　　　くご存じなのね。{k}{n}{x00}「驚いた？密かに勉強したんだよ。{n}　　　　　今日のためにね。{k}{n}羽田「まぁ、そうでしたの？{n}　　　でも、そのおかげで、楽しく過ごせま{n}　　　したわ。{k}{n}羽田「ありがとうございました。{k}{n}羽田「今日はここで失礼いたします。",
-  "en": ".{n}.{n}.{k}{n}{x00}: Man, my throat's shot...{k}{n}Haneda: You did sing a great deal. I was impressed.{k}{n}Haneda: From old songs to new ones, you really do know them all so well.{k}{n}{x00}: Surprised? I've been studying up in secret. Just for today.{k}{n}Haneda: Oh my, have you really? Well, thanks to that, I had a lovely time.{k}{n}Haneda: Thank you very much.{k}{n}Haneda: I shall take my leave of you here today.",
+  "en": ".{n}.{n}.{k}{n}{x00}: Man, my throat's shot...{k}{n}Haneda: You did sing a great deal. I was impressed.{k}{n}Haneda: From old songs to new ones, you really do know them all so well.{k}{n}{x00}: Surprised? I've been studying up in secret. Just for today.{k}{n}Haneda: Oh my, have you really? Well, thanks to that, I had a lovely time.{k}{n}Haneda: Thank you very much.{k}{n}Haneda: I shall say goodbye here for today.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8481,7 +8481,7 @@
  {
   "id": "m3_0750",
   "jp": "「次は、カラオケ以外のデートしようね」",
-  "en": "\"Next time, let's go on a date that isn't karaoke.\"",
+  "en": "\"Next date, let's do something besides karaoke.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8558,7 +8558,7 @@
  {
   "id": "m3_0757",
   "jp": "{x00}（今日は羽田さんとデートの日。{n}　　　　　水族館を一回りしてから、海岸公{n}　　　　　園にやってきた。",
-  "en": "{x00}: (Today's my date with Haneda-san. We made a full round of the aquarium, then came over to Seaside Park.)",
+  "en": "{x00}: (Today's my date with Haneda-san. We went all around the aquarium, then came over to Seaside Park.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8635,7 +8635,7 @@
  {
   "id": "m3_0764",
   "jp": "羽田「お褒めにあずかり光栄ですわ。{k}{n}{x00}「それって皮肉？{k}{n}羽田「感心してるんです。",
-  "en": "Haneda: I am honored by your praise.{k}{n}{x00}: Is that sarcasm?{k}{n}Haneda: I am admiring you.",
+  "en": "Haneda: I am honored by your praise.{k}{n}{x00}: Is that sarcasm?{k}{n}Haneda: No, I truly am impressed.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8657,7 +8657,7 @@
  {
   "id": "m3_0766",
   "jp": "羽田「そうね、こういう場所で食べる食事っ{n}　　　て、普段よりとってもおいしく感じま{n}　　　すよね。{k}{n}{x00}「うんうん、それにほら羽田さんの{n}　　　　　お弁当、元からおいしいし。{k}{n}{x00}「たまんないよね！{k}{n}羽田「くすっ、ありがとうございます。",
-  "en": "Haneda: Yes, a meal does seem to taste so much better than usual when one has it in a place like this.{k}{n}{x00}: Yeah, yeah. And besides, your cooking's delicious to begin with, Haneda-san.{k}{n}{x00}: It's just too good!{k}{n}Haneda: Tee hee, thank you very much.",
+  "en": "Haneda: Yes, a meal does seem to taste so much better than usual when one has it in a place like this.{k}{n}{x00}: Yeah, yeah. And besides, your cooking's delicious to begin with, Haneda-san.{k}{n}{x00}: It's just too good!{k}{n}Haneda: Tee-hee, thank you very much.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8679,7 +8679,7 @@
  {
   "id": "m3_0768",
   "jp": "羽田「でもなつかしいわ、この公園。{n}　　　私が子供の頃、よくお母さんに連れら{n}　　　れて、遊びに来てたんですよ。{k}{n}羽田「あの頃は、カップルを見て、私もいつ{n}　　　かあんな風に、男の人と一緒にここに{n}　　　来れるのかなあ・・・。{k}{n}羽田「なんて、思ったりしてたんです。{k}{n}{x00}「ということは、子供の頃の願いが{n}　　　　　叶ったってことになるのかな？{k}{n}{x00}「それとも、僕とじゃ、叶ったこと{n}　　　　　にはならないのかなあ？",
-  "en": "Haneda: But how this park takes me back. When I was a child, my mother often brought me here to play.{k}{n}Haneda: In those days I would see the couples and wonder if I, too, might come here with a man like that someday...{k}{n}Haneda: That is the sort of thing I used to think about.{k}{n}{x00}: So does that mean your childhood wish came true?{k}{n}{x00}: Or does it not count, if it's with me?",
+  "en": "Haneda: But how this park takes me back. When I was a child, my mother often brought me here to play.{k}{n}Haneda: Back then, whenever I saw a couple, I would wonder if a young man and I might come here together like that someday...{k}{n}Haneda: That is the sort of thing I used to think about.{k}{n}{x00}: So does that mean your childhood wish came true?{k}{n}{x00}: Or does it not count if it's with me?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8811,7 +8811,7 @@
  {
   "id": "m3_0780",
   "jp": "「まぁ、感じるままに受けとめるんだ」",
-  "en": "\"Well, you just take it in the way you feel it.\"",
+  "en": "\"Well, just go with whatever it makes you feel.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8844,7 +8844,7 @@
  {
   "id": "m3_0783",
   "jp": "羽田「あら、そうなのですか・・・。{k}{n}羽田「一応、せっかく来たのですから、最低{n}　　　限の知識はあったほうが良いのかもし{n}　　　れませんね。",
-  "en": "Haneda: Oh, is that so...?{k}{n}Haneda: Still, since we have come all this way, perhaps it would be best to have at least a minimum of knowledge.",
+  "en": "Haneda: Oh, is that so...?{k}{n}Haneda: Still, since we have come all this way, perhaps it would be best to know at least the basics.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8954,7 +8954,7 @@
  {
   "id": "m3_0793",
   "jp": "羽田「さあ、どうなんでしょうか。{k}{n}羽田「名前とか説明とか書いてありますけど{n}　　　全然わかりません。{k}{n}{x00}（僕もわからないから、羽田さんの{n}　　　　　ことは言えないか・・・。",
-  "en": "Haneda: Well now, I wonder.{k}{n}Haneda: The name and a description are written here, but I cannot make any sense of them.{k}{n}{x00}: (Neither can I, so I'm in no position to talk about Haneda-san...)",
+  "en": "Haneda: Well now, I wonder.{k}{n}Haneda: The name and a description are written here, but I cannot make any sense of them.{k}{n}{x00}: (Neither can I, so I'm in no position to criticize Haneda-san...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9009,7 +9009,7 @@
  {
   "id": "m3_0798",
   "jp": "羽田「私、勉強不足でした。{n}　　　なんとか、次回までには勉学に励みた{n}　　　いところです。{k}{n}羽田「それでは{x00}さん。{n}　　　帰りましょう。",
-  "en": "Haneda: I had not studied nearly enough. I hope to apply myself to my learning before our next visit.{k}{n}Haneda: Well then, {x00}-san. Shall we go home?",
+  "en": "Haneda: I had not studied nearly enough. I hope to apply myself to my studies before our next visit.{k}{n}Haneda: Well then, {x00}-san. Shall we go home?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9108,7 +9108,7 @@
  {
   "id": "m3_0807",
   "jp": "「今日は一緒に帰ろうか？」",
-  "en": "\"Want to walk home together today?\"",
+  "en": "\"Let's walk home together today.\"",
   "max": null,
   "box": "choice2",
   "status": "done",
@@ -9493,7 +9493,7 @@
  {
   "id": "m3_0842",
   "jp": "{x00}（無理しなければよかったかなぁ。{n}　　　　　羽田さんにあきれられちゃったか{n}　　　　　もしれないな。",
-  "en": "{x00}: (Maybe I shouldn't have pushed my luck. Haneda-san might've given up on me.)",
+  "en": "{x00}: (Maybe I shouldn't have pushed my luck. Haneda-san might be fed up with me now.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9779,7 +9779,7 @@
  {
   "id": "m3_0868",
   "jp": "{x00}「そうなんだ、それじゃあ無理には{n}　　　　　誘えないね。{n}　　　　　残念だけど仕方がないか。",
-  "en": "{x00}: Oh, I see. Then I can't push you into it. It's a shame, but I guess it can't be helped.",
+  "en": "{x00}: Oh, I see. Then I won't push you. It's a shame, but I guess it can't be helped.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9790,7 +9790,7 @@
  {
   "id": "m3_0869",
   "jp": "羽田「ありがとうございます。{n}　　　こんな高価なものをいただいて申し訳{n}　　　ございません。",
-  "en": "Haneda: Thank you very much. I feel quite guilty accepting something so expensive.",
+  "en": "Haneda: Thank you very much. You really should not have gone to such expense for me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9845,7 +9845,7 @@
  {
   "id": "m3_0874",
   "jp": "{x00}（あれれ、ひょっとして羽田さんの{n}　　　　　好みじゃなかったのかな？",
-  "en": "{x00}: (Huh? Could it be that it wasn't to Haneda-san's taste?)",
+  "en": "{x00}: (Huh? Maybe this wasn't Haneda-san's kind of thing?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9944,7 +9944,7 @@
  {
   "id": "m3_0883",
   "jp": "こちらこそよろしくお願いします。",
-  "en": "The pleasure's all mine. Thanks for having me.",
+  "en": "The pleasure's all mine. I'm looking forward to it.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10021,7 +10021,7 @@
  {
   "id": "m3_0890",
   "jp": "　今日はお昼寝の所{n}をビックリさせてし{n}まって本当にごめん{n}なさい。でも、まさ{n}か{x00}さんが屋{n}上でお昼寝している{n}なんて思いませんで{n}したわ。お昼休みに{n}屋上に来る人って少{n}ないでしょう？{n}　だから、よく屋上{n}で練習してますの。",
-  "en": "I am truly sorry for startling you during your nap today. But I never imagined you would be napping on the roof, {x00}-san. So few people go up there at lunch, do they?{n}That is why I often practice there.",
+  "en": "I am truly sorry for startling you during your nap today. But I never imagined you would be napping on the roof, {x00}-san. Hardly anyone goes up there at lunch, do they?{n}That is why I often practice there.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10032,7 +10032,7 @@
  {
   "id": "m3_0891",
   "jp": "　今日はお昼寝の所{n}をビックリさせてし{n}まって本当にごめん{n}なさい。お昼休みに{n}屋上に来る人って少{n}ないでしょう？{n}　だから、よく屋上{n}で練習してますの。",
-  "en": "I am truly sorry for startling you during your nap today. So few people go up to the roof at lunch, do they?{n}That is why I often practice there.",
+  "en": "I am truly sorry for startling you during your nap today. Hardly anyone goes up to the roof at lunch, do they?{n}That is why I often practice there.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10043,7 +10043,7 @@
  {
   "id": "m3_0892",
   "jp": "　今日はお昼寝の所{n}をビックリさせてし{n}まって本当にごめん{n}なさい。{n}　でも、お昼休みに{n}屋上に来る人って少{n}ないでしょう？",
-  "en": "I am truly sorry for startling you during your nap today.{n}But so few people go up to the roof at lunch, do they?",
+  "en": "I am truly sorry for startling you during your nap today.{n}But hardly anyone goes up to the roof at lunch, do they?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10153,7 +10153,7 @@
  {
   "id": "m3_0902",
   "jp": "　最近、球技大会の{n}準備が盛んですね。{n}　私はバレーボール{n}に参加することが決{n}まっていまして、練{n}習に行ってはいるの{n}ですが、運動が苦手{n}な私ではクラスの皆{n}の足手まといになっ{n}てしまいそうで。{n}　部活動を休んでま{n}で練習してますの。",
-  "en": "Everyone is busy with the sports tournament lately.{n}I am to play volleyball and have been practicing, but I am so poor at sports, I fear I will hold my class back.{n}I even miss club practice to train.",
+  "en": "Everyone is busy preparing for the sports tournament lately.{n}I am to play volleyball and have been practicing, but I am so poor at sports, I fear I will hold my class back.{n}I even miss club practice to train.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10164,7 +10164,7 @@
  {
   "id": "m3_0903",
   "jp": "　最近、球技大会の{n}準備が盛んですね。{n}　私はバレーボール{n}に参加することが決{n}まっていまして、練{n}習に行ってはいるの{n}ですが、運動が苦手{n}な私ではクラスの皆{n}の足手まといになっ{n}てしまいそうで。",
-  "en": "Everyone is busy with the sports tournament lately.{n}I am to play volleyball and have been practicing, but I am so poor at sports, I fear I will hold my class back.",
+  "en": "Everyone is busy preparing for the sports tournament lately.{n}I am to play volleyball and have been practicing, but I am so poor at sports, I fear I will hold my class back.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10175,7 +10175,7 @@
  {
   "id": "m3_0904",
   "jp": "　最近、球技大会の{n}準備が盛んですね。{n}　私はバレーボール{n}に参加することが決{n}まっていまして、今{n}は練習に勤しんでお{n}ります。",
-  "en": "Everyone is busy with the sports tournament lately.{n}I am to play volleyball, and at present I am devoting myself to practice.",
+  "en": "Everyone is busy preparing for the sports tournament lately.{n}I am to play volleyball, and at present I am devoting myself to practice.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10186,7 +10186,7 @@
  {
   "id": "m3_0905",
   "jp": "僕でよければ練習につき合うよ。",
-  "en": "If I'll do, I'd be glad to help you practice.",
+  "en": "I'd be glad to help you practice, if you like.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10197,7 +10197,7 @@
  {
   "id": "m3_0906",
   "jp": "バレーって何人で行うの？",
-  "en": "How many people play in volleyball?",
+  "en": "How many people does it take to play volleyball?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10285,7 +10285,7 @@
  {
   "id": "m3_0914",
   "jp": "　今日の球技大会で{n}は、{x00}さんに{n}ご迷惑ばかりかけて{n}しまいまして。{n}　せっかく練習につ{n}き合って頂いたのに{n}試合に勝てず、その{n}うえ試合後に怪我を{n}した私の手当てまで{n}して頂きました。{n}　お礼の言葉もあり{n}ません。",
-  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I have no words to thank you.",
+  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I cannot thank you enough.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10296,7 +10296,7 @@
  {
   "id": "m3_0915",
   "jp": "　今日の球技大会で{n}は、{x00}さんに{n}ご迷惑ばかりかけて{n}しまいまして。{n}　せっかく練習につ{n}き合って頂いたのに{n}試合に勝てず、その{n}うえ試合後に怪我を{n}した私の手当てまで{n}して頂きました。{n}　お礼の言葉もあり{n}ません。",
-  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I have no words to thank you.",
+  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I cannot thank you enough.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10307,7 +10307,7 @@
  {
   "id": "m3_0916",
   "jp": "　今日の球技大会で{n}は、{x00}さんに{n}ご迷惑ばかりかけて{n}しまいまして。{n}　せっかく練習につ{n}き合って頂いたのに{n}試合に勝てず、その{n}うえ試合後に怪我を{n}した私の手当てまで{n}して頂きました。{n}　お礼の言葉もあり{n}ません。",
-  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I have no words to thank you.",
+  "en": "I was nothing but trouble to you at the sports tournament today, {x00}-san.{n}You helped me practice, yet we lost, and then you even tended to my injury.{n}I cannot thank you enough.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10362,7 +10362,7 @@
  {
   "id": "m3_0921",
   "jp": "　そう言って頂ける{n}と私も気が楽になり{n}ます。",
-  "en": "It eases my heart to hear you say so.",
+  "en": "It is a relief to hear you say so.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10373,7 +10373,7 @@
  {
   "id": "m3_0922",
   "jp": "　はい、お陰様で。{n}　{x00}さんのお{n}陰で大事には至りま{n}せんでしたわ。",
-  "en": "Yes, thank you.{n}Your care kept it from being serious, {x00}-san.",
+  "en": "Yes, quite well.{n}Thanks to you, {x00}-san, it was nothing serious.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10395,7 +10395,7 @@
  {
   "id": "m3_0924",
   "jp": "　本当にごめんなさ{n}い。せっかく練習に{n}つき合って頂いたの{n}に。",
-  "en": "I am truly sorry. After you were so good as to help me practice.",
+  "en": "I am truly sorry, after you so kindly helped me practice.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10417,7 +10417,7 @@
  {
   "id": "m3_0926",
   "jp": "　遠足のおみやげ、{n}誠にありがとうござ{n}いました。{n}　私、とっても気に{n}入ってしまいました{n}わ。{n}　私も{x00}さん{n}に何かお礼をしなく{n}てはいけませんね。{n}　近いうちに何かお{n}返しできればいいの{n}ですが・・・。",
-  "en": "Thank you so very much for the souvenir from your class outing.{n}I have become quite fond of it.{n}I must do something to thank you, {x00}-san.{n}I do hope I can repay you before long...",
+  "en": "Thank you so very much for the souvenir from your class outing.{n}I simply adore it.{n}I must do something to thank you, {x00}-san.{n}I do hope I can repay you before long...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10428,7 +10428,7 @@
  {
   "id": "m3_0927",
   "jp": "　遠足のおみやげ、{n}誠にありがとうござ{n}いました。{n}　私、とっても気に{n}入ってしまいました{n}わ。{n}　私も{x00}さん{n}に何かお礼をしなく{n}てはいけませんね。",
-  "en": "Thank you so very much for the souvenir from your class outing.{n}I have become quite fond of it.{n}I must do something to thank you, {x00}-san.",
+  "en": "Thank you so very much for the souvenir from your class outing.{n}I simply adore it.{n}I must do something to thank you, {x00}-san.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10439,7 +10439,7 @@
  {
   "id": "m3_0928",
   "jp": "　遠足のおみやげ、{n}誠にありがとうござ{n}いました。{n}　私、とっても気に{n}入ってしまいました{n}わ。{n}　何かお返しできれ{n}ばいいのですが。",
-  "en": "Thank you so very much for the souvenir from your class outing.{n}I have become quite fond of it.{n}I do hope I can repay you.",
+  "en": "Thank you so very much for the souvenir from your class outing.{n}I simply adore it.{n}I do hope I can repay you.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10626,7 +10626,7 @@
  {
   "id": "m3_0945",
   "jp": "　素直でよろしいで{n}すこと。{n}　今回だけは大目に{n}見てさしあげます。",
-  "en": "How nicely you own up.{n}I shall overlook it just this once.",
+  "en": "How good of you to admit it.{n}I shall overlook it just this once.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10637,7 +10637,7 @@
  {
   "id": "m3_0946",
   "jp": "　{x00}さん、そ{n}んなこと言っている{n}と女の人に嫌われて{n}しまいますよ。",
-  "en": "{x00}-san, women will come to dislike you if you say such things.",
+  "en": "{x00}-san, women will dislike you if you say such things.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10681,7 +10681,7 @@
  {
   "id": "m3_0950",
   "jp": "　{x00}さん、即{n}売会はお疲れ様でし{n}た。{n}　私、同人誌と言わ{n}れてもさっぱり訳が{n}わからず、内容のつ{n}かめぬまま終わって{n}しまった気分です。{n}　でも、自分の望む{n}ものを作りあげるこ{n}とはすばらしいこと{n}です。",
-  "en": "{x00}-san, thank you for all your work at the fair.{n}Doujinshi were a mystery to me, and it ended before I could grasp them.{n}Still, creating the very thing you want is splendid.",
+  "en": "{x00}-san, thank you for all your work at the fair.{n}Doujinshi were a mystery to me, and it ended before I could make sense of them.{n}Still, creating the very thing you want is splendid.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10736,7 +10736,7 @@
  {
   "id": "m3_0955",
   "jp": "ものすごい数の人だったね。",
-  "en": "There was an incredible number of people there.",
+  "en": "That was one incredible crowd, huh?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10780,7 +10780,7 @@
  {
   "id": "m3_0959",
   "jp": "　そうですね。{n}　私も目が回ってし{n}まいました。",
-  "en": "There was, indeed.{n}It made my head spin as well.",
+  "en": "It was, indeed.{n}It made my head spin as well.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10813,7 +10813,7 @@
  {
   "id": "m3_0962",
   "jp": "　{x00}さんは得{n}意なことお持ちです{n}か？もしおありでし{n}たら、今度聞かせて{n}くださいね。{n}　私はお芝居が好き{n}です。次の舞台は私{n}の高校最後の舞台。{n}これが成功すれば、{n}私も、自信を持って{n}お芝居が得意と言え{n}るかも・・・。",
-  "en": "Do you have a special talent, {x00}-san? If so, do tell me someday.{n}I love acting. My next play is my last in high school. If it goes well, perhaps I can say with confidence that acting is mine...",
+  "en": "Do you have a special talent, {x00}-san? If so, do tell me someday.{n}I love acting. My next play is my last in high school. If it goes well, perhaps I can say with confidence that acting is my talent...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10835,7 +10835,7 @@
  {
   "id": "m3_0964",
   "jp": "　{x00}さん、今{n}度の文化祭では私、{n}特に気に入っている{n}役を演じることにな{n}りました。是非、観{n}にいらしてください{n}役柄はその時まで秘{n}密です。",
-  "en": "{x00}-san, at the school festival I shall be playing a role I am especially fond of. Please do come and see it. What the role is stays a secret until then.",
+  "en": "{x00}-san, at the school festival I shall be playing a role I am especially fond of. Please do come and see it. I shall keep the role a secret until then.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10901,7 +10901,7 @@
  {
   "id": "m3_0970",
   "jp": "　自分をコントロー{n}ルするのって・・・{n}全く・・・うまくい{n}きませんね・・・。",
-  "en": "Controlling oneself... It never... goes well at all, does it...?",
+  "en": "Keeping myself calm... I simply... never manage it, do I...?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10912,7 +10912,7 @@
  {
   "id": "m3_0971",
   "jp": "　せっかく楽しみに{n}してくださったのに{n}無様な姿をみせてし{n}まって・・・。",
-  "en": "You were so looking forward to it, and I made such a sorry sight...",
+  "en": "You were so looking forward to it, and I made such a spectacle of myself...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10923,7 +10923,7 @@
  {
   "id": "m3_0972",
   "jp": "　私、本当に好きな{n}お芝居で、こんな嫌{n}な気持ちになるなん{n}て・・・。",
-  "en": "To think that the acting I truly love could make me feel this awful...",
+  "en": "To think that acting, which I truly love, could make me feel this awful...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11011,7 +11011,7 @@
  {
   "id": "m3_0980",
   "jp": "失敗は乗り越えないと先に進めないよ。",
-  "en": "You can't move forward until you get past a failure.",
+  "en": "You have to get past failure to move forward.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -11044,7 +11044,7 @@
  {
   "id": "m3_0983",
   "jp": "　そう・・・。{n}やっぱりそうじゃな{n}いかと思っていたん{n}です。",
-  "en": "I see...{n}I had a feeling that was what you thought.",
+  "en": "I see... I had rather suspected as much.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11055,7 +11055,7 @@
  {
   "id": "m3_0984",
   "jp": "　{x00}さんにそ{n}う言われると、頑張{n}ろうという気持ちに{n}なりますね。",
-  "en": "When you say it, {x00}-san, I feel I can do my best.",
+  "en": "Hearing that from you, {x00}-san, makes me want to do my best.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11220,7 +11220,7 @@
  {
   "id": "m3_0999",
   "jp": "　なにはともあれ、{n}やっと期末テストが{n}終わりましたね。{n}　{x00}さんがう{n}らやましいわ。{n}　私には、まだ大学{n}受験という大きなテ{n}ストが残っています{n}から。",
-  "en": "At any rate, final exams are over at last.{n}I envy you, {x00}-san.{n}I still have one great test ahead of me: my college entrance exams.",
+  "en": "At any rate, final exams are over at last.{n}I envy you, {x00}-san.{n}I still have one major test ahead of me: my college entrance exams.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11231,7 +11231,7 @@
  {
   "id": "m3_1000",
   "jp": "　なにはともあれ、{n}やっと期末テストが{n}終わりましたね。{n}　でも私には、まだ{n}大学受験という大き{n}なテストが残ってい{n}ますから。",
-  "en": "At any rate, final exams are over at last.{n}But I still have one great test ahead of me: my college entrance exams.",
+  "en": "At any rate, final exams are over at last.{n}But I still have one major test ahead of me: my college entrance exams.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11308,7 +11308,7 @@
  {
   "id": "m3_1007",
   "jp": "　そうも言ってはい{n}られませんわ。{n}　これからが正念場{n}なんですから。",
-  "en": "I can hardly do that.{n}The crucial moment is still to come.",
+  "en": "I can hardly do that.{n}This is when it really counts.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11341,7 +11341,7 @@
  {
   "id": "m3_1010",
   "jp": "　{x00}さん、今{n}日は久しぶりに街へ{n}出かけて、とてもリ{n}フレッシュできまし{n}たわ。{n}　今日行ったお店は{n}とてもおしゃれで美{n}しいお店でしたね。{n}　私、気に入ってし{n}まいました。{n}　今日は本当に楽し{n}かったですわ。",
-  "en": "It had been so long since I went into town, {x00}-san. I feel so refreshed.{n}The shop we visited was so chic and beautiful.{n}I have taken a liking to it.{n}Today was truly fun.",
+  "en": "It had been so long since I went into town, {x00}-san. I feel so refreshed.{n}The shop we visited was so chic and beautiful.{n}I have taken a liking to it.{n}I had such a lovely time today.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11418,7 +11418,7 @@
  {
   "id": "m3_1017",
   "jp": "　{x00}さんのお{n}陰で本当に楽しかっ{n}たですわ。また行き{n}ましょうね。",
-  "en": "It was truly fun, thanks to you, {x00}-san. Let us go again.",
+  "en": "I had such a lovely time, thanks to you, {x00}-san. Let us go again.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11429,7 +11429,7 @@
  {
   "id": "m3_1018",
   "jp": "　演劇でもなさって{n}体力をつけたらいか{n}がですか？",
-  "en": "Might I suggest taking up acting to build your stamina?",
+  "en": "Might I suggest a little acting to build your stamina?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11473,7 +11473,7 @@
  {
   "id": "m3_1022",
   "jp": "　たまには遊園地で{n}遊ぶというのもいい{n}ものですね。{n}　久しぶりに遊園地{n}に行きましたが、心{n}がなごみますね。{n}　何だか少しだけ子{n}供に戻れたような気{n}がして、楽しかった{n}です。これからも、{n}たまには遊園地へ行{n}きたいですわね。",
-  "en": "A day at the amusement park is nice now and then.{n}It had been so long, and it warmed my heart.{n}I felt a little like a child again. It was fun. I should like to go now and then from here on.",
+  "en": "A day at the amusement park is nice now and then.{n}It had been so long, and it warmed my heart.{n}I felt a little like a child again. It was fun. I should like to go again from time to time.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11561,7 +11561,7 @@
  {
   "id": "m3_1030",
   "jp": "　そうですね。{n}　受験生もたまには{n}息抜きしないと体が{n}もちませんわ。",
-  "en": "Quite so. I would wear myself out if I studied without a break.",
+  "en": "Quite so.{n}Even those of us facing entrance exams need a break at times.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11583,7 +11583,7 @@
  {
   "id": "m3_1032",
   "jp": "　お互い、久しぶり{n}の遊園地を楽しめま{n}したわね。また、一{n}緒に行きませんか？",
-  "en": "We both enjoyed our first amusement park in ages. Shall we go again?",
+  "en": "What fun we both had at the amusement park, after so long! Shall we go again?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11737,7 +11737,7 @@
  {
   "id": "m3_1046",
   "jp": "　{x00}さん、こ{n}の前のデートで行っ{n}た公園、とってもキ{n}レイでしたわね。{n}　私、晴れた日に公{n}園をお散歩するのっ{n}て大好きなのです。{n}　それに、あの公園{n}ってとても自然が豊{n}かでキレイでしたか{n}ら本当に気に入って{n}しまいましたわ。",
-  "en": "{x00}-san, the park we went to on our date was so pretty, was it not?{n}I adore strolling in a park on a sunny day.{n}And that one was so lovely and rich in nature that I have truly fallen for it.",
+  "en": "{x00}-san, the park we went to on our date was so pretty, was it not?{n}I adore strolling in a park on a sunny day.{n}And that one was so lovely and full of nature that I have quite fallen in love with it.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11781,7 +11781,7 @@
  {
   "id": "m3_1050",
   "jp": "晴れた日の公園は気持ちがいいね。",
-  "en": "A park feels great on a sunny day.",
+  "en": "It feels great to be in the park on a sunny day.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -11869,7 +11869,7 @@
  {
   "id": "m3_1058",
   "jp": "　今日の美術館は楽{n}しかったですわ。{n}　私、ああいう落ち{n}ついた場所でゆっく{n}り美術品を見るのが{n}大好きなのです。{n}　だって、キレイな{n}美術品を見ていると{n}とっても心がなごむ{n}んですもの。{n}　{x00}さんもそ{n}うは思いませんか？",
-  "en": "The art museum was fun today.{n}I love to view art slowly in a calm place like that.{n}Beautiful works are so very soothing to the heart.{n}Do you not think so too, {x00}-san?",
+  "en": "The art museum was fun today.{n}I love taking my time over art in a calm place like that.{n}Beautiful works are so very soothing to the heart.{n}Do you not think so too, {x00}-san?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11880,7 +11880,7 @@
  {
   "id": "m3_1059",
   "jp": "　今日の美術館は楽{n}しかったですわ。{n}　私、ああいう落ち{n}ついた場所でゆっく{n}り美術品を見るのが{n}大好きなのです。{n}　だって、キレイな{n}美術品を見ていると{n}とっても心がなごむ{n}んですもの。",
-  "en": "The art museum was fun today.{n}I love to view art slowly in a calm place like that.{n}Beautiful works are so very soothing to the heart, after all.",
+  "en": "The art museum was fun today.{n}I love taking my time over art in a calm place like that.{n}Beautiful works are so very soothing to the heart, after all.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11891,7 +11891,7 @@
  {
   "id": "m3_1060",
   "jp": "　今日の美術館は楽{n}しかったですわ。{n}　私、ああいう落ち{n}ついた場所でゆっく{n}り美術品を見るのが{n}大好きなのです。",
-  "en": "The art museum was fun today.{n}I love to view art slowly in a calm place like that.",
+  "en": "The art museum was fun today.{n}I love taking my time over art in a calm place like that.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12001,7 +12001,7 @@
  {
   "id": "m3_1070",
   "jp": "　{x00}さん、私{n}ね。最近お芝居のお{n}けいこに集中できな{n}くて。{n}　この頃大学受験の{n}ためのお勉強がいそ{n}がしくて、なかなか{n}まとまった時間が取{n}れないの。{n}　本当はもっと時間{n}をかけておけいこし{n}たいんだけれど。",
-  "en": "{x00}-san, lately I have had trouble concentrating at rehearsals.{n}I am so busy studying for college entrance exams that I can hardly set aside time to rehearse.{n}I do wish I could practice more.",
+  "en": "{x00}-san, lately I have had trouble concentrating at rehearsals.{n}I am so busy studying for college entrance exams that I can hardly find a good stretch of time to rehearse.{n}I do wish I could practice more.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12012,7 +12012,7 @@
  {
   "id": "m3_1071",
   "jp": "　{x00}さん、私{n}ね、最近お芝居のお{n}けいこをしていても{n}何だか集中できなく{n}て。{n}　この頃大学受験の{n}ためのお勉強がいそ{n}がしくて、なかなか{n}まとまった時間が取{n}れないの。",
-  "en": "{x00}-san, lately my mind seems to wander even during rehearsals.{n}I am so busy studying for college entrance exams that I can hardly set aside time to rehearse.",
+  "en": "{x00}-san, lately my mind seems to wander even during rehearsals.{n}I am so busy studying for college entrance exams that I can hardly find a good stretch of time to rehearse.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12034,7 +12034,7 @@
  {
   "id": "m3_1073",
   "jp": "羽田さん、今年大学受験だもんね。",
-  "en": "You've got entrance exams this year, Haneda-san.",
+  "en": "College entrance exams this year, huh, Haneda-san?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12133,7 +12133,7 @@
  {
   "id": "m3_1082",
   "jp": "　私、今とても悩ん{n}でますの。{n}　この前私達のクラ{n}スはテストをやりま{n}したが、私はあまり{n}いい点を取れなかっ{n}たのです。{n}　そのテストの平均{n}点は決して低くはな{n}いので特に難しいと{n}いう訳でもなさそう{n}ですし・・・。",
-  "en": "I am so troubled now.{n}My class had a test the other day, and I did not get a very good score.{n}The class average was by no means low, so it does not seem the test was especially hard...",
+  "en": "Something is weighing heavily on my mind.{n}My class had a test the other day, and I did not get a very good score.{n}The class average was by no means low, so it does not seem the test was especially hard...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12144,7 +12144,7 @@
  {
   "id": "m3_1083",
   "jp": "　私、今とても悩ん{n}でますの。{n}　この前私達のクラ{n}スはテストをやった{n}のですが、私はあま{n}りいい点を取れなか{n}ったのです。{n}　そのテストの平均{n}点は決して低くはな{n}いのですが・・・。",
-  "en": "I am so troubled now.{n}My class had a test the other day, and I did not get a very good score.{n}The class average was by no means low, and yet...",
+  "en": "Something is weighing heavily on my mind.{n}My class had a test the other day, and I did not get a very good score.{n}The class average was by no means low, and yet...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12155,7 +12155,7 @@
  {
   "id": "m3_1084",
   "jp": "　私、今とても悩ん{n}でますの。{n}　この前私達のクラ{n}スはテストをやった{n}のですが、私はあま{n}りいい点を取れなか{n}ったのです。",
-  "en": "I am so troubled now.{n}My class had a test the other day, and I did not get a very good score.",
+  "en": "Something is weighing heavily on my mind.{n}My class had a test the other day, and I did not get a very good score.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12397,7 +12397,7 @@
  {
   "id": "m3_1106",
   "jp": "　{x00}さん、私{n}最近面白い舞台があ{n}るってお友達に聞い{n}たの。{n}　その舞台は演出や{n}舞台のセットがすご{n}くて、演じている役{n}者さんの演技も上手{n}いらしいんです。{n}　だから絶対に見て{n}おきたいの。今後の{n}ためにも・・・。",
-  "en": "{x00}-san, a friend told me about a fascinating play.{n}The staging and sets are amazing, and the cast is said to be skilled as well.{n}So I simply must see it. For my future, too...",
+  "en": "{x00}-san, a friend told me about a fascinating play.{n}The staging and sets are amazing, and the cast is said to be skilled as well.{n}So I simply must see it. It is sure to help me in the future, too...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12408,7 +12408,7 @@
  {
   "id": "m3_1107",
   "jp": "　{x00}さん、私{n}最近面白い舞台があ{n}るってお友達に聞い{n}たの。{n}　だから絶対に見て{n}おきたいの。今後の{n}ためにも・・・。",
-  "en": "{x00}-san, a friend told me about a fascinating play that is on now.{n}So I simply must see it. For the sake of my future, too...",
+  "en": "{x00}-san, a friend told me about a fascinating play that is on now.{n}So I simply must see it. It is sure to help me in the future, too...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12452,7 +12452,7 @@
  {
   "id": "m3_1111",
   "jp": "舞台って迫力あっていいよね。",
-  "en": "Live theater's great. It has such power.",
+  "en": "Live theater really packs a punch, huh?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12529,7 +12529,7 @@
  {
   "id": "m3_1118",
   "jp": "　{x00}さん、夕{n}方学校の屋上に行っ{n}たことありますか？{n}　実はね、屋上から{n}見える風景ってすご{n}くキレイですの。{n}　今度{x00}さん{n}も見に行ってみたら{n}どうです？{n}　本当にキレイなの{n}で、私感動してしま{n}いました。",
-  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}The view from up there is so pretty.{n}Why not go and see it sometime?{n}It is so lovely that I was moved.",
+  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}The view from up there is so pretty.{n}Why not go and see it sometime?{n}I was truly moved by how lovely it was.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12540,7 +12540,7 @@
  {
   "id": "m3_1119",
   "jp": "　{x00}さん、夕{n}方学校の屋上に行っ{n}たことありますか？{n}　実はね、屋上から{n}見える風景ってすご{n}くキレイですの。{n}　今度{x00}さん{n}も見に行ってみたら{n}どうです？",
-  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}To tell the truth, the view from up there is so pretty.{n}Why not go and see it sometime?",
+  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}Do you know, the view from up there is so very pretty.{n}Why not go and see it sometime?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12551,7 +12551,7 @@
  {
   "id": "m3_1120",
   "jp": "　{x00}さん、夕{n}方学校の屋上に行っ{n}たことありますか？{n}　実はね、屋上から{n}見える風景ってすご{n}くキレイですの。",
-  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}To tell the truth, the view from up there is so pretty.",
+  "en": "{x00}-san, have you ever been on the school roof in the evening?{n}Do you know, the view from up there is so very pretty.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12661,7 +12661,7 @@
  {
   "id": "m3_1130",
   "jp": "　ねえ{x00}さん{n}私ね、最近すごく気{n}分がいいの。{n}　実はね、最近お芝{n}居のおけいこが上手{n}くいってるんです。{n}　自分と役の相性が{n}いい時って何だかと{n}ってもうれしいの。{n}　演劇部の皆さんに{n}も誉めてもらったん{n}です。",
-  "en": "Do you know, {x00}-san, I feel wonderful lately.{n}My acting practice is going so well.{n}It is a joy when a role suits me.{n}Everyone in the drama club praised me, too.",
+  "en": "Do you know, {x00}-san, I have been feeling wonderful lately.{n}My acting practice is going so well.{n}It is a joy when a role suits me.{n}Everyone in the drama club praised me, too.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12672,7 +12672,7 @@
  {
   "id": "m3_1131",
   "jp": "　ねえ{x00}さん{n}私ね、最近すごく気{n}分がいいの。{n}　実はね、最近お芝{n}居のおけいこが上手{n}くいってるんです。{n}　自分と役の相性が{n}いい時って何だかと{n}ってもうれしいの。",
-  "en": "Do you know, {x00}-san, I feel wonderful lately.{n}The truth is, my acting practice is going so well.{n}It is such a joy when a role and I are a good match.",
+  "en": "Do you know, {x00}-san, I have been feeling wonderful lately.{n}The truth is, my acting practice is going so well.{n}It is such a joy when a role and I are a good match.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12683,7 +12683,7 @@
  {
   "id": "m3_1132",
   "jp": "　ねえ{x00}さん{n}私ね、最近すごく気{n}分がいいの。{n}　実はね、最近お芝{n}居のおけいこが上手{n}くいってるんです。",
-  "en": "Do you know, {x00}-san, I feel wonderful lately.{n}The truth is, my acting practice is going so well.",
+  "en": "Do you know, {x00}-san, I have been feeling wonderful lately.{n}The truth is, my acting practice is going so well.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12793,7 +12793,7 @@
  {
   "id": "m3_1142",
   "jp": "　{x00}さんはお{n}花とか好きですか？{n}　私、この前公園で{n}とってもキレイなお{n}花を見つけたの。{n}　私、あまりお花の{n}ことは詳しくないの{n}で名前はわからなか{n}ったけど。{n}　キレイなお花って{n}見ているだけで心が{n}やすらぎますよね。",
-  "en": "Do you like flowers, {x00}-san?{n}I found such a pretty one in the park.{n}I know little about flowers, so I could not name it.{n}Just looking at a pretty flower eases the heart, does it not?",
+  "en": "Do you like flowers, {x00}-san?{n}I found such a pretty one in the park the other day.{n}I know little about flowers, so I could not name it.{n}Just looking at a pretty flower eases the heart, does it not?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12804,7 +12804,7 @@
  {
   "id": "m3_1143",
   "jp": "　{x00}さんはお{n}花とか好きですか？{n}　私、この前公園で{n}とってもキレイなお{n}花を見つけたの。{n}　私、あまりお花の{n}ことは詳しくないの{n}で名前はわからなか{n}ったけど。",
-  "en": "Do you like flowers, {x00}-san?{n}I found such a pretty one in the park the other day.{n}I know little about flowers, though, so I could not tell its name.",
+  "en": "Do you like flowers, {x00}-san?{n}I found such a pretty one in the park the other day.{n}I know little about flowers, though, so I did not know what it was called.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13057,7 +13057,7 @@
  {
   "id": "m3_1166",
   "jp": "　{x00}さんは大{n}学に行ったら何がし{n}たいですか？{n}　私はまだ何も決め{n}ていないの。{n}　みんなは大学へ行{n}って何がしたいので{n}しょうか。{n}　勉強はもちろんで{n}すがそれ以前に将来{n}何になりたくて大学{n}へ行くのでしょう。",
-  "en": "What would you like to do in college, {x00}-san?{n}I have not decided yet.{n}What does everyone want there?{n}To study, of course, but before that, what do they go there hoping to become?",
+  "en": "What would you like to do in college, {x00}-san?{n}I have not decided yet.{n}What does everyone want to do there?{n}To study, of course, but beyond that, what do they hope to become?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13068,7 +13068,7 @@
  {
   "id": "m3_1167",
   "jp": "　{x00}さんは大{n}学に行ったら何がし{n}たいですか？{n}　みんなは大学へ行{n}って何がしたいので{n}しょうか。{n}　勉強はもちろんで{n}すがそれ以前に将来{n}何になりたくて大学{n}へ行くのでしょう。",
-  "en": "What would you like to do in college, {x00}-san?{n}What does everyone want to do there?{n}To study, of course, but before that, what do they go there hoping to become?",
+  "en": "What would you like to do in college, {x00}-san?{n}What does everyone want to do there?{n}To study, of course, but beyond that, what do they go there hoping to become?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13266,7 +13266,7 @@
  {
   "id": "m3_1185",
   "jp": "　そんなことはない{n}と思います。{n}　夢さえあればどん{n}なことでも・・・。",
-  "en": "I do not believe that.{n}If only one has a dream, anything can...",
+  "en": "I do not believe that.{n}As long as one has a dream, anything is possible...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13288,7 +13288,7 @@
  {
   "id": "m3_1187",
   "jp": "　確かにそうかも知{n}れませんけど。{n}　そう簡単にわりき{n}れるのでしょうか。",
-  "en": "That may well be true.{n}But can one accept it so easily?",
+  "en": "That may well be true.{n}But can it be settled so simply?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13321,7 +13321,7 @@
  {
   "id": "m3_1190",
   "jp": "　{x00}さん、今{n}度私、あなたにご相{n}談したいことがある{n}のですが、聞いてい{n}ただけますか？{n}　私、今そのことに{n}ついて本当に真剣に{n}悩んでいますの。{n}　そこで、あなたの{n}意見を聞かせてもら{n}いたいのですけれど{n}も、どうかしら。",
-  "en": "{x00}-san, there is something I wish to ask your advice on. Would you hear me out?{n}I am truly, seriously troubled over it now.{n}I would like to hear your opinion. May I?",
+  "en": "{x00}-san, there is something I wish to ask your advice on. Would you hear me out?{n}It is a serious matter, and it troubles me deeply.{n}I would like to hear your opinion. May I?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13332,7 +13332,7 @@
  {
   "id": "m3_1191",
   "jp": "　{x00}さん、今{n}度私、あなたにご相{n}談したいことがある{n}のですが、聞いてい{n}ただけますか？{n}　私、今そのことに{n}ついて本当に真剣に{n}悩んでいますの。",
-  "en": "{x00}-san, there is something I wish to ask your advice on. Would you hear me out?{n}I am truly, seriously troubled over it now.",
+  "en": "{x00}-san, there is something I wish to ask your advice on. Would you hear me out?{n}It is a serious matter, and it troubles me deeply.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13354,7 +13354,7 @@
  {
   "id": "m3_1193",
   "jp": "もちろん、僕で良ければ喜んで。",
-  "en": "Of course. If I'll do, I'd be happy to.",
+  "en": "Of course. I'd be happy to, if you're okay with me.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13409,7 +13409,7 @@
  {
   "id": "m3_1198",
   "jp": "　自分のことが、自{n}分だけで決められな{n}いのは、大事な人が{n}いるから・・・。",
-  "en": "One cannot decide alone, because there is someone dear...",
+  "en": "I cannot decide my future alone when someone means so much to me...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13431,7 +13431,7 @@
  {
   "id": "m3_1200",
   "jp": "　自分のことが、自{n}分だけで決められな{n}いのは、大事な人が{n}いるから・・・。",
-  "en": "One cannot decide alone, because there is someone dear...",
+  "en": "I cannot decide my future alone when someone means so much to me...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13453,7 +13453,7 @@
  {
   "id": "m3_1202",
   "jp": "　{x00}さん、こ{n}の前は私の相談にの{n}ってくれて本当にあ{n}りがとう。{n}　私あれから両親と{n}真剣に相談したの。{n}　それで、話し合っ{n}た結果をあなたに会{n}って話したいの。{n}　来週の火曜日のク{n}リスマスイブに公園{n}に来てください。",
-  "en": "Thank you so much for your advice the other day, {x00}-san.{n}I had a serious talk with my parents. I want to tell you in person what came of it.{n}Come to the park next Tuesday, Christmas Eve.",
+  "en": "Thank you so much for your advice the other day, {x00}-san.{n}I had a serious talk with my parents.{n}I want to tell you in person what came of it.{n}Please come to the park next Tuesday, Christmas Eve.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13585,7 +13585,7 @@
  {
   "id": "m3_1214",
   "jp": "　{x00}さん、私{n}この頃このまま永遠{n}に時が止まればいい{n}なって思うことがあ{n}りますの。{n}　だって、いつかは{n}みんな離ればなれに{n}なってしまうでしょ{n}う？{n}　だから、時が止ま{n}ればいいなって思う{n}の・・・。",
-  "en": "{x00}-san, at times lately I wish that time would stop, just like this, forever.{n}Someday we must all go our separate ways, must we not?{n}That is why I wish time would stop...",
+  "en": "{x00}-san, lately I sometimes wish that time would stop, just like this, forever.{n}Someday we must all go our separate ways, must we not?{n}That is why I wish time would stop...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13596,7 +13596,7 @@
  {
   "id": "m3_1215",
   "jp": "　{x00}さん、私{n}この頃このまま永遠{n}に時が止まればいい{n}なって思うことがあ{n}りますの。{n}　だって、いつかは{n}みんな離ればなれに{n}なってしまうでしょ{n}う？",
-  "en": "{x00}-san, at times lately I wish that time would stop, just like this, forever.{n}Someday we must all go our separate ways, must we not?",
+  "en": "{x00}-san, lately I sometimes wish that time would stop, just like this, forever.{n}Someday we must all go our separate ways, must we not?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13607,7 +13607,7 @@
  {
   "id": "m3_1216",
   "jp": "　{x00}さん、私{n}この頃このまま永遠{n}に時が止まればいい{n}なって思うことがあ{n}りますの。",
-  "en": "{x00}-san, at times lately I wish that time would stop, just like this, forever.",
+  "en": "{x00}-san, lately I sometimes wish that time would stop, just like this, forever.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13794,7 +13794,7 @@
  {
   "id": "m3_1233",
   "jp": "　やはり{x00}さ{n}んもそう思いますよ{n}ね。{n}　良かった・・・。",
-  "en": "So you do think so too, {x00}-san.{n}I am so glad...",
+  "en": "I knew you would think so too, {x00}-san.{n}I am so glad...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13926,7 +13926,7 @@
  {
   "id": "m3_1245",
   "jp": "　もう、分かってい{n}るはずです・・・。",
-  "en": "You must already know by now...",
+  "en": "You must know by now...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13937,7 +13937,7 @@
  {
   "id": "m3_1246",
   "jp": "　あなたに嘘をつい{n}てきたつもりはなか{n}ったのです・・・。",
-  "en": "I never meant to be lying to you all this time...",
+  "en": "In all this time, I never meant to lie to you...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13981,7 +13981,7 @@
  {
   "id": "m3_1250",
   "jp": "　この前は驚かせて{n}しまってごめんなさ{n}い。{n}　私、あなたにだけ{n}は本当のことを話し{n}ておきたくて。{n}　今度の火曜日、ク{n}リスマスイブに公園{n}に来てほしいの。{n}　そこであの時の結{n}論をお話します。",
-  "en": "I am sorry for shocking you the other day.{n}I wanted you, if no one else, to know the truth.{n}Please come to the park this Tuesday, Christmas Eve. I will give you my answer there.",
+  "en": "I am sorry for shocking you the other day.{n}I wanted you, if no one else, to know the truth.{n}Please come to the park this Tuesday, Christmas Eve.{n}I will tell you then what was decided.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14036,7 +14036,7 @@
  {
   "id": "m3_1255",
   "jp": "宇宙人のいうことなんか聞けないよ。",
-  "en": "I can't listen to what some alien tells me.",
+  "en": "I'm not doing what some alien tells me.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14113,7 +14113,7 @@
  {
   "id": "m3_1262",
   "jp": "　{x00}さんは旅{n}行等で海外に行った{n}ことがありますか？{n}　私、海外へは何度{n}か行ったことがあり{n}ますけど本当に勉強{n}になりますよ。{n}　異国の文化は本当{n}にすごいですよ。{n}　やっぱり百聞は一{n}見にしかずですね。",
-  "en": "Have you ever been abroad, {x00}-san, on a trip or such?{n}I have, a few times, and I learned so much.{n}Foreign cultures are amazing.{n}Seeing truly is believing.",
+  "en": "Have you ever traveled abroad, {x00}-san?{n}I have, a few times, and I learned so much.{n}Foreign cultures are amazing.{n}Seeing truly is believing.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14124,7 +14124,7 @@
  {
   "id": "m3_1263",
   "jp": "　{x00}さんは旅{n}行等で海外に行った{n}ことがありますか？{n}　私、海外へは何度{n}か行ったことがあり{n}ますけど本当に勉強{n}になりますよ。{n}　異国の文化は本当{n}にすごいですよ。",
-  "en": "Have you ever been abroad, {x00}-san, on a trip or such?{n}I have, a few times, and one truly learns so much.{n}Foreign cultures are simply amazing.",
+  "en": "Have you ever traveled abroad, {x00}-san?{n}I have, a few times, and one truly learns so much.{n}Foreign cultures are simply amazing.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14135,7 +14135,7 @@
  {
   "id": "m3_1264",
   "jp": "　{x00}さんは旅{n}行等で海外に行った{n}ことがありますか？{n}　私、海外へは何度{n}か行ったことがあり{n}ますけど本当に勉強{n}になりますよ。",
-  "en": "Have you ever been abroad, {x00}-san, on a trip or such?{n}I have, a few times, and one truly learns so much.",
+  "en": "Have you ever traveled abroad, {x00}-san?{n}I have, a few times, and one truly learns so much.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14333,7 +14333,7 @@
  {
   "id": "m3_1282",
   "jp": "　それはわかってい{n}るけど・・・。{n}　私は今のままでい{n}たいな、永遠に。",
-  "en": "I know that, but...{n}I want to stay just as I am now, forever.",
+  "en": "I know that, but...{n}I wish things could stay just as they are, forever.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14487,7 +14487,7 @@
  {
   "id": "m3_1296",
   "jp": "　言葉で伝えなくて{n}はならないこともあ{n}りますので・・・。",
-  "en": "Some things have to be told in spoken words...",
+  "en": "Some things simply have to be said aloud...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14509,7 +14509,7 @@
  {
   "id": "m3_1298",
   "jp": "　この前お話した件{n}ですが、あれからも{n}う一度家族と話し合{n}ったんです。{n}　今度の火曜日、そ{n}う、クリスマスイブ{n}の日に公園に来てほ{n}しいんです。{n}　その時にすべてを{n}お話します。{n}　私、待ってます。",
-  "en": "About what I told you: I talked it over with my family once more.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.{n}I will tell you all then.{n}I will be waiting.",
+  "en": "I have talked with my family once more about what I told you the other day.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.{n}I will tell you everything then.{n}I will be waiting.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14520,7 +14520,7 @@
  {
   "id": "m3_1299",
   "jp": "　この前お話した件{n}ですが、あれからも{n}う一度家族と話し合{n}ったんです。{n}　今度の火曜日、そ{n}う、クリスマスイブ{n}の日に公園に来てほ{n}しいんです。{n}　その時にすべてを{n}お話します。",
-  "en": "About what I told you: I talked it over with my family once more.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.{n}I will tell you everything then.",
+  "en": "I have talked with my family once more about what I told you the other day.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.{n}I will tell you everything then.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14531,7 +14531,7 @@
  {
   "id": "m3_1300",
   "jp": "　この前お話した件{n}ですが、あれからも{n}う一度家族と話し合{n}ったんです。{n}　今度の火曜日、そ{n}う、クリスマスイブ{n}の日に公園に来てほ{n}しいんです。",
-  "en": "About what I told you: I talked it over with my family once more.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.",
+  "en": "I have talked with my family once more about what I told you the other day.{n}This Tuesday, yes, on Christmas Eve, I want you to come to the park.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14850,7 +14850,7 @@
  {
   "id": "m3_1329",
   "jp": "　本当に良かった。{n}　だって、お互いに{n}否定しあうなんて悲{n}しいでしょ。",
-  "en": "I truly am glad.{n}It is so sad to keep rejecting one another, is it not?",
+  "en": "I truly am glad.{n}It is sad to dismiss each other's views, is it not?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -15037,7 +15037,7 @@
  {
   "id": "m3_1346",
   "jp": "　{x00}さん、私{n}話さなくてはならな{n}いことがあるの。{n}　この前のことも含{n}めてちゃんとお話し{n}ておきたくて。{n}　この前はお互い冷{n}静でなかったから。{n}　クリスマスイブの{n}日に公園に来て。{n}　その時全てをお話{n}します。",
-  "en": "{x00}-san, there is something I must tell you.{n}I want to talk properly, about the other day as well.{n}Neither of us was calm then.{n}Please come to the park on Christmas Eve.{n}I will tell you everything.",
+  "en": "{x00}-san, there is something I must tell you.{n}I want us to talk things through, the other day included.{n}Neither of us was calm then.{n}Please come to the park on Christmas Eve.{n}I will tell you everything.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -15048,7 +15048,7 @@
  {
   "id": "m3_1347",
   "jp": "　{x00}さん、私{n}話さなくてはならな{n}いことがあるの。{n}　この前のことも含{n}めてちゃんとお話し{n}ておきたくて。{n}　この前はお互い冷{n}静でなかったから。{n}　クリスマスイブの{n}日に公園に来て。",
-  "en": "{x00}-san, there is something I must tell you.{n}I want to talk properly, about the other day as well.{n}Neither of us was calm then.{n}Please come to the park on Christmas Eve.",
+  "en": "{x00}-san, there is something I must tell you.{n}I want us to talk things through, the other day included.{n}Neither of us was calm then.{n}Please come to the park on Christmas Eve.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -15059,7 +15059,7 @@
  {
   "id": "m3_1348",
   "jp": "　{x00}さん、私{n}話さなくてはならな{n}いことがあるの。{n}　この前のことも含{n}めてちゃんとお話し{n}ておきたくて。{n}　クリスマスイブの{n}日に公園に来て。",
-  "en": "{x00}-san, there is something I must tell you.{n}I want to talk properly, about the other day as well.{n}Please come to the park on Christmas Eve.",
+  "en": "{x00}-san, there is something I must tell you.{n}I want us to talk things through, the other day included.{n}Please come to the park on Christmas Eve.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -15114,7 +15114,7 @@
  {
   "id": "m3_1353",
   "jp": "　絶対に来てね。{n}本当に大切な話なん{n}だから。{n}　約束ですよ。",
-  "en": "You must come. It is truly important.{n}That is a promise.",
+  "en": "You must come. It is truly important.{n}I shall hold you to your promise.",
   "max": null,
   "box": "response",
   "status": "done",

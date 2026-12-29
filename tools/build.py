@@ -38,11 +38,13 @@ def repack(stage: Path, cue: Path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--marker", action="store_true", help="Build the English engine with stress markers")
-    parser.add_argument("--english", action="store_true", help="Insert the English script with the proportional font")
+    parser.add_argument("--identity", action="store_true", help="Change nothing: rebuild the Japanese disc")
+    parser.add_argument("--english", action="store_true", help="The English build, which is the default")
     parser.add_argument("--out", type=Path, default=OUTPUT, help="CUE path (default: %(default)s)")
     args = parser.parse_args()
-    if args.marker and args.english:
-        parser.error("choose one of --marker and --english")
+    if args.marker + args.identity + args.english > 1:
+        parser.error("choose one of --marker, --identity and --english")
+    args.english = not args.marker and not args.identity
     with TemporaryDirectory() as tmp:
         stage = Path(tmp)
         unpack(stage)

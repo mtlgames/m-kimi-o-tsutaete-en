@@ -38,15 +38,15 @@ Known issues: see [Issues](../../issues).
 
 ## Build the disc
 
-The current build reproduces the original Japanese game. It combines all five tracks into one BIN with a CUE sheet.
-Use Windows x64, Python 3.12+ and your own five-track dump. Install pytest to run the checks.
+The build makes the English disc from your dump: all five tracks in one BIN with a CUE sheet.
+Use Windows x64, Python 3.12+ and your own five-track dump. Install Pillow, and pytest to run the checks.
 
 ```sh
 git clone https://github.com/mtlgames/m-kimi-o-tsutaete-en
 cd m-kimi-o-tsutaete-en
 # copy your dump (.cue and all five .bin files) to rom/
 #   Track 1: 189768768 bytes, SHA-1 4fed0821240bc656ecce6977da5135cf21098ee2 (the build refuses any other dump, see rom.sha1)
-# Unzip mkpsxiso v2.30 win64 into tools/mkpsxiso/mkpsxiso-2.30-win64/ (both EXEs).
+# Unzip mkpsxiso v2.30 win64 into tools/mkpsxiso/mkpsxiso-2.30-win64/ (both EXEs) and armips v0.11.0 into tools/armips/.
 python -X utf8 tools/build.py                          # -> build/m_kimi_o_tsutaete_en.cue + .bin
 python -X utf8 tools/check.py                          # dump hash, rebuild and archive tests
 ```

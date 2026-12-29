@@ -109,7 +109,7 @@
  {
   "id": "m4_0009",
   "jp": "{tab}  息切れしてしまったな。",
-  "en": "{tab}  All I got out of that was out of breath.",
+  "en": "{tab}  Now I'm all out of breath.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -265,7 +265,7 @@
  {
   "id": "m4_0022",
   "jp": "{x00}（息切れしてしまったな。",
-  "en": "{x00}: (All I got out of that was out of breath.)",
+  "en": "{x00}: (Now I'm all out of breath.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -337,7 +337,7 @@
  {
   "id": "m4_0028",
   "jp": "{x00}（今日は道路工事のアルバイトだ。",
-  "en": "{x00}: (Today I've got my road work job.)",
+  "en": "{x00}: (I'm doing road work today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -349,7 +349,7 @@
  {
   "id": "m4_0029",
   "jp": "{x00}（今日は警備員のアルバイトだ。",
-  "en": "{x00}: (Today I've got my security guard job.)",
+  "en": "{x00}: (I've got a shift as a security guard today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -361,7 +361,7 @@
  {
   "id": "m4_0030",
   "jp": "{x00}（今日はファーストフードの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my fast food job.)",
+  "en": "{x00}: (I've got a shift at the fast food place today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -373,7 +373,7 @@
  {
   "id": "m4_0031",
   "jp": "{x00}（今日は喫茶店のアルバイトだ。",
-  "en": "{x00}: (Today I've got my coffee shop job.)",
+  "en": "{x00}: (I've got a shift at the coffee shop today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -385,7 +385,7 @@
  {
   "id": "m4_0032",
   "jp": "{x00}（今日はレンタルビデオの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my video rental job.)",
+  "en": "{x00}: (I've got a shift at the video rental store today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -409,7 +409,7 @@
  {
   "id": "m4_0034",
   "jp": "{x00}（なんとか、病気が治ったぞ。{n}　　　　　明日からは健康に気を付けよう。",
-  "en": "{x00}: (Well, I managed to shake that bug. From tomorrow on, I'm taking care of my health.)",
+  "en": "{x00}: (Well, I managed to shake that bug. Starting tomorrow, I'd better take care of my health.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -457,7 +457,7 @@
  {
   "id": "m4_0038",
   "jp": "{x00}（これで、勉強はバッチリなはず。{n}　　　　　帰って早速勉強だ！{k}{n}{x00}（よし、これで問題点は解決した！",
-  "en": "{x00}: (With this, my studies should be all set. Straight home to hit the books!){k}{n}{x00}: (All right, that clears up all my problem spots!)",
+  "en": "{x00}: (With this, I should have my studies covered. Time to head home and hit the books!){k}{n}{x00}: (All right, that clears up everything I was stuck on!)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -469,7 +469,7 @@
  {
   "id": "m4_0039",
   "jp": "{x00}（やっぱり、日本男児たるもの身の{n}　　　　　清潔も考えないと・・・。{k}{n}{x00}（なんだか、顔がしまったような気{n}　　　　　がする。",
-  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (I don't know why, but my face feels kind of firmer.)",
+  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (Somehow, I feel like my face looks a little sharper.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -505,7 +505,7 @@
  {
   "id": "m4_0042",
   "jp": "巣鴨「今、あなたは幻想世界の住人です。{n}　　　いいですか？{n}　　　幻想世界の住人ですよ。{k}{n}巣鴨「そして、あなたは世界の果てに向かっ{n}　　　ています。{k}{n}巣鴨「え、どうしてって？{n}　　　さあ、どうしてでしょうね。{k}{n}巣鴨「あなたが人を殺したから？{n}　　　人を裏切ったから？{n}　　　まあ、理由なんてどうでもいいわ。{k}{n}巣鴨「大きく広がる草原を懸命に走っている{n}　　　と、あなたの目の前の道が２つに分か{n}　　　れていました。{k}{n}巣鴨「片方は街へ、もう片方は山へ続いてい{n}　　　るの。{n}　　　あなたはどちらに向かうかしら？",
-  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you ran for all you were worth across a vast, open plain, the road before you split in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
+  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you run for all you are worth across a vast, open plain, the road before you splits in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -685,7 +685,7 @@
  {
   "id": "m4_0057",
   "jp": "巣鴨「あなたが、石の家に駆け寄ってみると{n}　　　実は誰もいない家だったの。{n}　　　中は荒れはて、ドアもなかったわ。{k}{n}巣鴨「あなたが家の中に入っていくと、机の{n}　　　上にある一冊の本を見つけたの。{k}{n}巣鴨「あなたは、その本に引き込まれるよう{n}　　　に読んでしまったの。{k}{n}巣鴨「その本の内容はどんな物だった？",
-  "en": "Sugamo: You ran up to the stone house, only to find nobody there. Inside it lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
+  "en": "Sugamo: You ran up to the stone house, only to find nobody there. The inside lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -889,7 +889,7 @@
  {
   "id": "m4_0074",
   "jp": "巣鴨「あなたには、あこがれている人がいる{n}　　　みたいね。{n}　　　学校内の年上。{k}{n}巣鴨「でも３年生ではないみたい。{n}　　　そんな・・・、もしかして。{n}　　　えっ、でも私の占いは絶対のはず。{k}{n}巣鴨「何か相談があったら、土曜日に実習棟{n}　　　へ来てね。{n}　　　いつでも待ってるから。",
-  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my fortunes are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
+  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my readings are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -973,7 +973,7 @@
  {
   "id": "m4_0081",
   "jp": "巣鴨「そうねぇ、彼女のあなたに対する感情{n}　　　は完ぺきよ。{n}　　　本当、文句はないわね。",
-  "en": "Sugamo: Let me see... Her feelings for you are perfect. Truly, I can find no fault with them.",
+  "en": "Sugamo: Let me see... Her feelings for you could not be better. Truly, I can find no fault with them.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -997,7 +997,7 @@
  {
   "id": "m4_0083",
   "jp": "巣鴨「彼女の感情は・・・最悪ね。{n}　　　何か彼女の気に障ることでもしたのか{n}　　　しら？{k}{n}巣鴨「胸に手を当てて考えてみる必要がある{n}　　　わね。",
-  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you place a hand on your heart and think it over.",
+  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you take a good, hard look at yourself.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1273,7 +1273,7 @@
  {
   "id": "m4_0106",
   "jp": "川崎「こんな所で何やってんだよ。{n}　　　まさか、俺に会いに来たなんて言うん{n}　　　じゃないだろうな。{k}{n}川崎「俺はおまえになんて用もなければ会い{n}　　　たくもないんだ。",
-  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure ain't got any wish to see you.",
+  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure don't wanna see your face.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1357,7 +1357,7 @@
  {
   "id": "m4_0113",
   "jp": "綾瀬「あれっ、{x00}。{n}　　　こんな所で何やってるんだよ。{k}{n}綾瀬「ホントにお前って暇そうだな。{n}　　　時々その性格がうらやましく思えてく{n}　　　るよ。",
-  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that about ya.",
+  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that easygoin' streak of yours.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1369,7 +1369,7 @@
  {
   "id": "m4_0114",
   "jp": "両国「オッス！{n}　　　{x00}、体鍛えてるか？{k}{n}両国「お前もちゃんとトレーニングさえすれ{n}　　　ば、俺のようにたくましい男になれる{n}　　　ぜ！{k}{n}両国「今から俺と一緒に筋トレするか。",
-  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a hunk of man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
+  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a big, strapping man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1381,7 +1381,7 @@
  {
   "id": "m4_0115",
   "jp": "神楽坂「ハロー、{x00}。{n}　　　　あなた、こんな所で何してんの？{k}{n}神楽坂「暇なんでしょ？{n}　　　　もし良かったらちょっと手伝ってく{n}　　　　れないかな。{k}{n}神楽坂「あっキミ、美女の前でエスケープは{n}　　　　いけないなぁ。",
-  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No escape in front of a beautiful woman!",
+  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No making your escape in front of a beautiful woman!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1393,7 +1393,7 @@
  {
   "id": "m4_0116",
   "jp": "新橋「あれっ、{x00}君。{n}　　　こんな所で何をしているの？{k}{n}新橋「もしかして、私に会いに来たの？{k}{n}新橋「残念だけど今はあなたの相手をしてる{n}　　　程、私は暇じゃないの。{k}{n}新橋「それじゃあまたね。",
-  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm on the clock. No time to keep you company.{k}{n}Shinbashi: Catch you later!",
+  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm swamped. No time to keep you company right now.{k}{n}Shinbashi: Catch you later!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1405,7 +1405,7 @@
  {
   "id": "m4_0117",
   "jp": "幕張「やあ、{x00}君。{n}　　　今日はいいものを見せてあげよう。{k}{n}幕張「えっ、何かって？{n}　　　今流行の少女漫画さ。{k}{n}幕張「え、今はいいって？{n}　　　じゃあ今度部室に来たときにでも見せ{n}　　　てあげようじゃないか。",
-  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Behold! The girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
+  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Why, none other than the girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1441,7 +1441,7 @@
  {
   "id": "m4_0120",
   "jp": "羽田「{x00}さん、こんにちは。{n}　　　今年もあと少しで終わってしまいます{n}　　　ね。{k}{n}羽田「私の高校生活も、あと数ヶ月。{n}　　　ちょっぴり、さみしい気がします。",
-  "en": "Haneda: Good day, {x00}-san. This year, too, will be over in just a little while.{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
+  "en": "Haneda: Good day, {x00}-san. The year will be over in just a little while, will it not?{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1465,7 +1465,7 @@
  {
   "id": "m4_0122",
   "jp": "川崎「なんだよ、俺に何か用でもあるのか？{k}{n}川崎「でも、俺はお前に用はない。{k}{n}川崎「わかったらとっとと神聖なフィールド{n}　　　から消えろよ。",
-  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
+  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' to do with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1645,7 +1645,7 @@
  {
   "id": "m4_0137",
   "jp": "幕張「{x00}君。{n}　　　僕ね、最近とっても可愛い子を見つけ{n}　　　たんだ。{k}{n}幕張「その子は神谷さんっていって、一年生{n}　　　なんだけどとっても可愛いんだ。{n}　　　でも、僕には関係ないけどね。",
-  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. Only a first-year, and yet so very cute! N-Not that it's any concern of mine, of course.",
+  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. She's a first-year, and oh, so very cute! N-Not that it's any concern of mine, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1861,7 +1861,7 @@
  {
   "id": "m4_0155",
   "jp": "九段「神谷さんって元気ですわね。{k}{n}九段「いつまでもあの元気を保っていて欲し{n}　　　いものですわ。{k}{n}九段「神谷さんを見ていると私まで元気にな{n}　　　ってしまいます。",
-  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find myself growing lively as well.",
+  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find my own spirits lifted as well.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1921,7 +1921,7 @@
  {
   "id": "m4_0160",
   "jp": "神保「やあ、{x00}君。{n}　　　君は武蔵野さんが好きなのかい？{k}{n}神保「なぁに、隠さなくてもわかってるよ。{n}　　　君と僕の仲じゃないか。{k}{n}神保「何かいい情報があったら教えてあげる{n}　　　よ。",
-  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We go back a ways, you and I.{k}{n}Jinbo: If I come across any good information, I'll let you know.",
+  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We're pals, aren't we?{k}{n}Jinbo: If I come across any good information, I'll let you know.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1945,7 +1945,7 @@
  {
   "id": "m4_0162",
   "jp": "吉祥寺「おや、{x00}君。{n}　　　　最近、武蔵野さんと仲がいいみたい{n}　　　　だね。{k}{n}吉祥寺「でも、それは君が幼なじみであるか{n}　　　　らであって、決して好意を持ってい{n}　　　　るわけではない。{k}{n}吉祥寺「彼女の目を見ればわかるよ。",
-  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she is fond of you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
+  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she has feelings for you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2089,7 +2089,7 @@
  {
   "id": "m4_0174",
   "jp": "吉祥寺「{x00}君。{n}　　　　どうやら武蔵野さんは神保君のこと{n}　　　　が好きらしい。{k}{n}吉祥寺「結局、彼女の瞳には君も、僕も映っ{n}　　　　ていなかったのか。",
-  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, neither you nor I was ever reflected in those eyes of hers.",
+  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, she had eyes for neither you nor me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2113,7 +2113,7 @@
  {
   "id": "m4_0176",
   "jp": "神保「{x00}君。{n}　　　友情と恋とは両立できなかったみたい{n}　　　だ。{k}{n}神保「そのことについては謝らせてくれ。{n}　　　でも彼女はゆずれない。{n}　　　今の僕には彼女が必要なんだ。",
-  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: Let me apologize for that much. But I can't give her up. Right now, I need her.",
+  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: For that, I owe you an apology. But I can't give her up. Right now, I need her.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2233,7 +2233,7 @@
  {
   "id": "m4_0186",
   "jp": "国立「{x00}先輩！{n}　　　いい加減に羽田先輩に付きまとうのは{n}　　　やめて下さい。{k}{n}国立「いい加減にしないと私達、羽田親衛隊{n}　　　が黙っていませんよ。",
-  "en": "Kunitachi: {x00}-senpai! Kindly put an end to this trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
+  "en": "Kunitachi: {x00}-senpai! Enough is enough. Kindly stop trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2269,7 +2269,7 @@
  {
   "id": "m4_0189",
   "jp": "両国「よっ、親友！{n}　　　体鍛えてるか？{k}{n}両国「そう言えばお前の好きな羽田のことで{n}　　　な、いい情報をつかんだぞ。{k}{n}両国「どうやら、あの羽田。{n}　　　恋占いが好きだって話だぜ。",
-  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Speaking of which, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
+  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Oh yeah, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2353,7 +2353,7 @@
  {
   "id": "m4_0196",
   "jp": "巣鴨「ねえ、{x00}君。{k}{n}巣鴨「この前、放課後に羽田さん見かけたん{n}　　　だけど、なんだか思いつめた顔をして{n}　　　いたわよ。{k}{n}巣鴨「そうそう。話は変わるけど、羽田さん{n}　　　から不思議な波動を感じるの。{k}{n}巣鴨「もちろん、私の直感だけどね。",
-  "en": "Sugamo: Tell me, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
+  "en": "Sugamo: A moment, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2485,7 +2485,7 @@
  {
   "id": "m4_0207",
   "jp": "新橋「あ、ちょっと待って。{n}　　　{x00}君、最近は誰の情報を集めて{n}　　　るのかしら？{k}{n}新橋「何か禁じられた愛ってやつの予感がす{n}　　　るんだけどなぁ。{k}{n}新橋「面白そうだから私もしばらくは赤坂先{n}　　　生のことを調べてみるけどね。",
-  "en": "Shinbashi: Hold it right there! {x00}-kun, whose information are you gathering these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
+  "en": "Shinbashi: Hold it right there! {x00}-kun, who've you been asking around about these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2605,7 +2605,7 @@
  {
   "id": "m4_0217",
   "jp": "羽田「{x00}さん。{n}　　　赤坂先生、今度お見合いするそうよ。{k}{n}羽田「でも諦めてはいけません。{n}　　　頑張ればきっと先生も気付いてくれる{n}　　　はずですわ。{k}{n}羽田「私も応援しますから頑張ってください{n}　　　ね。",
-  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to notice you.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
+  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to realize how you feel.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2805,7 +2805,7 @@
  {
   "id": "m4_0234",
   "jp": "{x00}（ごく普通の高校生活が続くはず、{n}　　　　　だった。{k}{n}{x00}（僕は９月の末のある日、赤坂先生{n}　　　　　から職員室に来るよう呼ばれた。",
-  "en": "{x00}: (My perfectly ordinary high school life was supposed to go on as usual.){k}{n}{x00}: (Then one day in late September, Akasaka-sensei called me to the faculty room.)",
+  "en": "{x00}: (My perfectly ordinary high school life was supposed to go on as usual. Supposed to.){k}{n}{x00}: (Then one day in late September, Akasaka-sensei called me to the faculty room.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2827,7 +2827,7 @@
  {
   "id": "m4_0236",
   "jp": "赤坂「生活指導の立場から、また担任の立場{n}　　　から、あなたと日記をつけあいましょ{n}　　　うか。",
-  "en": "Akasaka: Speaking as the one in charge of your conduct, and as your homeroom teacher, why don't you and I keep a diary together?",
+  "en": "Akasaka: For the sake of student guidance, and as your homeroom teacher, why don't you and I keep a diary together?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2893,7 +2893,7 @@
  {
   "id": "m4_0242",
   "jp": "赤坂「まぁ、生活の問題点はこれで解決しま{n}　　　しょっ。いいわね。",
-  "en": "Akasaka: There, that takes care of your lifestyle problems. All right, mister?",
+  "en": "Akasaka: Well, let's straighten out those bad habits of yours this way. All right, mister?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2926,7 +2926,7 @@
  {
   "id": "m4_0245",
   "jp": "赤坂「ごめんね、{x00}君。{n}　　　こんなこと手伝ってもらっちゃって。{k}{n}赤坂「はい、お茶どうぞ。{n}　　　冷たい方がいいわよね。",
-  "en": "Akasaka: Sorry about this, {x00}-kun, making you help with my moving.{k}{n}Akasaka: Here, have some tea. You'd like it cold, right?",
+  "en": "Akasaka: Sorry about this, {x00}-kun, making you help me unpack.{k}{n}Akasaka: Here, have some tea. You'd like it cold, right?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3179,7 +3179,7 @@
  {
   "id": "m4_0268",
   "jp": "赤坂「明日からもよろしくね。",
-  "en": "Akasaka: I'll be counting on you tomorrow, too.",
+  "en": "Akasaka: I'll be counting on you from now on, too.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3201,7 +3201,7 @@
  {
   "id": "m4_0270",
   "jp": "赤坂「こら、{x00}君！{n}　　　遊んでないで練習、練習！{k}{n}{x00}（まったく、川崎の奴が赤坂先生相{n}　　　　　手に－女にサッカーはできない－{n}　　　　　なんて言っちゃうもんだから。{k}{n}{x00}（ウチの先生は必要以上に燃えてし{n}　　　　　まっているのである。{k}{n}{x00}（僕はサッカーに参加するが補欠と{n}　　　　　いうことで、まだお鉢はまわって{n}　　　　　こない。",
-  "en": "Akasaka: Hey, {x00}-kun! No goofing off, mister! Practice, practice!{k}{n}{x00}: (Good grief. It's because Kawasaki had to go and tell her \"women can't play soccer.\"){k}{n}{x00}: (Now our Akasaka-sensei is a whole lot more fired up than she needs to be.){k}{n}{x00}: (I'm on the soccer team too, but only as a reserve, so my turn hasn't come up yet.)",
+  "en": "Akasaka: Hey, {x00}-kun! No goofing off, mister! Practice, practice!{k}{n}{x00}: (Good grief. It's because Kawasaki had to go and tell her \"women can't play soccer.\"){k}{n}{x00}: (Now our Akasaka-sensei is a whole lot more fired up than she needs to be.){k}{n}{x00}: (I'm playing soccer for our class, too, but only as a reserve, so my turn hasn't come up yet.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3245,7 +3245,7 @@
  {
   "id": "m4_0274",
   "jp": "「うおお、やぁってやるぜぇ！」",
-  "en": "\"Uoooh! Let's DO this!\"",
+  "en": "\"RAAAAH! Let's DO this!\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3256,7 +3256,7 @@
  {
   "id": "m4_0275",
   "jp": "「今日はもうあがりませんかぁ？」",
-  "en": "\"Can't we call it a day?\"",
+  "en": "\"Can't we call it a daaay?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3421,7 +3421,7 @@
  {
   "id": "m4_0290",
   "jp": "赤坂「・・・{x00}君、今日の大会。{n}　　　絶対に優勝するわよ！！",
-  "en": "Akasaka: ...{x00}-kun. This tournament today. We are going to win it, no matter what!!",
+  "en": "Akasaka: ...{x00}-kun. We are going to win today's tournament, no matter what!!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3454,7 +3454,7 @@
  {
   "id": "m4_0293",
   "jp": "「うーん、努力しましょう」",
-  "en": "\"Hmm, let's make an effort.\"",
+  "en": "\"Hmm, I guess we can try.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3487,7 +3487,7 @@
  {
   "id": "m4_0296",
   "jp": "赤坂「ま、私がいれば楽勝でしょうけど、{n}　　　念には念を入れて、頑張りましょ。{n}　　　さ、試合試合。{k}{n}赤坂「行くわよ！",
-  "en": "Akasaka: Well, with me on the team it's bound to be easy, but let's give it our all, just to be on the safe side. Now, to the match!{k}{n}Akasaka: Here we go!",
+  "en": "Akasaka: Well, with me on the team it's bound to be a piece of cake, but let's give it our all, just to be on the safe side. Now, to the match!{k}{n}Akasaka: Here we go!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3498,7 +3498,7 @@
  {
   "id": "m4_0297",
   "jp": "赤坂「ダメよ。{n}　　　努力だけなんて。{n}　　　絶対に勝つんだから。{k}{n}赤坂「さ、第一試合始まるわよ！",
-  "en": "Akasaka: Oh no you don't. An effort isn't enough. We are absolutely going to win.{k}{n}Akasaka: Come on, the first match is about to start!",
+  "en": "Akasaka: Oh no you don't. Just trying isn't enough. We are absolutely going to win.{k}{n}Akasaka: Come on, the first match is about to start!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3553,7 +3553,7 @@
  {
   "id": "m4_0302",
   "jp": "{x00}（チームの実力差は無いに等しいと{n}　　　　　言える程の接戦だった。{k}{n}{x00}（一進一退の攻防が繰り返されてい{n}　　　　　く。{k}{n}{x00}（そして、ロスタイムの終了。{k}{n}{x00}（結局、最初の１点が決勝点となっ{n}　　　　　て、ウチのクラスの勝利が決まっ{n}　　　　　た。{k}{n}赤坂「やったわ！勝ったのよ！",
-  "en": "{x00}: (It was such a close match, you could say there was no difference between the two teams at all.){k}{n}{x00}: (Back and forth it went, attack after attack.){k}{n}{x00}: (And then, injury time ran out.){k}{n}{x00}: (In the end, that first goal decided the match, and the win went to our class.){k}{n}Akasaka: We did it! We won!",
+  "en": "{x00}: (It was a real nail-biter. You could hardly find two more evenly matched teams.){k}{n}{x00}: (Back and forth it went, attack after attack.){k}{n}{x00}: (And then, injury time ran out.){k}{n}{x00}: (In the end, that first goal decided the match, and the win went to our class.){k}{n}Akasaka: We did it! We won!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3652,7 +3652,7 @@
  {
   "id": "m4_0311",
   "jp": "赤坂「今日はクラス全員で、優勝記念打ち上{n}　　　げに行かなくっちゃね！{n}　　　うふふ、川崎君も誘おうかしら？{k}{n}{x00}（それは厳しいと思うぞ。",
-  "en": "Akasaka: Today the whole class has to go out and celebrate our victory! Hee hee, should I invite Kawasaki-kun, too?{k}{n}{x00}: (I think that might be asking a bit much.)",
+  "en": "Akasaka: Today the whole class has to go out and celebrate our victory! Hee hee, should I invite Kawasaki-kun, too?{k}{n}{x00}: (I think that'd be a little rough on the guy.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3674,7 +3674,7 @@
  {
   "id": "m4_0313",
   "jp": "赤坂「よく来たわね、{x00}君。{n}　　　今日は心のリフレッシュをたっぷりし{n}　　　ていってね。{k}{n}赤坂「天体観測って言っても、別に仰々しい{n}　　　天体望遠鏡で細かく観測するわけじゃ{n}　　　ないの。{k}{n}赤坂「流星群の観測よ。{k}{n}赤坂「みんなでね、屋上で適当に仰向けにな{n}　　　って、担当箇所の流星の数を数えるっ{n}　　　てしくみ。{k}{n}赤坂「今だと、オオイヌ座や、オリオン座、{n}　　　あと、イッカクジュウ座とかが見える{n}　　　かな？{k}{n}赤坂「わからなかったら教えてあげるわ。{k}{n}赤坂「どう？{n}　　　おもしろそうでしょ？",
-  "en": "Akasaka: I'm glad you came, {x00}-kun. I want you to give your heart a nice, long rest tonight.{k}{n}Akasaka: We call it stargazing, but we won't be studying the sky in detail through some grand telescope.{k}{n}Akasaka: We'll be watching a meteor shower.{k}{n}Akasaka: Everyone lies down on their back wherever they like on the roof and counts the shooting stars in their patch of sky.{k}{n}Akasaka: Right now you should be able to see Canis Major, Orion, and, let's see, Monoceros, the unicorn.{k}{n}Akasaka: If you can't find them, I'll show you.{k}{n}Akasaka: Well? Doesn't that sound like fun?",
+  "en": "Akasaka: I'm glad you came, {x00}-kun. I want you to relax and really clear your head tonight.{k}{n}Akasaka: We call it stargazing, but we won't be studying the sky in detail through some grand telescope.{k}{n}Akasaka: We'll be watching a meteor shower.{k}{n}Akasaka: Everyone lies down on their back wherever they like on the roof and counts the shooting stars in their patch of sky.{k}{n}Akasaka: Right now you should be able to see Canis Major, Orion, and, let's see, Monoceros, the unicorn.{k}{n}Akasaka: If you can't find them, I'll show you.{k}{n}Akasaka: Well? Doesn't that sound like fun?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3718,7 +3718,7 @@
  {
   "id": "m4_0317",
   "jp": "「天体観測なんて退屈なだけだよ」",
-  "en": "\"Stargazing's nothing but boring.\"",
+  "en": "\"Stargazing's just plain boring.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3729,7 +3729,7 @@
  {
   "id": "m4_0318",
   "jp": "赤坂「まあまあ、だまされたと思って。{n}　　　ね？{n}　　　けっこういいものよ？{k}{n}赤坂「さぁ、それじゃ、各自観測を始めてい{n}　　　いわよ。{k}{n}赤坂「{x00}君はこっちよ。{n}　　　先生が基本から教えてあげるから。",
-  "en": "Akasaka: Now, now, just humor me and give it a try. Hm? It's really quite nice.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here with me, {x00}-kun. Your teacher will take you through it from the basics.",
+  "en": "Akasaka: Now, now, just humor me and give it a try. Hm? It's really quite nice.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here with me, {x00}-kun. Your teacher will start you off with the basics.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3740,7 +3740,7 @@
  {
   "id": "m4_0319",
   "jp": "赤坂「そうこなくっちゃ。{n}　　　病みつきになっちゃうんだからね。{n}　　　ふふっ、なんてね。{k}{n}赤坂「さぁ、それじゃ、各自観測を始めてい{n}　　　いわよ。{k}{n}赤坂「{x00}君はこっち。{n}　　　先生が基本から教えてあげるわ。",
-  "en": "Akasaka: That's the spirit! You're going to get hooked, mister. Hee hee, just teasing.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here, {x00}-kun. Your teacher will take you through it from the basics.",
+  "en": "Akasaka: That's the spirit! You're going to get hooked, mister. Hee hee, just teasing.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here, {x00}-kun. Your teacher will start you off with the basics.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3751,7 +3751,7 @@
  {
   "id": "m4_0320",
   "jp": "赤坂「でしょ？いいわよぉ。{n}　　　美しいものを見ると心まで美しくなれ{n}　　　るのよ。{k}{n}赤坂「さぁ、それじゃ、各自観測を始めてい{n}　　　いわよ。{k}{n}赤坂「{x00}君はこっち。{n}　　　先生が基本から教えてあげるわ。",
-  "en": "Akasaka: Doesn't it? Oh, it's lovely. When you look at beautiful things, even your heart grows beautiful.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here, {x00}-kun. Your teacher will take you through it from the basics.",
+  "en": "Akasaka: Doesn't it? Oh, it's lovely. When you look at beautiful things, even your heart grows beautiful.{k}{n}Akasaka: Now then, everyone, you may start observing.{k}{n}Akasaka: You're over here, {x00}-kun. Your teacher will start you off with the basics.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3839,7 +3839,7 @@
  {
   "id": "m4_0328",
   "jp": "{x00}（あらら、毛布は他の部員達が全部{n}　　　　　使ってるよ。{k}{n}{x00}（しょうがないなぁ。{n}　　　　　僕の学生服で代用するか・・・。",
-  "en": "{x00}: (Oh, great. The other club members are using every last blanket.){k}{n}{x00}: (Nothing for it. My uniform jacket will have to do...)",
+  "en": "{x00}: (Oh, great. The other club members are using every last blanket.){k}{n}{x00}: (Oh well. Guess my uniform jacket will have to do...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4125,7 +4125,7 @@
  {
   "id": "m4_0354",
   "jp": "赤坂「{x00}君。今日読んだ本の感想を今{n}　　　度の交換日記に書いておいてね。{n}　　　先生、楽しみにしてるから。{k}{n}{x00}（げっ、そんなの聞いてないよ。",
-  "en": "Akasaka: {x00}-kun, be sure to write what you thought of today's book in our exchange diary. Your teacher will be looking forward to it.{k}{n}{x00}: (Yikes, nobody told me about that.)",
+  "en": "Akasaka: {x00}-kun, be sure to put what you thought of today's book in your next exchange diary entry. Your teacher will be looking forward to it.{k}{n}{x00}: (Yikes, nobody told me about that.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4147,7 +4147,7 @@
  {
   "id": "m4_0356",
   "jp": "「若い主婦らしき人に声をかける」",
-  "en": "\"Call out to a woman who looks like a young wife.\"",
+  "en": "\"Call out to a young housewife type.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -4356,7 +4356,7 @@
  {
   "id": "m4_0375",
   "jp": "赤坂「な、なによー？なぜ口を閉ざすの？{n}　　　せっかく腕によりをかけて、作ってき{n}　　　たのに・・・失礼しちゃうわね。{k}{n}赤坂「どれどれ、私も食べてみようかしら。{n}　　　ぱくっ、もぐもぐ・・・。{n}　　　ごっくん。{k}{n}赤坂「・・・うーんと、お、おかしいわね。{n}　　　こんなはずじゃあないのよ。{n}　　　ちょっと何かが違うだけなの。{k}{n}赤坂「さ、さぁ、なにかコンビニで買ってこ{n}　　　ようかなぁっと。{k}{n}赤坂「も、もちろん君の分も買ってくるから{n}　　　ね。{n}　　　オホホ。",
-  "en": "Akasaka: Wh-What? Why have you clammed up? And after I put my heart and soul into making it... How rude.{k}{n}Akasaka: Let's see, maybe I'll try some, too. Chomp, munch, munch... Gulp.{k}{n}Akasaka: ...Hmm, th-that's odd. It wasn't supposed to be like this. Just some little thing is off, that's all.{k}{n}Akasaka: N-Now then, maybe I'll just go pick something up at the convenience store.{k}{n}Akasaka: I-I'll get some for you too, of course. Oh ho ho.",
+  "en": "Akasaka: Wh-What? Why have you clammed up? And after I put my heart and soul into making it... How rude.{k}{n}Akasaka: Let's see, maybe I'll try some, too. Chomp, munch, munch... Gulp.{k}{n}Akasaka: ...Hmm, th-that's odd. It wasn't supposed to be like this. Something's just a little off, that's all.{k}{n}Akasaka: N-Now then, maybe I'll just go pick something up at the convenience store.{k}{n}Akasaka: I-I'll get some for you too, of course. Oh ho ho.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4598,7 +4598,7 @@
  {
   "id": "m4_0397",
   "jp": "{x00}（今日は修学旅行２日目の夜。{k}{n}{x00}（またと言うべきか、同じタイミン{n}　　　　　グで再び赤坂先生に捕まった。",
-  "en": "{x00}: (It's the second night of the school trip.){k}{n}{x00}: (And, I guess I should say \"again,\" Akasaka-sensei caught me at the very same moment.)",
+  "en": "{x00}: (It's the second night of the school trip.){k}{n}{x00}: (And wouldn't you know it, Akasaka-sensei nabbed me again, at the very same time as last night.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4774,7 +4774,7 @@
  {
   "id": "m4_0413",
   "jp": "武蔵野「ふーん、そうだったんだ・・・。{n}　　　　しょうがないな！{k}{n}武蔵野「明日もあるから、早く寝た方がいい{n}　　　　よ。{k}{n}{x00}（そう言うと、武蔵野さんは自分の{n}　　　　　部屋に入っていった。",
-  "en": "Musashino: Hmm, so that's what happened... Honestly, you're hopeless!{k}{n}Musashino: We've got another big day tomorrow, so you'd better get to bed soon.{k}{n}{x00}: (And with that, Musashino-san went into her room.)",
+  "en": "Musashino: Hmm, so that's what happened... Honestly, you're hopeless!{k}{n}Musashino: We've still got tomorrow to get through, so you'd better get to bed soon.{k}{n}{x00}: (And with that, Musashino-san went into her room.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4884,7 +4884,7 @@
  {
   "id": "m4_0423",
   "jp": "武蔵野「ふーん。{n}　　　　まあ、先生が言うんだから信じられ{n}　　　　なくもないか。{k}{n}{x00}（そう言うと、武蔵野さんは自分の{n}　　　　　部屋に入っていった。",
-  "en": "Musashino: Hmm. Well, if it's a teacher saying so, I guess I can just about believe it.{k}{n}{x00}: (And with that, Musashino-san went into her room.)",
+  "en": "Musashino: Hmm. Well, if you say so, Sensei, I guess I can just about believe it.{k}{n}{x00}: (And with that, Musashino-san went into her room.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4917,7 +4917,7 @@
  {
   "id": "m4_0426",
   "jp": "「もちろん受けて立つよ」",
-  "en": "\"You're on, of course.\"",
+  "en": "\"Of course. You're on.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -4961,7 +4961,7 @@
  {
   "id": "m4_0430",
   "jp": "赤坂「よし、わかったわ。{n}　　　実は私も今回の問題には自信があるの{n}　　　よ。{k}{n}{x00}（問題に自信がある？{n}　　　　　これはやばい気がする。",
-  "en": "Akasaka: Good, it's a deal. As it happens, I'm quite proud of this test's questions myself.{k}{n}{x00}: (Proud of the questions? I've got a bad feeling about this.)",
+  "en": "Akasaka: Good, it's a deal. As it happens, I'm quite proud of the questions I came up with this time.{k}{n}{x00}: (Proud of the questions? I've got a bad feeling about this.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5137,7 +5137,7 @@
  {
   "id": "m4_0446",
   "jp": "「もう余裕っすよ」",
-  "en": "\"No sweat, easy as pie.\"",
+  "en": "\"No sweat, with room to spare.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5269,7 +5269,7 @@
  {
   "id": "m4_0458",
   "jp": "赤坂「実はね、先生のお父さんがどうしても{n}　　　この縁談を成功させたいらしいの。{k}{n}赤坂「先生も最初は断ってたのだけど、どう{n}　　　してもってお父さんがね。{k}{n}赤坂「結局はお見合いする羽目になっちゃっ{n}　　　たんだけど・・・。",
-  "en": "Akasaka: The truth is, my father has his heart set on making this match work.{k}{n}Akasaka: I turned it down at first, too, but Father just wouldn't take no for an answer.{k}{n}Akasaka: So in the end, I got roped into the marriage meeting after all...",
+  "en": "Akasaka: The truth is, my father has his heart set on making this match work.{k}{n}Akasaka: I did turn it down at first, but Father just wouldn't take no for an answer.{k}{n}Akasaka: So in the end, I got roped into the marriage meeting after all...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5368,7 +5368,7 @@
  {
   "id": "m4_0467",
   "jp": "赤坂「{x00}君もそう思うでしょ。{n}　　　絶対おかしいわよ。{k}{n}赤坂「だって、お見合いするのは先生なんだ{n}　　　から。",
-  "en": "Akasaka: You think so too, don't you, {x00}-kun? It just isn't right.{k}{n}Akasaka: After all, I'm the one who has to go to the meeting.",
+  "en": "Akasaka: You think so too, don't you, {x00}-kun? It just isn't right.{k}{n}Akasaka: After all, I'm the one who has to go to the marriage meeting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5401,7 +5401,7 @@
  {
   "id": "m4_0470",
   "jp": "「お見合いだけして断ればいいじゃん」",
-  "en": "\"Just go to the meeting, then turn him down.\"",
+  "en": "\"Go to the marriage meeting, then turn him down.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5478,7 +5478,7 @@
  {
   "id": "m4_0477",
   "jp": "赤坂「そうよね。先生、お父さんもう一度説{n}　　　得してみることにするわ。{k}{n}赤坂「だって、{x00}君のいうとおり、{n}　　　決定するのは先生自身ですものね。",
-  "en": "Akasaka: You're right. I'm going to try talking to my father one more time.{k}{n}Akasaka: After all, it's just as you say, {x00}-kun. The one who decides is me.",
+  "en": "Akasaka: You're right. I'm going to try talking to my father one more time.{k}{n}Akasaka: After all, it's just as you say, {x00}-kun. It's my decision to make.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5577,7 +5577,7 @@
  {
   "id": "m4_0486",
   "jp": "赤坂「それにしても思い切ったことをするわ{n}　　　ね。{k}{n}赤坂「でも、そんな{x00}君、嫌いじゃな{n}　　　いわよ。{k}{n}赤坂「実はね。{n}　　　もしかしたら、君が来てくれるんじゃ{n}　　　ないかなって。{k}{n}赤坂「そう、ふと思ったの。{k}{n}赤坂「ありがとう。{n}　　　君を信じさせてくれて。",
-  "en": "Akasaka: Still, that was a pretty daring thing to do.{k}{n}Akasaka: But you know, I don't dislike that side of you, {x00}-kun.{k}{n}Akasaka: To tell the truth, I thought maybe, just maybe, you might come for me.{k}{n}Akasaka: Yes, it just suddenly crossed my mind.{k}{n}Akasaka: Thank you. For letting me believe in you.",
+  "en": "Akasaka: Still, that was a pretty daring thing to do.{k}{n}Akasaka: But you know, I rather like that side of you, {x00}-kun.{k}{n}Akasaka: To tell the truth, I thought maybe, just maybe, you might come for me.{k}{n}Akasaka: Yes, it just suddenly crossed my mind.{k}{n}Akasaka: Thank you. For letting me believe in you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5588,7 +5588,7 @@
  {
   "id": "m4_0487",
   "jp": "{x00}（そういって僕の目を見つめている{n}　　　　　先生の顔は、何だかとても楽しそ{n}　　　　　うだった。{k}{n}{x00}（その顔は子供のように純粋であっ{n}　　　　　た。{k}{n}{x00}（僕は永遠にこの顔を忘れることは{n}　　　　　ないだろう。{n}　　　　　永遠に・・・。",
-  "en": "{x00}: (As she said that, she gazed into my eyes, and somehow she looked like she was having the time of her life.){k}{n}{x00}: (Her face was as pure as a child's.){k}{n}{x00}: (I'll never forget that face, for all eternity. For all eternity...)",
+  "en": "{x00}: (As she said that, she gazed into my eyes, and somehow she looked like she was having the time of her life.){k}{n}{x00}: (Her face was as pure as a child's.){k}{n}{x00}: (I'll remember that face forever. Forever...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5698,7 +5698,7 @@
  {
   "id": "m4_0497",
   "jp": "赤坂「ごめんなさい。{n}　　　先生、この人と結婚しようと思うの。{k}{n}赤坂「君の熱意、君の愛情は痛いほどわかる{n}　　　わ。{n}　　　でもね・・・。",
-  "en": "Akasaka: I'm sorry. Your teacher has decided to marry this man.{k}{n}Akasaka: Your passion, your love... I feel them so strongly that it hurts. But...",
+  "en": "Akasaka: I'm sorry. Your teacher has decided to marry this man.{k}{n}Akasaka: Your passion, your love... I understand them so well that it hurts. But...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5709,7 +5709,7 @@
  {
   "id": "m4_0498",
   "jp": "{x00}（そういって先生は僕の手を振り払{n}　　　　　った。{k}{n}{x00}（その時の先生の表情は、まるで他{n}　　　　　人をあわれ見るような眼差しだっ{n}　　　　　た。",
-  "en": "{x00}: (And with that, she shook off my hand.){k}{n}{x00}: (The look in her eyes just then was as if she were pitying a stranger.)",
+  "en": "{x00}: (And with that, she shook off my hand.){k}{n}{x00}: (The look she gave me just then was one of pity, the kind you'd give a stranger.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5742,7 +5742,7 @@
  {
   "id": "m4_0501",
   "jp": "赤坂「ごめんね、{x00}君。{n}　　　急に呼び出したりして。{k}{n}赤坂「先生ね、今ちょっと悩んでいることが{n}　　　あるの。{k}{n}赤坂「実は先生、学校を辞めようと思ってい{n}　　　るんだ・・・。{k}{n}{x00}（そんな、先生が学校を辞めるなん{n}　　　　　て・・・。{n}　　　　　理由は何なんだ！",
-  "en": "Akasaka: Sorry for calling you out here so suddenly, {x00}-kun.{k}{n}Akasaka: You see, there's something that's been troubling me lately.{k}{n}Akasaka: The truth is, your teacher is thinking of quitting the school...{k}{n}{x00}: (No way, Sensei's quitting the school...? What could the reason be!?)",
+  "en": "Akasaka: Sorry for calling you out here so suddenly, {x00}-kun.{k}{n}Akasaka: You see, there's something that's been troubling me lately.{k}{n}Akasaka: The truth is, your teacher is thinking of quitting her job here...{k}{n}{x00}: (No way... Sensei, quitting? But why!?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5753,7 +5753,7 @@
  {
   "id": "m4_0502",
   "jp": "「どうして学校を辞めるの？」",
-  "en": "\"Why are you quitting the school?\"",
+  "en": "\"Why are you quitting your job here?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5830,7 +5830,7 @@
  {
   "id": "m4_0509",
   "jp": "赤坂「{x00}君、そう言ってくれるのはう{n}　　　れしいんだけど、自分の人生をそんな{n}　　　風にあつかっては駄目よ。{k}{n}赤坂「でも、ありがとう・・・。",
-  "en": "Akasaka: {x00}-kun, I'm happy to hear you say so, but you mustn't treat your own life that way.{k}{n}Akasaka: But, thank you...",
+  "en": "Akasaka: {x00}-kun, I'm happy to hear you say so, but you mustn't treat your future so lightly.{k}{n}Akasaka: But, thank you...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5995,7 +5995,7 @@
  {
   "id": "m4_0524",
   "jp": "赤坂「先生ね、どっちを選んでも人に勉強を{n}　　　教えるということには、変わりないと{n}　　　思う。",
-  "en": "Akasaka: You know, whichever one I choose, I'll still be teaching people. I don't think that will ever change.",
+  "en": "Akasaka: You know, whichever one I choose, I think I'll still be teaching people all the same.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6193,7 +6193,7 @@
  {
   "id": "m4_0542",
   "jp": "赤坂「自分の可能性を無くすようなことはし{n}　　　たくないのよ。",
-  "en": "Akasaka: I don't want to do anything that would close off my own possibilities.",
+  "en": "Akasaka: I don't want to go closing any doors on myself.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6501,7 +6501,7 @@
  {
   "id": "m4_0570",
   "jp": "　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}{x00}（先生と僕の間で、信じられないく{n}　　　　　らい長い時間が流れた。{k}{n}{x00}（そして・・・。",
-  "en": ".{n}.{n}.{k}{n}{x00}: (An unbelievably long time went by between the two of us.){k}{n}{x00}: (And then...)",
+  "en": ".{n}.{n}.{k}{n}{x00}: (Neither of us said a word for what felt like forever.){k}{n}{x00}: (And then...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6523,7 +6523,7 @@
  {
   "id": "m4_0572",
   "jp": "赤坂「ところが、第１王女が最近、病に倒れ{n}　　　てしまって女王の座を離れなければな{n}　　　らなくなったの。{k}{n}赤坂「第２王女が隣の国に嫁いでしまった今{n}　　　私が女王にならなければ大変なことに{n}　　　なるわ。{k}{n}赤坂「しばらくしたら、シラマム国に帰国し{n}　　　なくてはいけないの。{n}　　　ずっとこのままでいたいのに・・・。",
-  "en": "Akasaka: But then the first princess fell ill recently, and she has to give up her place as queen.{k}{n}Akasaka: The second princess has already married into the country next door. If I don't become queen now, it will be a disaster.{k}{n}Akasaka: Before long, I'll have to go home to Shiramam. And I only want to stay like this forever...",
+  "en": "Akasaka: But then the first princess fell ill recently, and she has to give up her place as queen.{k}{n}Akasaka: The second princess has already married and moved to the country next door. If I don't become queen now, it will be a disaster.{k}{n}Akasaka: Before long, I'll have to go home to Shiramam. And I only want to stay like this forever...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6545,7 +6545,7 @@
  {
   "id": "m4_0574",
   "jp": "{x00}（今日は２４日のクリスマスイブ。{n}　　　　　赤坂先生に呼ばれて公園に来てい{n}　　　　　る。{k}{n}{x00}（先生、もとい王女様の帰国につい{n}　　　　　て話をするということだ。",
-  "en": "{x00}: (Today is the 24th, Christmas Eve. Akasaka-sensei asked me to come to the park, so here I am.){k}{n}{x00}: (She wants to talk about Sensei's, or rather, the princess's return to her country.)",
+  "en": "{x00}: (Today is the 24th, Christmas Eve. Akasaka-sensei asked me to come to the park, so here I am.){k}{n}{x00}: (She wants to talk about Sensei going home, or rather, the princess going home to her country.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6600,7 +6600,7 @@
  {
   "id": "m4_0579",
   "jp": "赤坂「先生ね、まだ帰りたくないの。{n}　　　だって、せっかく会えた{x00}君達{n}　　　とお別れしたくないから。",
-  "en": "Akasaka: I don't want to go home yet. I only just met you and everyone, {x00}-kun, and I don't want to say goodbye.",
+  "en": "Akasaka: I don't want to go home yet. I'm so glad I got to meet you and everyone else, {x00}-kun. I don't want to say goodbye.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6699,7 +6699,7 @@
  {
   "id": "m4_0588",
   "jp": "{x00}（今日は２４日のクリスマスイブ。{n}　　　　　赤坂先生に呼ばれて公園に来てい{n}　　　　　る。{k}{n}{x00}（先生、もとい王女様の帰国につい{n}　　　　　て話をするということだ。",
-  "en": "{x00}: (Today is the 24th, Christmas Eve. Akasaka-sensei asked me to come to the park, so here I am.){k}{n}{x00}: (She wants to talk about Sensei's, or rather, the princess's return to her country.)",
+  "en": "{x00}: (Today is the 24th, Christmas Eve. Akasaka-sensei asked me to come to the park, so here I am.){k}{n}{x00}: (She wants to talk about Sensei going home, or rather, the princess going home to her country.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6754,7 +6754,7 @@
  {
   "id": "m4_0593",
   "jp": "赤坂「・・・何も言ってくれないのね。{k}{n}赤坂「そうよね、結局君と私は生徒と教師。{k}{n}赤坂「どこへ行っても、身分というものはつ{n}　　　いてまわるものなのね・・・。",
-  "en": "Akasaka: ...So you won't say anything.{k}{n}Akasaka: No, of course not. In the end, you and I are a student and a teacher.{k}{n}Akasaka: Wherever I go, I suppose one's station in life always follows along...",
+  "en": "Akasaka: ...So you won't say anything.{k}{n}Akasaka: No, of course not. In the end, you and I are a student and a teacher.{k}{n}Akasaka: Wherever I go, I suppose my station in life will always follow me...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6798,7 +6798,7 @@
  {
   "id": "m4_0597",
   "jp": "{x00}（赤坂先生はそう言い終えると走り{n}　　　　　去ってしまった。{k}{n}{x00}（でも、これでよかったんだ。{n}　　　　　だって、僕と先生では身分が違い{n}　　　　　すぎるじゃないか。{k}{n}{x00}（そう、これで良かったんだ。{n}　　　　　これで・・・。",
-  "en": "{x00}: (As soon as she'd said that, Akasaka-sensei ran off.){k}{n}{x00}: (But it's better this way. I mean, she and I are from completely different worlds.){k}{n}{x00}: (That's right, this was for the best. This was...)",
+  "en": "{x00}: (As soon as she'd said that, Akasaka-sensei ran off.){k}{n}{x00}: (But it's better this way. I mean, our stations in life are just too far apart.){k}{n}{x00}: (That's right, it's better this way. It's better...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6831,7 +6831,7 @@
  {
   "id": "m4_0600",
   "jp": "赤坂「新婦の方、祐子っていうの。{n}　　　彼女ったら昔から泣き虫だったの。{n}　　　ほら、今も泣き出しそう・・・。{k}{n}赤坂「２人とも私の高校時代の親友。{k}{n}赤坂「高校の頃なんか、本当、毎日３人で喋{n}　　　ったり、笑ったり、将来の夢を語り合{n}　　　ったりしてたっけ・・・。{k}{n}{x00}（妙にしんみりと話すな・・・。{n}　　　　　今日はどうしたんだろう。",
-  "en": "Akasaka: The bride's name is Yuko. She's always been a crybaby. Look, she's about to start even now...{k}{n}Akasaka: They were both my best friends in high school.{k}{n}Akasaka: Back then, the three of us spent every single day chatting, and laughing, and sharing our dreams for the future...{k}{n}{x00}: (She sounds strangely wistful... I wonder what's gotten into her today.)",
+  "en": "Akasaka: The bride's name is Yuko. She's always been a crybaby. Look, she's about to burst into tears even now...{k}{n}Akasaka: They were both my best friends in high school.{k}{n}Akasaka: Back then, the three of us spent every single day chatting, and laughing, and sharing our dreams for the future...{k}{n}{x00}: (She sounds strangely wistful... I wonder what's gotten into her today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6963,7 +6963,7 @@
  {
   "id": "m4_0612",
   "jp": "赤坂「先生毎年この時期になると、とっても{n}　　　ゆううつになるの。{k}{n}赤坂「だから、別に悩みがあるってことでは{n}　　　ないのよ。",
-  "en": "Akasaka: Every year, when this season comes around, I get terribly gloomy.{k}{n}Akasaka: So it isn't that something in particular is troubling me.",
+  "en": "Akasaka: Every year, around this time, I get terribly gloomy.{k}{n}Akasaka: So it's not that there's anything in particular bothering me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6974,7 +6974,7 @@
  {
   "id": "m4_0613",
   "jp": "「僕でよければいつでも言ってください」",
-  "en": "\"If I'll do, you can talk to me anytime.\"",
+  "en": "\"If you want, you can talk to me anytime.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7051,7 +7051,7 @@
  {
   "id": "m4_0620",
   "jp": "赤坂「・・・。{n}　　　{x00}君が先生のことをそんな風に{n}　　　見ていたなんて・・・。{k}{n}赤坂「{x00}君には失望したわ。",
-  "en": "Akasaka: ...So that's how you've been seeing your teacher, {x00}-kun...{k}{n}Akasaka: I'm disappointed in you, {x00}-kun.",
+  "en": "Akasaka: ...So that's how you see your teacher, {x00}-kun...{k}{n}Akasaka: I'm disappointed in you, {x00}-kun.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7062,7 +7062,7 @@
  {
   "id": "m4_0621",
   "jp": "{x00}（本当に赤坂先生に何があったのだ{n}　　　　　ろうか。{k}{n}{x00}（僕は先生の悩みを知ることができ{n}　　　　　ないのだろうか・・・。",
-  "en": "{x00}: (What in the world happened to Akasaka-sensei?){k}{n}{x00}: (Will I never get to know what's troubling her...?)",
+  "en": "{x00}: (What in the world happened to Akasaka-sensei?){k}{n}{x00}: (Will I ever find out what's troubling her...?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7183,7 +7183,7 @@
  {
   "id": "m4_0632",
   "jp": "赤坂「{x00}君に会えて本当に良かった。{n}　　　ありがとう。{k}{n}赤坂「{x00}君は私が悩んでいるとき、私{n}　　　が悲しんでいるとき、{k}{n}赤坂「必ずそこにいてくれたわね。{n}　　　これからも一緒にいてね。{k}{n}赤坂「これからもずっと・・・。{n}　　　永遠に・・・。",
-  "en": "Akasaka: I'm so glad I met you, {x00}-kun. Thank you.{k}{n}Akasaka: Whenever I was troubled, {x00}-kun, whenever I was sad,{k}{n}Akasaka: you were always right there. Please stay with me from now on, too.{k}{n}Akasaka: From now on, and always... Forever...",
+  "en": "Akasaka: I'm so glad I met you, {x00}-kun. Thank you.{k}{n}Akasaka: Whenever I was troubled, {x00}-kun, whenever I was sad,{k}{n}Akasaka: you were always right there. Please stay by my side.{k}{n}Akasaka: From now on, and always... Forever...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7249,7 +7249,7 @@
  {
   "id": "m4_0638",
   "jp": "赤坂「先生ね、学生の頃大好きな男の子がい{n}　　　たの。{k}{n}赤坂「先生は、思いきってその人に告白した{n}　　　わ。",
-  "en": "Akasaka: When I was a student, there was a boy I loved very much.{k}{n}Akasaka: I gathered up all my courage and confessed to him.",
+  "en": "Akasaka: When I was a student, there was a boy I loved very much.{k}{n}Akasaka: I gathered up all my courage and told him how I felt.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7271,7 +7271,7 @@
  {
   "id": "m4_0640",
   "jp": "赤坂「ちょうどこんな季節だったわ。",
-  "en": "Akasaka: It was a season just like this one.",
+  "en": "Akasaka: It was right around this time of year.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7304,7 +7304,7 @@
  {
   "id": "m4_0643",
   "jp": "赤坂「もう人を好きになるなんてうんざりだ{n}　　　わ。{k}{n}赤坂「男の人って、みんな自分勝手で無神経{n}　　　で。{k}{n}赤坂「私には{x00}君は違うって言い切れ{n}　　　ないの。{n}　　　たとえそんなことは無くても。{k}{n}赤坂「私がそう感じてしまうから・・・。{n}　　　だからあなたとの交換日記も今日でお{n}　　　しまいにしましょう。{k}{n}赤坂「さようなら、{x00}君。",
-  "en": "Akasaka: I'm sick and tired of falling for people.{k}{n}Akasaka: Men are all so selfish, and so insensitive.{k}{n}Akasaka: And I can't say for certain that you're any different, {x00}-kun. Even if it isn't true of you at all.{k}{n}Akasaka: Because that's how it feels to me... So let's make today the end of our exchange diary, too.{k}{n}Akasaka: Goodbye, {x00}-kun.",
+  "en": "Akasaka: I'm sick of the very idea of falling in love.{k}{n}Akasaka: Men are all so selfish, and so insensitive.{k}{n}Akasaka: And I can't say for certain that you're any different, {x00}-kun. Even if it isn't true of you at all.{k}{n}Akasaka: Because that's how it feels to me... So let's make today the end of our exchange diary, too.{k}{n}Akasaka: Goodbye, {x00}-kun.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7315,7 +7315,7 @@
  {
   "id": "m4_0644",
   "jp": "{x00}（そう言うと、赤坂先生は僕に背を{n}　　　　　向けて歩き始めた。{k}{n}{x00}（僕は知らず知らずのうちに赤坂先{n}　　　　　生を傷つけていたのだろうか。{k}{n}{x00}（しかし、そんなことはいまさら僕{n}　　　　　には関係のないことだった。{k}{n}{x00}（そう、今の僕には・・・。",
-  "en": "{x00}: (With those words, Akasaka-sensei turned her back on me and began to walk away.){k}{n}{x00}: (Had I been hurting her all this time without even knowing it?){k}{n}{x00}: (But by now, that no longer had anything to do with me.){k}{n}{x00}: (No, not with the person I am now...)",
+  "en": "{x00}: (With those words, Akasaka-sensei turned her back on me and began to walk away.){k}{n}{x00}: (Had I been hurting her all this time without even knowing it?){k}{n}{x00}: (But by now, that no longer had anything to do with me.){k}{n}{x00}: (That's right. Not anymore...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7337,7 +7337,7 @@
  {
   "id": "m4_0646",
   "jp": "赤坂「ねぇ、{x00}君。{n}　　　私に似合うアクセサリーを探してくれ{n}　　　ないかな。",
-  "en": "Akasaka: Say, {x00}-kun. Would you find me an accessory that suits me?",
+  "en": "Akasaka: Say, {x00}-kun. Would you pick out an accessory that would look good on me?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7425,7 +7425,7 @@
  {
   "id": "m4_0654",
   "jp": "赤坂「お世辞がうまいわねー{x00}君。{n}　　　だけど成績は変わらないわよ。{k}{n}赤坂「でも、あ・り・が・と。",
-  "en": "Akasaka: My, what a flatterer you are, {x00}-kun! It won't change your grades, though.{k}{n}Akasaka: But... thank... you... so... much.",
+  "en": "Akasaka: My, what a flatterer you are, {x00}-kun! It won't change your grades, though.{k}{n}Akasaka: But... tha-a-ank you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7447,7 +7447,7 @@
  {
   "id": "m4_0656",
   "jp": "{x00}（それから、赤坂先生と僕はファー{n}　　　　　ストフード店に入った。{k}{n}赤坂「へぇ、結構変わった味。{k}{n}{x00}「赤坂先生ってあんまりこういうお{n}　　　　　店に来ないんですか？{k}{n}赤坂「どちらかというと、買うより作るほう{n}　　　だったからなあ。{k}{n}赤坂「実は、ファミレスに行くようになった{n}　　　のもつい最近からなの。{k}{n}赤坂「他の先生方って結構お年めされている{n}　　　から、あまり感じないんだけど。{k}{n}赤坂「君たちのような若者とだとギャップを{n}　　　激しく感じるのよ。",
-  "en": "{x00}: (After that, Akasaka-sensei and I went into a fast food place.){k}{n}Akasaka: Huh, that's quite an unusual flavor.{k}{n}{x00}: Don't you come to places like this much, Sensei?{k}{n}Akasaka: I've always been more the type to cook than to buy, you see.{k}{n}Akasaka: To tell the truth, I only started going to family restaurants quite recently.{k}{n}Akasaka: The other teachers are all getting on in years, so I don't notice it much around them.{k}{n}Akasaka: But with young people like you, I feel a tremendous gap.",
+  "en": "{x00}: (After that, Akasaka-sensei and I went into a fast food place.){k}{n}Akasaka: Huh, that's quite an unusual flavor.{k}{n}{x00}: You don't come to places like this much, Akasaka-sensei?{k}{n}Akasaka: Well, I've always been more inclined to cook my own meals than buy them.{k}{n}Akasaka: To tell the truth, I only started going to family restaurants quite recently.{k}{n}Akasaka: The other teachers are all getting on in years, so I hardly notice it around them.{k}{n}Akasaka: But around you kids, I really feel the generation gap.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7491,7 +7491,7 @@
  {
   "id": "m4_0660",
   "jp": "「それじゃあ、コンビニも知らないとか？」",
-  "en": "\"So, you don't know convenience stores either?\"",
+  "en": "\"So, do you even know what a convenience store is?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7557,7 +7557,7 @@
  {
   "id": "m4_0666",
   "jp": "{x00}（今日は赤坂先生と、遊園地に来て{n}　　　　　いる。{k}{n}{x00}（ここは、大きく分けると、{n}　　　　　アトラクションのゾーンと、{k}{n}{x00}（室内プールのゾーンの２つに別れ{n}　　　　　ているみたいだ。{k}{n}赤坂「先生、こういう所あんまり来ないの。{n}　　　{x00}君、どこに行く？",
-  "en": "{x00}: (Today I've come to the amusement park with Akasaka-sensei.){k}{n}{x00}: (Broadly speaking, the place seems to be split into two zones, one with the rides,){k}{n}{x00}: (and the other with the indoor pool.){k}{n}Akasaka: I don't come to places like this very often. Where shall we go, {x00}-kun?",
+  "en": "{x00}: (Today I've come to the amusement park with Akasaka-sensei.){k}{n}{x00}: (Looks like the place is split into two main zones.){k}{n}{x00}: (One's got the rides, and the other's got the indoor pool.){k}{n}Akasaka: I don't come to places like this very often. Where shall we go, {x00}-kun?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7755,7 +7755,7 @@
  {
   "id": "m4_0684",
   "jp": "{x00}（まさかこういう展開になるとは考{n}　　　　　えてもいなかったといえばウソに{n}　　　　　なるが・・・。{k}{n}赤坂「お待たせ！{k}{n}{x00}「あ、赤坂先生・・・。",
-  "en": "{x00}: (I'd be lying if I said it never crossed my mind that things might turn out like this, but...){k}{n}Akasaka: Sorry to keep you waiting!{k}{n}{x00}: Oh, Akasaka-sensei...",
+  "en": "{x00}: (I'd be lying if I said it never crossed my mind that things might turn out like this, but...){k}{n}Akasaka: Sorry to keep you waiting!{k}{n}{x00}: A-Akasaka-sensei...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7788,7 +7788,7 @@
  {
   "id": "m4_0687",
   "jp": "赤坂「私、こういう所嫌いじゃないから。{n}　　　また誘ってくれたらうれしいな。{k}{n}赤坂「今日は誘ってくれてありがとう。{n}　　　それじゃあ、帰りましょう。",
-  "en": "Akasaka: I don't dislike places like this, you know. I'd be happy if you asked me again.{k}{n}Akasaka: Thank you for inviting me today. Well then, let's head home.",
+  "en": "Akasaka: I actually kind of like places like this, you know. I'd be happy if you asked me again.{k}{n}Akasaka: Thank you for inviting me today. Well then, let's head home.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7821,7 +7821,7 @@
  {
   "id": "m4_0690",
   "jp": "「ノドの調子もいいし、絶対負けない」",
-  "en": "\"My throat's in top form. No way I'll lose.\"",
+  "en": "\"My voice is in top form. No way I'll lose.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7887,7 +7887,7 @@
  {
   "id": "m4_0696",
   "jp": "赤坂「あらあら、けんそんしちゃって。{n}　　　ほんとはどうなのかなぁ？",
-  "en": "Akasaka: My, my, how modest. I wonder what you're really like, hmm?",
+  "en": "Akasaka: My, my, how modest. I wonder how good you really are, hmm?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8129,7 +8129,7 @@
  {
   "id": "m4_0718",
   "jp": "{x00}（すみわたった空気が胸いっぱいに{n}　　　　　広がる。{k}{n}{x00}（公園は休日を楽しむ人々であふれ{n}　　　　　ていた。",
-  "en": "{x00}: (The crisp, clear air fills my lungs.){k}{n}{x00}: (The park was overflowing with people enjoying their day off.)",
+  "en": "{x00}: (The crisp, clear air fills my lungs.){k}{n}{x00}: (The park is overflowing with people enjoying their day off.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8206,7 +8206,7 @@
  {
   "id": "m4_0725",
   "jp": "赤坂「海の香りか・・・。{n}　　　うーん気持ちいいなあ。{k}{n}赤坂「こういう所にくると、心まで軽くなる{n}　　　わね。{k}{n}赤坂「普段から、人と向かいっぱなしだから{n}　　　こういう自然の中にいるのってすごく{n}　　　新鮮に感じるの。{k}{n}赤坂「でも、ここの自然も人の手で作られた{n}　　　自然だけどね。{k}{n}赤坂「結局、人は人によってのみいやされて{n}　　　いくのかな・・・。",
-  "en": "Akasaka: The scent of the sea... Mmm, that feels wonderful.{k}{n}Akasaka: Coming to a place like this makes even your heart feel lighter, doesn't it?{k}{n}Akasaka: I spend all my time face to face with people, so being out in nature like this feels so refreshing.{k}{n}Akasaka: Though even the nature here was made by human hands.{k}{n}Akasaka: Maybe in the end, only people can ever heal people...",
+  "en": "Akasaka: The scent of the sea... Mmm, that feels wonderful.{k}{n}Akasaka: Coming to a place like this makes even your heart feel lighter, doesn't it?{k}{n}Akasaka: I spend all my time face to face with people, so being out in nature like this feels so refreshing.{k}{n}Akasaka: Of course, even this little bit of nature was made by human hands.{k}{n}Akasaka: Maybe in the end, only people can ever heal people...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8437,7 +8437,7 @@
  {
   "id": "m4_0746",
   "jp": "赤坂「毎日、文字と時間に追われてばかりの{n}　　　生活だから、余計にそう思うのかもし{n}　　　れないな。{k}{n}赤坂「でも本当に心が安らぐわ。",
-  "en": "Akasaka: Every day I'm chased around by words and by the clock, so maybe that's why I feel it all the more.{k}{n}Akasaka: But it truly does put my heart at ease.",
+  "en": "Akasaka: I spend every day buried in paperwork and racing the clock, so maybe that's why I feel it all the more.{k}{n}Akasaka: But it truly does put my heart at ease.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8459,7 +8459,7 @@
  {
   "id": "m4_0748",
   "jp": "赤坂「悪くはないけど・・・て所が気になる{n}　　　なあ。{k}{n}赤坂「あ、そうか、さっきのアベックの行方{n}　　　が気になるのね。{k}{n}赤坂「結構青春してたもんね。",
-  "en": "Akasaka: \"Not bad, but...\" Now that \"but\" has me curious.{k}{n}Akasaka: Oh, I see! You're wondering where those lovebirds from earlier went off to.{k}{n}Akasaka: Ah, young love! Those two sure had it bad, didn't they?",
+  "en": "Akasaka: \"It's not bad, but...\" Now that \"but\" has me curious.{k}{n}Akasaka: Oh, I see! You're wondering where those lovebirds from earlier went off to.{k}{n}Akasaka: Ah, young love! Those two sure had it bad, didn't they?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8481,7 +8481,7 @@
  {
   "id": "m4_0750",
   "jp": "{x00}（今、この美術館でやってる作品展{n}　　　　　を、赤坂先生が見たいというので{n}　　　　　今日は美術館で待ち合わせだ。{k}{n}赤坂「おはよう、{x00}君。{n}　　　{x00}君は絵に興味あるの？",
-  "en": "{x00}: (Akasaka-sensei wants to see the exhibition on at this art museum, so today we're meeting up here.){k}{n}Akasaka: Good morning, {x00}-kun. Are you interested in paintings, {x00}-kun?",
+  "en": "{x00}: (Akasaka-sensei wants to see the current exhibition at this art museum, so we're meeting up here today.){k}{n}Akasaka: Good morning, {x00}-kun. Are you interested in paintings, {x00}-kun?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8503,7 +8503,7 @@
  {
   "id": "m4_0752",
   "jp": "「ピカソとかなら知ってるけど」",
-  "en": "\"I know Picasso and people like that.\"",
+  "en": "\"Well, I've heard of Picasso and people like that.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8635,7 +8635,7 @@
  {
   "id": "m4_0764",
   "jp": "赤坂「それでいいのよ、別に。{n}　　　感性を磨くのも、勉強の一つよ。",
-  "en": "Akasaka: And that's just fine. Polishing your sensibilities is a kind of studying, too.",
+  "en": "Akasaka: And that's just fine. Developing an eye for beauty counts as studying, too.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8668,7 +8668,7 @@
  {
   "id": "m4_0767",
   "jp": "赤坂「自分の感性にあった作品には、なかな{n}　　　か出会えるものじゃないわ。{k}{n}赤坂「いろいろな絵を見てみることで、必ず{n}　　　あなたにあった絵が見つかるはずよ。",
-  "en": "Akasaka: It isn't often that you come across a work that suits your own sensibilities.{k}{n}Akasaka: But keep looking at all kinds of paintings, and I'm sure you'll find the one that's right for you.",
+  "en": "Akasaka: It isn't often that you come across a work that really speaks to you.{k}{n}Akasaka: But keep looking at all kinds of paintings, and I'm sure you'll find the one that's right for you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8690,7 +8690,7 @@
  {
   "id": "m4_0769",
   "jp": "「知的なムードも悪くないよ」",
-  "en": "\"An intellectual mood isn't bad either.\"",
+  "en": "\"A more cultured mood isn't bad, either.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8745,7 +8745,7 @@
  {
   "id": "m4_0774",
   "jp": "赤坂「ちょっとおおげさじゃない？{n}　　　私は、ただ{x00}君にも絵の良さを{n}　　　知ってもらいたかっただけ・・・。",
-  "en": "Akasaka: Aren't you exaggerating a little? I only wanted you to discover what's good about paintings too, {x00}-kun...",
+  "en": "Akasaka: Aren't you exaggerating a little? I only wanted you to see the appeal of paintings too, {x00}-kun...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8767,7 +8767,7 @@
  {
   "id": "m4_0776",
   "jp": "赤坂「あらっ、そうかしら？{n}　　　私は楽しかったわよ。{k}{n}赤坂「でも、これで少しは絵の良さがわかっ{n}　　　たんじゃない？",
-  "en": "Akasaka: Oh, you don't think so? Well, I had fun.{k}{n}Akasaka: But now you understand what's good about paintings a little better, don't you?",
+  "en": "Akasaka: Oh, you don't think so? Well, I had fun.{k}{n}Akasaka: But now you see the appeal of paintings a little better, don't you?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9196,7 +9196,7 @@
  {
   "id": "m4_0815",
   "jp": "赤坂「あ、こういう風にするんだ・・・。{k}{n}　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}赤坂「へぇ、なるほどなるほど。{k}{n}　　　　　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}赤坂「凄いんだね。{n}　　　{x00}君、パソコンを動かせちゃう{n}　　　なんて。{k}{n}赤坂「ありがとう、{x00}君。",
-  "en": "Akasaka: Oh, so that's how you do it...{k}{n}.{n}.{n}.{k}{n}Akasaka: Aha, I see, I see.{k}{n}.{n}.{n}.{k}{n}Akasaka: That's amazing. Imagine you knowing how to work a computer, {x00}-kun.{k}{n}Akasaka: Thank you, {x00}-kun.",
+  "en": "Akasaka: Oh, so that's how you do it...{k}{n}.{n}.{n}.{k}{n}Akasaka: Aha, I see, I see.{k}{n}.{n}.{n}.{k}{n}Akasaka: That's amazing, {x00}-kun. You really know your way around a computer!{k}{n}Akasaka: Thank you, {x00}-kun.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9229,7 +9229,7 @@
  {
   "id": "m4_0818",
   "jp": "{x00}（よし、完ペキにグーな印象を与え{n}　　　　　たみたいだな。",
-  "en": "{x00}: (All right! Looks like I made an absolutely A-OK impression.)",
+  "en": "{x00}: (All right! Looks like I made one perfectly groovy impression.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9372,7 +9372,7 @@
  {
   "id": "m4_0831",
   "jp": "「今日は急な用事があるから今度読みます」",
-  "en": "\"Something urgent came up. I'll read it later.\"",
+  "en": "\"Something urgent came up. I'll read it another day.\"",
   "max": null,
   "box": "choice2",
   "status": "done",
@@ -9592,7 +9592,7 @@
  {
   "id": "m4_0851",
   "jp": "{x00}（どうして素直に喜ばないのかな。{n}　　　　　でも、一応喜んでくれたからまあ{n}　　　　　いいか。",
-  "en": "{x00}: (Why can't she just come out and be happy about it? Well, she did seem pleased, more or less, so I guess it's fine.)",
+  "en": "{x00}: (Why can't she just say she's happy and leave it at that? Well, she did seem pleased, more or less, so I guess it's fine.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9614,7 +9614,7 @@
  {
   "id": "m4_0853",
   "jp": "{x00}（実は誕生日は調査ずみさ。{n}　　　　　でも喜んでもらえて良かった。",
-  "en": "{x00}: (The truth is, I'd already looked up her birthday. I'm glad she liked it, though.)",
+  "en": "{x00}: (Heh, I'd already done my homework on her birthday. I'm glad she liked it, though.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9680,7 +9680,7 @@
  {
   "id": "m4_0859",
   "jp": "よろしくお願いしまーす。",
-  "en": "I'm in your hands, Sensei.",
+  "en": "Okaaay, I'm in your hands, Sensei!",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -9746,7 +9746,7 @@
  {
   "id": "m4_0865",
   "jp": "　そんなことだと、{n}大学進学どころか卒{n}業だって出来なくな{n}ってしまうわよ！",
-  "en": "Keep that up and forget college, you won't even graduate, mister!",
+  "en": "Keep that up and forget college! You won't even graduate, mister!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -9834,7 +9834,7 @@
  {
   "id": "m4_0873",
   "jp": "引っ越しソバに限らず料理の勉強したら。",
-  "en": "Maybe study cooking, and not just moving-day soba.",
+  "en": "Maybe learn to cook more than just moving-day soba.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10010,7 +10010,7 @@
  {
   "id": "m4_0889",
   "jp": "　そのわりには、川{n}崎君のシュートをよ{n}く止めたわね。",
-  "en": "For someone who said that, you stopped Kawasaki-kun's shots very well.",
+  "en": "Funny, you did a fine job of stopping Kawasaki-kun's shots.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10208,7 +10208,7 @@
  {
   "id": "m4_0907",
   "jp": "学生服をかけたのはもちろん僕です。",
-  "en": "The one who put the jacket on you was me, of course.",
+  "en": "I'm the one who put the jacket on you, of course.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10406,7 +10406,7 @@
  {
   "id": "m4_0925",
   "jp": "　先生の好きな本は{n}ね・・・。{n}　さあ？{n}　なんでしょう？",
-  "en": "My favorite book is...{n}Hmm?{n}What could it be?",
+  "en": "What kind of books do I like...?{n}Hmm...{n}Care to guess?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10472,7 +10472,7 @@
  {
   "id": "m4_0931",
   "jp": "僕で良ければいつでも喜んで手伝うよ。",
-  "en": "If I'll do, I'm happy to help out anytime.",
+  "en": "I'm always happy to help out, if you'll have me.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10505,7 +10505,7 @@
  {
   "id": "m4_0934",
   "jp": "もう少し料理を勉強した方がいいよ。",
-  "en": "You should study cooking a little more.",
+  "en": "You should work on your cooking a little more.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10604,7 +10604,7 @@
  {
   "id": "m4_0943",
   "jp": "京都だって楽しいと思うよ。",
-  "en": "I think Kyoto will be fun too.",
+  "en": "I bet Kyoto will be fun, though.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10923,7 +10923,7 @@
  {
   "id": "m4_0972",
   "jp": "　男のピアスが当た{n}り前ですって？{n}　先生はその意見に{n}は反対です。",
-  "en": "Normal, on a boy?{n}Your teacher is firmly opposed to that opinion.",
+  "en": "Normal, on a boy?{n}Your teacher begs to differ.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11044,7 +11044,7 @@
  {
   "id": "m4_0983",
   "jp": "　もう読んじゃった{n}のかな？あの本。な{n}かなかグーでしょ？",
-  "en": "Have you finished it by now? That book. Pretty groovy, isn't it?",
+  "en": "Have you finished that book yet? Pretty groovy, isn't it?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11858,7 +11858,7 @@
  {
   "id": "m4_1057",
   "jp": "　{x00}君って意{n}外と無神経ね。そん{n}なことだと女の子に{n}嫌われるわよ。",
-  "en": "You're rather insensitive, {x00}-kun. Girls won't like you that way.",
+  "en": "You're oddly insensitive, {x00}-kun. That'll put girls off.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11924,7 +11924,7 @@
  {
   "id": "m4_1063",
   "jp": "先生のことだから保母さんとか。",
-  "en": "Knowing you, a nursery school teacher or something.",
+  "en": "Knowing you, maybe you'd work at a day care.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -11968,7 +11968,7 @@
  {
   "id": "m4_1067",
   "jp": "　先生ってそんなに{n}みんなを子供扱いし{n}てるのかしら。{n}　自信なくしたわ。",
-  "en": "Do I treat everyone like such children?{n}There goes my confidence.",
+  "en": "Do I really treat everyone like kids?{n}There goes my confidence.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11990,7 +11990,7 @@
  {
   "id": "m4_1069",
   "jp": "　{x00}君、先生{n}だって本気で怒るこ{n}とだってあるのよ。{n}　もう知りません！",
-  "en": "{x00}-kun, even I get truly angry.{n}Hmph! I'm through with you!",
+  "en": "Even your teacher gets mad, {x00}-kun!{n}Hmph! See if I care!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12122,7 +12122,7 @@
  {
   "id": "m4_1081",
   "jp": "　そう・・・。{n}　{x00}君は先生{n}がいなくなった方が{n}いいのね。",
-  "en": "I see...{n}So you'd be better off without me, {x00}-kun.",
+  "en": "I see...{n}So you'd rather I were gone, {x00}-kun.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12133,7 +12133,7 @@
  {
   "id": "m4_1082",
   "jp": "　でも、いつかは必{n}ずあなたともお別れ{n}する日が来るのよ。{n}　いつかは・・・。",
-  "en": "But the day will surely come when I must part with you, too.{n}Someday...",
+  "en": "But someday I will have to say goodbye to you, too.{n}Someday...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12188,7 +12188,7 @@
  {
   "id": "m4_1087",
   "jp": "そんなお見合い断ればいいのに・・・。",
-  "en": "You should just turn that marriage meeting down...",
+  "en": "You should just say no to that marriage meeting...",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12287,7 +12287,7 @@
  {
   "id": "m4_1096",
   "jp": "　{x00}君、先生{n}お見合いすることに{n}したの。{n}　相手はこの前お話{n}をしたお父さんの紹{n}介の人。{n}　ちょうどクリスマ{n}スイブの日なのが狙{n}いすぎかな・・・。{n}　その時私なりに自{n}分の未来の結論を出{n}そうと思うの。",
-  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll reach my own answer about my future.",
+  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll decide my future for myself.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12298,7 +12298,7 @@
  {
   "id": "m4_1097",
   "jp": "　{x00}君、先生{n}お見合いすることに{n}したの。{n}　相手はこの前お話{n}をしたお父さんの紹{n}介の人。{n}　ちょうどクリスマ{n}スイブの日なのが狙{n}いすぎかな・・・。{n}　その時私なりに自{n}分の未来の結論を出{n}そうと思うの。",
-  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll reach my own answer about my future.",
+  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll decide my future for myself.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12309,7 +12309,7 @@
  {
   "id": "m4_1098",
   "jp": "　{x00}君、先生{n}お見合いすることに{n}したの。{n}　相手はこの前お話{n}をしたお父さんの紹{n}介の人。{n}　ちょうどクリスマ{n}スイブの日なのが狙{n}いすぎかな・・・。{n}　その時私なりに自{n}分の未来の結論を出{n}そうと思うの。",
-  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll reach my own answer about my future.",
+  "en": "{x00}-kun, I'm going through with the marriage meeting.{n}He's the man I told you about, the one my father found.{n}Christmas Eve, of all days. A bit much, isn't it?{n}That day, I'll decide my future for myself.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12364,7 +12364,7 @@
  {
   "id": "m4_1103",
   "jp": "　ありがとう。{n}　本当に大切なお話{n}だから絶対に来てち{n}ょうだいね。",
-  "en": "Thank you.{n}It's a truly important talk, so please be sure to come.",
+  "en": "Thank you.{n}It's really important that we talk, so please be sure to come.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12419,7 +12419,7 @@
  {
   "id": "m4_1108",
   "jp": "　{x00}君、最近{n}ちゃんと勉強してい{n}る？{n}　最近の{x00}君{n}の成績だけど、あま{n}りいいとは言えない{n}わよ。{n}　先生が担任の時は{n}まだいいけど、先生{n}もずっとあなたの担{n}任ってわけにはいか{n}ないんだから。",
-  "en": "{x00}-kun, are you studying properly these days?{n}I can't say your recent grades are very good.{n}It's fine while I'm your homeroom teacher, but I can't be that forever, you know.",
+  "en": "{x00}-kun, are you studying properly these days?{n}I can't say your recent grades are very good.{n}It's fine while I'm your homeroom teacher, but I won't always be, you know.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12430,7 +12430,7 @@
  {
   "id": "m4_1109",
   "jp": "　{x00}君、最近{n}どう？{n}　最近の{x00}君{n}の成績だけど、良く{n}ないわよ。{n}　先生が担任の時は{n}まだいいけど、先生{n}もずっとあなたの担{n}任って訳にはいかな{n}いんだから。",
-  "en": "{x00}-kun, how are you these days?{n}Your recent grades aren't good.{n}It's fine while I'm your homeroom teacher, but I can't be that forever, you know.",
+  "en": "{x00}-kun, how are you these days?{n}Your recent grades aren't good.{n}It's fine while I'm your homeroom teacher, but I won't always be, you know.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12441,7 +12441,7 @@
  {
   "id": "m4_1110",
   "jp": "　最近の{x00}君{n}の成績だけど、良く{n}ないわよ。{n}　先生が担任の時は{n}まだいいけど、先生{n}もずっとあなたの担{n}任って訳にはいかな{n}いんだから。",
-  "en": "Your recent grades aren't good, {x00}-kun.{n}It's fine while I'm your homeroom teacher, but I can't be that forever, you know.",
+  "en": "Your recent grades aren't good, {x00}-kun.{n}It's fine while I'm your homeroom teacher, but I won't always be, you know.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12474,7 +12474,7 @@
  {
   "id": "m4_1113",
   "jp": "先生以外の人が担任だなんて考えたくないよ。",
-  "en": "I can't bear to picture another homeroom teacher.",
+  "en": "I don't want anyone but you for homeroom, Sensei.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12551,7 +12551,7 @@
  {
   "id": "m4_1120",
   "jp": "　最近先生ね、塾の{n}講師っていうのも悪{n}くないかなって思っ{n}てるんだ。{n}　だって、学校の教{n}師は公務員だからお{n}給料があまりもらえ{n}ないけど、塾の講師{n}だったらやればやる{n}だけお給料がもらえ{n}るじゃない。{n}　それに・・・。",
-  "en": "Lately I've been thinking cram school teaching might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.{n}And besides...",
+  "en": "Lately I've been thinking teaching at a cram school might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.{n}And besides...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12562,7 +12562,7 @@
  {
   "id": "m4_1121",
   "jp": "　最近先生ね、塾の{n}講師っていうのも悪{n}くないかなって思っ{n}てるんだ。{n}　だって、学校の教{n}師は公務員だからお{n}給料があまりもらえ{n}ないけど、塾の講師{n}だったらやればやる{n}だけお給料がもらえ{n}るじゃない。",
-  "en": "Lately I've been thinking cram school teaching might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.",
+  "en": "Lately I've been thinking teaching at a cram school might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12573,7 +12573,7 @@
  {
   "id": "m4_1122",
   "jp": "　塾の講師っていう{n}のも悪くないかなっ{n}て思ってるんだ。{n}　だって、学校の教{n}師は公務員だからお{n}給料があまりもらえ{n}ないけど、塾の講師{n}だったらやればやる{n}だけお給料がもらえ{n}るじゃない。",
-  "en": "Cram school teaching might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.",
+  "en": "Teaching at a cram school might not be so bad.{n}School teachers are civil servants, so the pay is low, but at a cram school, the more you work, the more you earn.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12606,7 +12606,7 @@
  {
   "id": "m4_1125",
   "jp": "塾の講師の方が大変だと思うけど。",
-  "en": "I think cram school teaching would be harder, though.",
+  "en": "I bet teaching at a cram school is harder, though.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12639,7 +12639,7 @@
  {
   "id": "m4_1128",
   "jp": "　やっぱりそう思う{n}でしょ。{n}　いっそ塾の講師に{n}なろうかしら。",
-  "en": "You think so too, don't you?{n}Maybe I should just join a cram school.",
+  "en": "You think so too, don't you?{n}Maybe I should just teach at a cram school.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12892,7 +12892,7 @@
  {
   "id": "m4_1151",
   "jp": "　ありがとう。{n}　本当に大切なお話{n}だから絶対に来てち{n}ょうだいね。",
-  "en": "Thank you.{n}It's a truly important talk, so please be sure to come.",
+  "en": "Thank you.{n}It's really important that we talk, so please be sure to come.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12947,7 +12947,7 @@
  {
   "id": "m4_1156",
   "jp": "　{x00}君は子供{n}の頃、王子様に憧れ{n}たりしたことある？{n}　先生はあまりお姫{n}様とかには興味なか{n}ったんだ。{n}　だって、何だか退{n}屈そうじゃない？一{n}日中お城の中で過ご{n}すなんて・・・。{n}　それが毎日続くの{n}よ。",
-  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I never cared much for princesses.{n}Doesn't it sound dull? Spending all day long in a castle...{n}And day after day, at that.",
+  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I was never too keen on being a princess.{n}Doesn't it sound dull? Spending all day long in a castle...{n}And day after day, at that.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12958,7 +12958,7 @@
  {
   "id": "m4_1157",
   "jp": "　{x00}君は子供{n}の頃、王子様に憧れ{n}たりしたことある？{n}　先生はあまりお姫{n}さまとかには興味な{n}かったんだ。一日中{n}お城の中で過ごすな{n}んて・・・。{n}　それが毎日続くの{n}よ。",
-  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I never cared much for princesses. Spending all day long in a castle...{n}And day after day, at that.",
+  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I was never too keen on being a princess. Spending all day long in a castle...{n}And day after day, at that.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12969,7 +12969,7 @@
  {
   "id": "m4_1158",
   "jp": "　{x00}君は子供{n}の頃、王子様に憧れ{n}たりしたことある？{n}　先生はあまりお姫{n}さまとかには興味な{n}かったんだ。一日中{n}お城の中で過ごすな{n}んて・・・。",
-  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I never cared much for princesses. Spending all day long in a castle...",
+  "en": "{x00}-kun, did you ever dream of being a prince as a child?{n}I was never too keen on being a princess. Spending all day long in a castle...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13035,7 +13035,7 @@
  {
   "id": "m4_1164",
   "jp": "　そう思うでしょ。{n}　絶対に退屈よ！！{n}　そうに決まってる{n}わ。",
-  "en": "You think so too!{n}It's a bore, no question!!{n}It simply has to be.",
+  "en": "You think so too!{n}It'd be a bore, no question!!{n}It simply has to be.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13178,7 +13178,7 @@
  {
   "id": "m4_1177",
   "jp": "　そう・・・。{n}　{x00}君は先生{n}がいなくなった方が{n}いいのね。",
-  "en": "I see...{n}So you'd be better off without me, {x00}-kun.",
+  "en": "I see...{n}So you'd rather I were gone, {x00}-kun.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13420,7 +13420,7 @@
  {
   "id": "m4_1199",
   "jp": "　ありがとう。{n}　本当に大切なお話{n}だから絶対に来てち{n}ょうだいね。",
-  "en": "Thank you.{n}It's a truly important talk, so please be sure to come.",
+  "en": "Thank you.{n}It's really important that we talk, so please be sure to come.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13475,7 +13475,7 @@
  {
   "id": "m4_1204",
   "jp": "　{x00}君、最近{n}もうすっかり冬ね。{n}　ますます寒くなっ{n}てきたわね。{n}　体も心も・・・。{n}　先生冬ってあまり{n}好きじゃないの。{n}　だって、なぜか寂{n}しくなるじゃない。{n}　いい思い出も、あ{n}まりないんだ。",
-  "en": "{x00}-kun, it's well and truly winter now.{n}It just keeps getting colder.{n}In body and in heart...{n}I'm not very fond of winter.{n}It makes me lonely, somehow.{n}And I don't have many good memories of it.",
+  "en": "{x00}-kun, it's well and truly winter now.{n}It just keeps getting colder.{n}My body and my heart, too...{n}I'm not very fond of winter.{n}It makes me lonely, somehow.{n}And I don't have many good memories of it.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13585,7 +13585,7 @@
  {
   "id": "m4_1214",
   "jp": "　{x00}君って女{n}心がわからないの？{n}　そういうこと言う{n}と嫌われちゃうぞ。",
-  "en": "Don't you get women, {x00}-kun?{n}Girls won't like that, mister!",
+  "en": "Don't you get women, {x00}-kun?{n}Say that and girls won't like you, mister!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13640,7 +13640,7 @@
  {
   "id": "m4_1219",
   "jp": "幸せは自分でつかみ取るものだよ。",
-  "en": "Happiness is something you grab for yourself.",
+  "en": "You have to go out and grab happiness yourself.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13673,7 +13673,7 @@
  {
   "id": "m4_1222",
   "jp": "それは大変ですね。",
-  "en": "That sounds rough.",
+  "en": "That must be very hard for you.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13739,7 +13739,7 @@
  {
   "id": "m4_1228",
   "jp": "　{x00}君ってど{n}うしていつも元気で{n}いられるの？{n}　先生、時々あなた{n}がうらやましくなる{n}わ。{n}　先生も{x00}君{n}のようにいつも笑っ{n}ていられるようにな{n}りたいな。{n}　先生も、もっと強{n}い人にならなきゃ。",
-  "en": "{x00}-kun, how is it you're always so cheerful?{n}Sometimes I envy you.{n}I wish I could be smiling all the time like you, {x00}-kun.{n}I must become a stronger person, too.",
+  "en": "{x00}-kun, how is it you're always so cheerful?{n}Sometimes I envy you.{n}I wish I could always be smiling like you, {x00}-kun.{n}I have to become a stronger person, too.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13750,7 +13750,7 @@
  {
   "id": "m4_1229",
   "jp": "　先生、時々あなた{n}がうらやましくなる{n}わ。{n}　先生も{x00}君{n}のようにいつも笑っ{n}ていられるようにな{n}りたいな。{n}　先生も、もっと強{n}い人にならなきゃ。",
-  "en": "Sometimes I envy you.{n}I wish I could be smiling all the time like you, {x00}-kun.{n}I must become a stronger person, too.",
+  "en": "Sometimes I envy you.{n}I wish I could always be smiling like you, {x00}-kun.{n}I have to become a stronger person, too.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13761,7 +13761,7 @@
  {
   "id": "m4_1230",
   "jp": "　先生も{x00}君{n}のようにいつも笑っ{n}ていられるようにな{n}りたいな。{n}　先生も、もっと強{n}い人にならなきゃ。",
-  "en": "I wish I could be smiling all the time like you, {x00}-kun.{n}I must become a stronger person, too.",
+  "en": "I wish I could always be smiling like you, {x00}-kun.{n}I have to become a stronger person, too.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -13794,7 +13794,7 @@
  {
   "id": "m4_1233",
   "jp": "前向きに生きてればいいんだよ。",
-  "en": "You just have to live with a positive attitude.",
+  "en": "Just stay positive, and you'll be fine.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13838,7 +13838,7 @@
  {
   "id": "m4_1237",
   "jp": "　{x00}君ってい{n}いこと言うね。{n}　確かにその通りか{n}も知れないわね。",
-  "en": "What a nice thing to say, {x00}-kun.{n}You may well be right.",
+  "en": "Well said, {x00}-kun.{n}You may well be right.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13948,7 +13948,7 @@
  {
   "id": "m4_1247",
   "jp": "　ありがとう。{n}　本当に大切なお話{n}だから絶対に来てち{n}ょうだいね。",
-  "en": "Thank you.{n}It's a truly important talk, so please be sure to come.",
+  "en": "Thank you.{n}It's really important that we talk, so please be sure to come.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14003,7 +14003,7 @@
  {
   "id": "m4_1252",
   "jp": "　{x00}君、買い{n}物につき合ってくれ{n}てありがとう。{n}　先生、今日は荷物{n}持ちがいてくれたか{n}らいっぱい買い物が{n}できてうれしいわ。{n}　やっぱり買い物は{n}男の人と行くに限る{n}わね。{n}　今日は本当にあり{n}がとうね。",
-  "en": "{x00}-kun, thanks for coming shopping with me.{n}With someone to carry the bags, I got to buy so much today. I'm thrilled!{n}Shopping really is best done with a man along.{n}Thank you so much for today.",
+  "en": "{x00}-kun, thanks for coming shopping with me.{n}With someone to carry the bags, I got to buy so much today. I'm thrilled!{n}You really can't beat shopping with a man along.{n}Thank you so much for today.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14014,7 +14014,7 @@
  {
   "id": "m4_1253",
   "jp": "　{x00}君、買い{n}物につき合ってくれ{n}てありがとう。{n}　先生、今日は荷物{n}持ちがいてくれたか{n}らいっぱい買い物が{n}できてうれしいわ。{n}　やっぱり買い物は{n}男の人と行くに限る{n}わね。",
-  "en": "{x00}-kun, thanks for coming shopping with me.{n}With someone to carry the bags, I got to buy so much today. I'm thrilled!{n}Shopping really is best done with a man along.",
+  "en": "{x00}-kun, thanks for coming shopping with me.{n}With someone to carry the bags, I got to buy so much today. I'm thrilled!{n}You really can't beat shopping with a man along.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14025,7 +14025,7 @@
  {
   "id": "m4_1254",
   "jp": "　{x00}君、買い{n}物につき合ってくれ{n}てありがとう。{n}　先生、今日は荷物{n}持ちがいてくれたか{n}らうれしいわ。{n}　やっぱり買い物は{n}男の人と行くに限る{n}わね。",
-  "en": "{x00}-kun, thanks for coming shopping with me.{n}I was glad to have someone to carry the bags today.{n}Shopping really is best done with a man along.",
+  "en": "{x00}-kun, thanks for coming shopping with me.{n}I was glad to have someone to carry the bags today.{n}You really can't beat shopping with a man along.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14069,7 +14069,7 @@
  {
   "id": "m4_1258",
   "jp": "今度は僕の買い物にも付き合ってほしいな。",
-  "en": "Next time, I'd like you to come on my shopping trip.",
+  "en": "Next time, how about coming along when I shop?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14080,7 +14080,7 @@
  {
   "id": "m4_1259",
   "jp": "　{x00}君、嘘は{n}いけないわ。{n}　そんなすぐにばれ{n}る嘘をつかないで。",
-  "en": "{x00}-kun, fibbing is wrong.{n}Don't tell me one I can see right through.",
+  "en": "{x00}-kun, fibbing is wrong.{n}Especially when I can see right through it.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14135,7 +14135,7 @@
  {
   "id": "m4_1264",
   "jp": "　{x00}君、今日{n}は本当に楽しかった{n}ね。{n}　先生、久しぶりに{n}遊園地なんて行った{n}けど、あらためて面{n}白いと思ったわ。{n}　何だか子供の頃に{n}もどったみたい。{n}　そんな気持ちにさ{n}せてくれる遊園地っ{n}て本当にいいよね。",
-  "en": "{x00}-kun, today was really fun, wasn't it?{n}It was my first amusement park in ages, and I remembered how great they are.{n}I felt like a child again.{n}It's so nice that they can make you feel that way.",
+  "en": "{x00}-kun, today was really fun, wasn't it?{n}I hadn't been to an amusement park in ages. It reminded me how great they are.{n}I felt like a child again.{n}It's so nice that they can make you feel that way.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14146,7 +14146,7 @@
  {
   "id": "m4_1265",
   "jp": "　{x00}君、今日{n}は本当に楽しかった{n}ね。{n}　先生、久しぶりに{n}遊園地なんて行った{n}けど、あらためて面{n}白いと思ったわ。{n}　何だか子供の頃に{n}もどったみたい。{n}　そんな気持ちにさ{n}せてくれる遊園地っ{n}て本当にいいよね。",
-  "en": "{x00}-kun, today was really fun, wasn't it?{n}It was my first amusement park in ages, and I remembered how great they are.{n}I felt like a child again.{n}It's so nice that they can make you feel that way.",
+  "en": "{x00}-kun, today was really fun, wasn't it?{n}I hadn't been to an amusement park in ages. It reminded me how great they are.{n}I felt like a child again.{n}It's so nice that they can make you feel that way.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14157,7 +14157,7 @@
  {
   "id": "m4_1266",
   "jp": "　{x00}君、今日{n}は楽しかったね。{n}　先生、久しぶりに{n}遊園地なんて行った{n}けど、あらためて面{n}白いと思ったわ。{n}　そんな気持ちにさ{n}せてくれる遊園地っ{n}て本当にいいよね。",
-  "en": "{x00}-kun, today was fun, wasn't it?{n}It was my first amusement park in ages, and I remembered how great they are.{n}It's so nice that they can make you feel that way.",
+  "en": "{x00}-kun, today was fun, wasn't it?{n}I hadn't been to an amusement park in ages. It reminded me how great they are.{n}It's so nice that they can make you feel that way.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14355,7 +14355,7 @@
  {
   "id": "m4_1284",
   "jp": "　やっぱり{x00}{n}君もそう思う？{n}　実は結構自信あっ{n}たのよあの曲。",
-  "en": "You think so too, {x00}-kun?{n}I was actually pretty sure of that song.",
+  "en": "You think so too, {x00}-kun?{n}I was pretty confident with that one.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14641,7 +14641,7 @@
  {
   "id": "m4_1310",
   "jp": "　たまにはってとこ{n}ろが{x00}君らし{n}いわね。じゃあたま{n}に行きましょうね。",
-  "en": "\"Once in a while\" is so like you, {x00}-kun. Then once in a while, let's go.",
+  "en": "\"Once in a while\" is so like you, {x00}-kun. Once in a while it is, then.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14696,7 +14696,7 @@
  {
   "id": "m4_1315",
   "jp": "数学は先生のせいです。",
-  "en": "My math is your fault, Sensei.",
+  "en": "It's your fault I'm bad at math, Sensei.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14795,7 +14795,7 @@
  {
   "id": "m4_1324",
   "jp": "　やっと期末テスト{n}が終わったね。{n}　ウチの学校って、{n}テスト終了後すぐに{n}結果がでるでしょ。{n}　実はあれって大変{n}な作業なのよ。{n}　なにがすごいって{n}言うと、実は教頭先{n}生まで採点してるの{n}よ。{x00}君、知{n}らなかったでしょ。",
-  "en": "Final exams are over at last.{n}You know how our school gives results right after the tests?{n}That's a huge job, actually.{n}Best of all, even the vice-principal grades papers! Bet you didn't know that, {x00}-kun.",
+  "en": "Final exams are over at last.{n}You know how our school gives results right after the tests?{n}That's a huge job, actually.{n}And get this: even the vice-principal grades papers! Bet you didn't know that, {x00}-kun.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14806,7 +14806,7 @@
  {
   "id": "m4_1325",
   "jp": "　やっと期末テスト{n}が終わったね。{n}　ウチの学校って、{n}テスト終了後すぐに{n}結果がでるでしょ。{n}　実はあれって大変{n}な作業なのよ。{n}　なにがすごいって{n}言うと、実は教頭先{n}生まで採点してるの{n}よ。",
-  "en": "Final exams are over at last.{n}You know how our school gives results right after the tests?{n}That's a huge job, actually.{n}Best of all, even the vice-principal grades papers!",
+  "en": "Final exams are over at last.{n}You know how our school gives results right after the tests?{n}That's a huge job, actually.{n}And get this: even the vice-principal grades papers!",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14861,7 +14861,7 @@
  {
   "id": "m4_1330",
   "jp": "順位も全員分張り出されるのは嫌だな。",
-  "en": "I don't like how they post everyone's rank, either.",
+  "en": "I hate that they post everyone's ranks, too.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14905,7 +14905,7 @@
  {
   "id": "m4_1334",
   "jp": "　それもそうよね。{n}　１学期の資料を読{n}んだけど、お世辞に{n}も上がってないぞ。",
-  "en": "Good point.{n}I saw your first-term file. Frankly, mister, you haven't gone up.",
+  "en": "Good point.{n}I saw your first-term file. Frankly, mister, you haven't moved up.",
   "max": null,
   "box": "response",
   "status": "done",

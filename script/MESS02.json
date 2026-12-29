@@ -109,7 +109,7 @@
  {
   "id": "m2_0009",
   "jp": "{tab}  息切れしてしまったな。",
-  "en": "{tab}  All I got out of that was out of breath.",
+  "en": "{tab}  Now I'm all out of breath.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -265,7 +265,7 @@
  {
   "id": "m2_0022",
   "jp": "{x00}（息切れしてしまったな。",
-  "en": "{x00}: (All I got out of that was out of breath.)",
+  "en": "{x00}: (Now I'm all out of breath.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -337,7 +337,7 @@
  {
   "id": "m2_0028",
   "jp": "{x00}（今日は道路工事のアルバイトだ。",
-  "en": "{x00}: (Today I've got my road work job.)",
+  "en": "{x00}: (I'm doing road work today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -349,7 +349,7 @@
  {
   "id": "m2_0029",
   "jp": "{x00}（今日は警備員のアルバイトだ。",
-  "en": "{x00}: (Today I've got my security guard job.)",
+  "en": "{x00}: (I've got a shift as a security guard today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -361,7 +361,7 @@
  {
   "id": "m2_0030",
   "jp": "{x00}（今日はファーストフードの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my fast food job.)",
+  "en": "{x00}: (I've got a shift at the fast food place today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -373,7 +373,7 @@
  {
   "id": "m2_0031",
   "jp": "{x00}（今日は喫茶店のアルバイトだ。",
-  "en": "{x00}: (Today I've got my coffee shop job.)",
+  "en": "{x00}: (I've got a shift at the coffee shop today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -385,7 +385,7 @@
  {
   "id": "m2_0032",
   "jp": "{x00}（今日はレンタルビデオの{n}　　　　　アルバイトだ。",
-  "en": "{x00}: (Today I've got my video rental job.)",
+  "en": "{x00}: (I've got a shift at the video rental store today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -409,7 +409,7 @@
  {
   "id": "m2_0034",
   "jp": "{x00}（なんとか、病気が治ったぞ。{n}　　　　　明日からは健康に気を付けよう。",
-  "en": "{x00}: (Well, I managed to shake that bug. From tomorrow on, I'm taking care of my health.)",
+  "en": "{x00}: (Well, I managed to shake that bug. Starting tomorrow, I'd better take care of my health.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -457,7 +457,7 @@
  {
   "id": "m2_0038",
   "jp": "{x00}（これで、勉強はバッチリなはず。{n}　　　　　帰って早速勉強だ！{k}{n}{x00}（よし、これで問題点は解決した！",
-  "en": "{x00}: (With this, my studies should be all set. Straight home to hit the books!){k}{n}{x00}: (All right, that clears up all my problem spots!)",
+  "en": "{x00}: (With this, I should have my studies covered. Time to head home and hit the books!){k}{n}{x00}: (All right, that clears up everything I was stuck on!)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -469,7 +469,7 @@
  {
   "id": "m2_0039",
   "jp": "{x00}（やっぱり、日本男児たるもの身の{n}　　　　　清潔も考えないと・・・。{k}{n}{x00}（なんだか、顔がしまったような気{n}　　　　　がする。",
-  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (I don't know why, but my face feels kind of firmer.)",
+  "en": "{x00}: (A true son of Japan really ought to give some thought to personal hygiene, too...){k}{n}{x00}: (Somehow, I feel like my face looks a little sharper.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -505,7 +505,7 @@
  {
   "id": "m2_0042",
   "jp": "巣鴨「今、あなたは幻想世界の住人です。{n}　　　いいですか？{n}　　　幻想世界の住人ですよ。{k}{n}巣鴨「そして、あなたは世界の果てに向かっ{n}　　　ています。{k}{n}巣鴨「え、どうしてって？{n}　　　さあ、どうしてでしょうね。{k}{n}巣鴨「あなたが人を殺したから？{n}　　　人を裏切ったから？{n}　　　まあ、理由なんてどうでもいいわ。{k}{n}巣鴨「大きく広がる草原を懸命に走っている{n}　　　と、あなたの目の前の道が２つに分か{n}　　　れていました。{k}{n}巣鴨「片方は街へ、もう片方は山へ続いてい{n}　　　るの。{n}　　　あなたはどちらに向かうかしら？",
-  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you ran for all you were worth across a vast, open plain, the road before you split in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
+  "en": "Sugamo: You are now a dweller in a world of fantasy. Do you understand? A dweller in a world of fantasy.{k}{n}Sugamo: And you are making your way to the very ends of that world.{k}{n}Sugamo: Hm? Why, you ask? Well now, I wonder why.{k}{n}Sugamo: Because you killed someone? Because you betrayed someone? Oh, the reason hardly matters.{k}{n}Sugamo: As you run for all you are worth across a vast, open plain, the road before you splits in two.{k}{n}Sugamo: One way leads to a town, the other to the mountains. Which would you head for, I wonder?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -685,7 +685,7 @@
  {
   "id": "m2_0057",
   "jp": "巣鴨「あなたが、石の家に駆け寄ってみると{n}　　　実は誰もいない家だったの。{n}　　　中は荒れはて、ドアもなかったわ。{k}{n}巣鴨「あなたが家の中に入っていくと、机の{n}　　　上にある一冊の本を見つけたの。{k}{n}巣鴨「あなたは、その本に引き込まれるよう{n}　　　に読んでしまったの。{k}{n}巣鴨「その本の内容はどんな物だった？",
-  "en": "Sugamo: You ran up to the stone house, only to find nobody there. Inside it lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
+  "en": "Sugamo: You ran up to the stone house, only to find nobody there. The inside lay in ruins, without so much as a door.{k}{n}Sugamo: You stepped inside, and there on the desk you found a single book.{k}{n}Sugamo: You read it as though it were drawing you in.{k}{n}Sugamo: What sort of book was it?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -889,7 +889,7 @@
  {
   "id": "m2_0074",
   "jp": "巣鴨「あなたには、あこがれている人がいる{n}　　　みたいね。{n}　　　学校内の年上。{k}{n}巣鴨「でも３年生ではないみたい。{n}　　　そんな・・・、もしかして。{n}　　　えっ、でも私の占いは絶対のはず。{k}{n}巣鴨「何か相談があったら、土曜日に実習棟{n}　　　へ来てね。{n}　　　いつでも待ってるから。",
-  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my fortunes are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
+  "en": "Sugamo: It would seem there is someone you long for. Someone older than you, here at school.{k}{n}Sugamo: And yet not a third-year, it seems. No... It couldn't be... Oh, but my readings are never wrong.{k}{n}Sugamo: Should you ever need advice, come to the Practical Arts Wing on a Saturday. I'm always waiting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -973,7 +973,7 @@
  {
   "id": "m2_0081",
   "jp": "巣鴨「そうねぇ、彼女のあなたに対する感情{n}　　　は完ぺきよ。{n}　　　本当、文句はないわね。",
-  "en": "Sugamo: Let me see... Her feelings for you are perfect. Truly, I can find no fault with them.",
+  "en": "Sugamo: Let me see... Her feelings for you could not be better. Truly, I can find no fault with them.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -997,7 +997,7 @@
  {
   "id": "m2_0083",
   "jp": "巣鴨「彼女の感情は・・・最悪ね。{n}　　　何か彼女の気に障ることでもしたのか{n}　　　しら？{k}{n}巣鴨「胸に手を当てて考えてみる必要がある{n}　　　わね。",
-  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you place a hand on your heart and think it over.",
+  "en": "Sugamo: Her feelings are... simply dreadful. Did you do something to offend her, perhaps?{k}{n}Sugamo: I suggest you take a good, hard look at yourself.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1273,7 +1273,7 @@
  {
   "id": "m2_0106",
   "jp": "川崎「こんな所で何やってんだよ。{n}　　　まさか、俺に会いに来たなんて言うん{n}　　　じゃないだろうな。{k}{n}川崎「俺はおまえになんて用もなければ会い{n}　　　たくもないんだ。",
-  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure ain't got any wish to see you.",
+  "en": "Kawasaki: What're you doin' in a place like this? You better not say you came to see me.{k}{n}Kawasaki: I got no business with you, and I sure don't wanna see your face.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1357,7 +1357,7 @@
  {
   "id": "m2_0113",
   "jp": "綾瀬「あれっ、{x00}。{n}　　　こんな所で何やってるんだよ。{k}{n}綾瀬「ホントにお前って暇そうだな。{n}　　　時々その性格がうらやましく思えてく{n}　　　るよ。",
-  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that about ya.",
+  "en": "Ayase: Huh? {x00}? What're ya up to over here?{k}{n}Ayase: Man, you really do look like you've got nothin' to do. Sometimes I kinda envy that easygoin' streak of yours.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1369,7 +1369,7 @@
  {
   "id": "m2_0114",
   "jp": "両国「オッス！{n}　　　{x00}、体鍛えてるか？{k}{n}両国「お前もちゃんとトレーニングさえすれ{n}　　　ば、俺のようにたくましい男になれる{n}　　　ぜ！{k}{n}両国「今から俺と一緒に筋トレするか。",
-  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a hunk of man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
+  "en": "Ryogoku: YO, {x00}! You keeping that body in shape?{k}{n}Ryogoku: Train right, and you can be a big, strapping man just like me!{k}{n}Ryogoku: How about you and me go pump some iron right now?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1381,7 +1381,7 @@
  {
   "id": "m2_0115",
   "jp": "神楽坂「ハロー、{x00}。{n}　　　　あなた、こんな所で何してんの？{k}{n}神楽坂「暇なんでしょ？{n}　　　　もし良かったらちょっと手伝ってく{n}　　　　れないかな。{k}{n}神楽坂「あっキミ、美女の前でエスケープは{n}　　　　いけないなぁ。",
-  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No escape in front of a beautiful woman!",
+  "en": "Kagurazaka: Hello, {x00}! What are you doing in a place like this?{k}{n}Kagurazaka: You're free, right? How about giving me a little hand here?{k}{n}Kagurazaka: Ah-ah, baby! No making your escape in front of a beautiful woman!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1393,7 +1393,7 @@
  {
   "id": "m2_0116",
   "jp": "新橋「あれっ、{x00}君。{n}　　　こんな所で何をしているの？{k}{n}新橋「もしかして、私に会いに来たの？{k}{n}新橋「残念だけど今はあなたの相手をしてる{n}　　　程、私は暇じゃないの。{k}{n}新橋「それじゃあまたね。",
-  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm on the clock. No time to keep you company.{k}{n}Shinbashi: Catch you later!",
+  "en": "Shinbashi: Hm? {x00}-kun. What's the story? What are you doing here?{k}{n}Shinbashi: Don't tell me you came to see me?{k}{n}Shinbashi: Sorry, but I'm swamped. No time to keep you company right now.{k}{n}Shinbashi: Catch you later!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1405,7 +1405,7 @@
  {
   "id": "m2_0117",
   "jp": "幕張「やあ、{x00}君。{n}　　　今日はいいものを見せてあげよう。{k}{n}幕張「えっ、何かって？{n}　　　今流行の少女漫画さ。{k}{n}幕張「え、今はいいって？{n}　　　じゃあ今度部室に来たときにでも見せ{n}　　　てあげようじゃないか。",
-  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Behold! The girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
+  "en": "Makuhari: Ah, {x00}-kun! Today I shall show you something truly wonderful.{k}{n}Makuhari: What is it, you ask? Why, none other than the girls' manga that's all the rage right now!{k}{n}Makuhari: Oh, not just now? Then I shall show it to you the next time you visit our clubroom, my friend!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1441,7 +1441,7 @@
  {
   "id": "m2_0120",
   "jp": "羽田「{x00}さん、こんにちは。{n}　　　今年もあと少しで終わってしまいます{n}　　　ね。{k}{n}羽田「私の高校生活も、あと数ヶ月。{n}　　　ちょっぴり、さみしい気がします。",
-  "en": "Haneda: Good day, {x00}-san. This year, too, will be over in just a little while.{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
+  "en": "Haneda: Good day, {x00}-san. The year will be over in just a little while, will it not?{k}{n}Haneda: Only a few months remain of my high school life. I must confess, it makes me the tiniest bit sad.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1465,7 +1465,7 @@
  {
   "id": "m2_0122",
   "jp": "川崎「なんだよ、俺に何か用でもあるのか？{k}{n}川崎「でも、俺はお前に用はない。{k}{n}川崎「わかったらとっとと神聖なフィールド{n}　　　から消えろよ。",
-  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
+  "en": "Kawasaki: What? You want something with me?{k}{n}Kawasaki: 'Cause I don't want nothin' to do with you.{k}{n}Kawasaki: Got that? Then get lost. This field is sacred ground.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1645,7 +1645,7 @@
  {
   "id": "m2_0137",
   "jp": "幕張「{x00}君。{n}　　　僕ね、最近とっても可愛い子を見つけ{n}　　　たんだ。{k}{n}幕張「その子は神谷さんっていって、一年生{n}　　　なんだけどとっても可愛いんだ。{n}　　　でも、僕には関係ないけどね。",
-  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. Only a first-year, and yet so very cute! N-Not that it's any concern of mine, of course.",
+  "en": "Makuhari: {x00}-kun! I have recently discovered the most adorable girl.{k}{n}Makuhari: Her name is Kamiya-san. She's a first-year, and oh, so very cute! N-Not that it's any concern of mine, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1861,7 +1861,7 @@
  {
   "id": "m2_0155",
   "jp": "九段「神谷さんって元気ですわね。{k}{n}九段「いつまでもあの元気を保っていて欲し{n}　　　いものですわ。{k}{n}九段「神谷さんを見ていると私まで元気にな{n}　　　ってしまいます。",
-  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find myself growing lively as well.",
+  "en": "Kudan: Kamiya-san is so full of life, is she not?{k}{n}Kudan: I do hope that she will always keep that liveliness of hers.{k}{n}Kudan: Merely watching Kamiya-san, I find my own spirits lifted as well.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1921,7 +1921,7 @@
  {
   "id": "m2_0160",
   "jp": "神保「やあ、{x00}君。{n}　　　君は武蔵野さんが好きなのかい？{k}{n}神保「なぁに、隠さなくてもわかってるよ。{n}　　　君と僕の仲じゃないか。{k}{n}神保「何かいい情報があったら教えてあげる{n}　　　よ。",
-  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We go back a ways, you and I.{k}{n}Jinbo: If I come across any good information, I'll let you know.",
+  "en": "Jinbo: Say, {x00}-kun. Do you have a thing for Musashino-san?{k}{n}Jinbo: Oh, no need to hide it. I can tell. We're pals, aren't we?{k}{n}Jinbo: If I come across any good information, I'll let you know.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -1945,7 +1945,7 @@
  {
   "id": "m2_0162",
   "jp": "吉祥寺「おや、{x00}君。{n}　　　　最近、武蔵野さんと仲がいいみたい{n}　　　　だね。{k}{n}吉祥寺「でも、それは君が幼なじみであるか{n}　　　　らであって、決して好意を持ってい{n}　　　　るわけではない。{k}{n}吉祥寺「彼女の目を見ればわかるよ。",
-  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she is fond of you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
+  "en": "Kichijoji: Well now, {x00}-kun. You and Musashino-san seem to be getting along rather well of late.{k}{n}Kichijoji: But that is merely because you are her childhood friend. It is by no means because she has feelings for you.{k}{n}Kichijoji: One look into her eyes, and I can tell.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2089,7 +2089,7 @@
  {
   "id": "m2_0174",
   "jp": "吉祥寺「{x00}君。{n}　　　　どうやら武蔵野さんは神保君のこと{n}　　　　が好きらしい。{k}{n}吉祥寺「結局、彼女の瞳には君も、僕も映っ{n}　　　　ていなかったのか。",
-  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, neither you nor I was ever reflected in those eyes of hers.",
+  "en": "Kichijoji: {x00}-kun. It would appear that Musashino-san is in love with Jinbo-kun.{k}{n}Kichijoji: Alas, in the end, she had eyes for neither you nor me.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2113,7 +2113,7 @@
  {
   "id": "m2_0176",
   "jp": "神保「{x00}君。{n}　　　友情と恋とは両立できなかったみたい{n}　　　だ。{k}{n}神保「そのことについては謝らせてくれ。{n}　　　でも彼女はゆずれない。{n}　　　今の僕には彼女が必要なんだ。",
-  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: Let me apologize for that much. But I can't give her up. Right now, I need her.",
+  "en": "Jinbo: {x00}-kun. It looks like friendship and love couldn't go together after all.{k}{n}Jinbo: For that, I owe you an apology. But I can't give her up. Right now, I need her.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2233,7 +2233,7 @@
  {
   "id": "m2_0186",
   "jp": "国立「{x00}先輩！{n}　　　いい加減に羽田先輩に付きまとうのは{n}　　　やめて下さい。{k}{n}国立「いい加減にしないと私達、羽田親衛隊{n}　　　が黙っていませんよ。",
-  "en": "Kunitachi: {x00}-senpai! Kindly put an end to this trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
+  "en": "Kunitachi: {x00}-senpai! Enough is enough. Kindly stop trailing around after Haneda-senpai.{k}{n}Kunitachi: If you do not, we of the Haneda Honor Guard shall not sit idly by.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2269,7 +2269,7 @@
  {
   "id": "m2_0189",
   "jp": "両国「よっ、親友！{n}　　　体鍛えてるか？{k}{n}両国「そう言えばお前の好きな羽田のことで{n}　　　な、いい情報をつかんだぞ。{k}{n}両国「どうやら、あの羽田。{n}　　　恋占いが好きだって話だぜ。",
-  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Speaking of which, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
+  "en": "Ryogoku: Yo, best buddy! You been working out?{k}{n}Ryogoku: Oh yeah, I got a hot tip on that Haneda you're so crazy about!{k}{n}Ryogoku: Turns out she's really into love fortunes, man!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2353,7 +2353,7 @@
  {
   "id": "m2_0196",
   "jp": "巣鴨「ねえ、{x00}君。{k}{n}巣鴨「この前、放課後に羽田さん見かけたん{n}　　　だけど、なんだか思いつめた顔をして{n}　　　いたわよ。{k}{n}巣鴨「そうそう。話は変わるけど、羽田さん{n}　　　から不思議な波動を感じるの。{k}{n}巣鴨「もちろん、私の直感だけどね。",
-  "en": "Sugamo: Tell me, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
+  "en": "Sugamo: A moment, {x00}-kun.{k}{n}Sugamo: I saw Haneda-san after school the other day, and she wore such a brooding look.{k}{n}Sugamo: Ah, yes. On another subject, I sense strange vibrations coming from Haneda-san.{k}{n}Sugamo: Merely my intuition, of course.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2485,7 +2485,7 @@
  {
   "id": "m2_0207",
   "jp": "新橋「あ、ちょっと待って。{n}　　　{x00}君、最近は誰の情報を集めて{n}　　　るのかしら？{k}{n}新橋「何か禁じられた愛ってやつの予感がす{n}　　　るんだけどなぁ。{k}{n}新橋「面白そうだから私もしばらくは赤坂先{n}　　　生のことを調べてみるけどね。",
-  "en": "Shinbashi: Hold it right there! {x00}-kun, whose information are you gathering these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
+  "en": "Shinbashi: Hold it right there! {x00}-kun, who've you been asking around about these days?{k}{n}Shinbashi: My nose for news smells a forbidden love.{k}{n}Shinbashi: Sounds juicy. I think I'll do some digging on Akasaka-sensei myself for a while.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2605,7 +2605,7 @@
  {
   "id": "m2_0217",
   "jp": "羽田「{x00}さん。{n}　　　赤坂先生、今度お見合いするそうよ。{k}{n}羽田「でも諦めてはいけません。{n}　　　頑張ればきっと先生も気付いてくれる{n}　　　はずですわ。{k}{n}羽田「私も応援しますから頑張ってください{n}　　　ね。",
-  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to notice you.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
+  "en": "Haneda: {x00}-san. I am told that Akasaka-sensei is to have an arranged marriage meeting.{k}{n}Haneda: But you must not give up. If you do your best, I am sure that she will come to realize how you feel.{k}{n}Haneda: I shall be cheering for you as well, so please do your very best.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -2816,7 +2816,7 @@
  {
   "id": "m2_0235",
   "jp": "武蔵野「お父さんが脱サラしちゃって、{n}　　　　こっちに戻ってきたの。",
-  "en": "Musashino: Dad went and quit his company job, so we moved back here.",
+  "en": "Musashino: Dad went and quit his office job, so we moved back here.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3124,7 +3124,7 @@
  {
   "id": "m2_0263",
   "jp": "武蔵野「ふーん残念。{n}　　　　本当はちょっぴり自信があったんだ{n}　　　　けど・・・。{k}{n}武蔵野「なぁーんて、嘘だよ。{n}　　　　さっき新聞記者の人に言われたの。{k}{n}武蔵野「この武蔵野様を驚かそうなんて、{n}　　　　３年は早いわね。{k}{n}武蔵野「そうだなぁ、この代償はケーキ食べ{n}　　　　放題に値するよ。{k}{n}武蔵野「さぁ、行こう！{n}　　　　どこって決まってるじゃない！{k}{n}武蔵野「ケーキ屋さんに直行だよ。{k}{n}武蔵野「もちろん、キミのおごりでね。{n}　　　　今、着替えてくるから待っててね。",
-  "en": "Musashino: Hmm, too bad. To tell the truth, I was feeling a teeny bit confident, too...{k}{n}Musashino: Just kidding! A newspaper reporter told me a minute ago.{k}{n}Musashino: You're three years too early to pull one over on the great Musashino-sama.{k}{n}Musashino: Let's see... I'd say the price for that is all the cake I can eat.{k}{n}Musashino: C'mon, let's go! Where? Isn't it obvious?{k}{n}Musashino: Straight to the cake shop! Your treat, of course. I'll go get changed, so wait right here.",
+  "en": "Musashino: Hmm, too bad. To tell the truth, I was feeling a teeny bit confident, too...{k}{n}Musashino: Just kidding! A newspaper reporter told me a minute ago.{k}{n}Musashino: You'll need another three years of practice to fool the great Musashino-sama!{k}{n}Musashino: Let's see... I'd say you owe me all the cake I can eat for that.{k}{n}Musashino: C'mon, let's go! Where? Isn't it obvious?{k}{n}Musashino: Straight to the cake shop!{k}{n}Musashino: Your treat, of course. I'll go get changed, so wait right here.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3179,7 +3179,7 @@
  {
   "id": "m2_0268",
   "jp": "武蔵野「やぁ、{x00}君！{n}　　　　明日は球技大会だね。{n}　　　　練習、がんばってる？{k}{n}武蔵野「でも、残念だったね。{k}{n}武蔵野「ウチの学校、クラス別でチームを編{n}　　　　成しているから同じチームになれな{n}　　　　いんだよね。{k}{n}武蔵野「あーあ、キミとのバッテリーだった{n}　　　　ら明日は絶対勝ち進めるのになぁ。{k}{n}武蔵野「え、それは小学校の時の話だって？{n}　　　　まあ、そうだけどね・・・。{n}　　　　でも私の腕は鈍ってないからね。{k}{n}武蔵野「あっ、そうだ。{n}　　　　私が、特別に少しだけ練習を手伝っ{n}　　　　てあげようか？{k}{n}武蔵野「とりあえず、キャッチボールでもし{n}　　　　ようよ！",
-  "en": "Musashino: Hey, {x00}-kun! The sports tournament's tomorrow. Are you practicing hard?{k}{n}Musashino: It's a shame, though.{k}{n}Musashino: Our school makes up the teams by class, so you and I can't be on the same one.{k}{n}Musashino: Aww, if you and I were pitcher and catcher, we'd win our way through tomorrow for sure.{k}{n}Musashino: What, that was back in elementary school? Well, yeah, true... But I haven't lost my touch, you know.{k}{n}Musashino: Oh, I know! How about I help you practice a little, as a special favor?{k}{n}Musashino: C'mon, let's play some catch for starters!",
+  "en": "Musashino: Hey, {x00}-kun! The sports tournament's tomorrow. Are you practicing hard?{k}{n}Musashino: It's a shame, though.{k}{n}Musashino: Our school makes up the teams by class, so you and I can't be on the same one.{k}{n}Musashino: Aww, if you and I were pitcher and catcher, we'd sail through tomorrow's games for sure.{k}{n}Musashino: What, that was back in elementary school? Well, yeah, true... But I haven't lost my touch, you know.{k}{n}Musashino: Oh, I know! How about I help you practice a little, as a special favor?{k}{n}Musashino: C'mon, let's play some catch for starters!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3201,7 +3201,7 @@
  {
   "id": "m2_0270",
   "jp": "「しょうがないな、やってやるよ」",
-  "en": "\"Oh, all right. I'll play with you.\"",
+  "en": "\"Oh, all right. I'll humor you.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3223,7 +3223,7 @@
  {
   "id": "m2_0272",
   "jp": "「クラスが違うのに・・・気になるよ」",
-  "en": "\"We're in different classes... It bugs me.\"",
+  "en": "\"We're in different classes... Is that okay?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3388,7 +3388,7 @@
  {
   "id": "m2_0287",
   "jp": "武蔵野「おはよう、{x00}君。{n}　　　　今日は待ちに待った球技大会だね。{k}{n}武蔵野「よーし、今までの練習の成果を{n}　　　　出すぞー！！{k}{n}武蔵野「・・・あっ、そう言えば見た？{n}　　　　対戦クラスの組み合わせ表。{k}{n}武蔵野「体育館の壁に張ってあったけど、キ{n}　　　　ミのクラスとは決勝まで当たらない{n}　　　　の。{k}{n}武蔵野「ウチのクラス、今回は優勝を狙って{n}　　　　るみたいよ。{k}{n}武蔵野「男子ったら、気合充分みたいだし。{n}　　　　ところで、キミのクラスはどう？",
-  "en": "Musashino: Morning, {x00}-kun. It's the sports tournament at last! I've been waiting for this.{k}{n}Musashino: All right, time to show what all that practice was for!{k}{n}Musashino: ...Oh, that reminds me, did you see it? The chart of which classes play each other.{k}{n}Musashino: It was up on the gym wall. We won't run into your class until the finals.{k}{n}Musashino: Sounds like my class is out to win the whole thing this time.{k}{n}Musashino: The boys are all fired up, too. So, how's your class looking?",
+  "en": "Musashino: Morning, {x00}-kun. It's the sports tournament at last! I've been waiting for this.{k}{n}Musashino: All right, time to show what all that practice was for!{k}{n}Musashino: ...Oh, that reminds me, did you see the tournament bracket?{k}{n}Musashino: It was up on the gym wall. We won't run into your class until the finals.{k}{n}Musashino: Sounds like my class is out to win the whole thing this time.{k}{n}Musashino: The boys are all fired up, too. So, how's your class looking?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3421,7 +3421,7 @@
  {
   "id": "m2_0290",
   "jp": "「うーん、僕自身はいいんだけど、他がね」",
-  "en": "\"Well, I'm fine. It's the others, you see...\"",
+  "en": "\"Well, I can hold my own. The others, though...\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3498,7 +3498,7 @@
  {
   "id": "m2_0297",
   "jp": "武蔵野「やっぱり、ウチのクラスの敵じゃな{n}　　　　かったみたいね。{k}{n}武蔵野「なんて言ったって、ピッチャーはこ{n}　　　　の私なんだから。{k}{n}{x00}「え、そうだったの？{k}{n}武蔵野「あれ、言わなかったっけ？",
-  "en": "Musashino: Looks like they were no match for my class after all.{k}{n}Musashino: But then, what do you expect? The pitcher is yours truly!{k}{n}{x00}: Huh? You were pitching?{k}{n}Musashino: Oh, didn't I tell you?",
+  "en": "Musashino: Just like I figured, nobody's been a match for my class.{k}{n}Musashino: But then, what do you expect? The pitcher is yours truly!{k}{n}{x00}: Huh? You were pitching?{k}{n}Musashino: Oh, didn't I tell you?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3509,7 +3509,7 @@
  {
   "id": "m2_0298",
   "jp": "「実は人手が足りなかったとか」",
-  "en": "\"Let me guess, they were short of people?\"",
+  "en": "\"Let me guess, you were short on players?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3575,7 +3575,7 @@
  {
   "id": "m2_0304",
   "jp": "武蔵野「そんなことできるわけないでしょ。{k}{n}{x00}「だったら大リーグ・・・。{k}{n}武蔵野「もういいって。{n}　　　　今日はそういうネタは勘弁なの。{k}{n}武蔵野「まぁ決勝戦のほうでこの私の実力を{n}　　　　見ててよね。",
-  "en": "Musashino: Like anyone could actually do that!{k}{n}{x00}: Then how about a Major League Mirac--{k}{n}Musashino: Okay, enough! No more of those gags today, please.{k}{n}Musashino: Anyway, watch the finals and you'll see how good I am.",
+  "en": "Musashino: Like anyone could actually do that!{k}{n}{x00}: Then how about the Major League...{k}{n}Musashino: Okay, enough! No more of those gags today, please.{k}{n}Musashino: Anyway, watch the finals and you'll see how good I am.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3685,7 +3685,7 @@
  {
   "id": "m2_0314",
   "jp": "「ちょっとした広場」",
-  "en": "\"A little clearing I know.\"",
+  "en": "\"A little clearing.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -3817,7 +3817,7 @@
  {
   "id": "m2_0326",
   "jp": "武蔵野「あら、失礼ね。{n}　　　　私、小学校高学年の時にはお弁当は{n}　　　　自分で作ってたわよ。{k}{n}{x00}「あ、本当だ・・・。{n}　　　　　ずいぶん、美味しいや。{k}{n}武蔵野「でしょう・・・。{n}　　　　少しは見直した？{k}{n}{x00}（僕達がお弁当を食べていると、{n}　　　　　吉祥寺の奴がやってきた。",
-  "en": "Musashino: Well, that's rude! I was already making my own lunches in the upper grades of elementary school.{k}{n}{x00}: Oh, you're right... This is really good.{k}{n}Musashino: Isn't it...? Think a little more of me now?{k}{n}{x00}: (While we were eating our lunch, along came Kichijoji.)",
+  "en": "Musashino: Well, that's rude! I was already making my own lunches by the end of elementary school.{k}{n}{x00}: Oh, you're right... This is really good.{k}{n}Musashino: Isn't it...? Think a little more of me now?{k}{n}{x00}: (While we were eating our lunch, along came Kichijoji.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3894,7 +3894,7 @@
  {
   "id": "m2_0333",
   "jp": "武蔵野「誰が－僕の－よっ。{n}　　　　相変わらず勝手なことばかり言って{n}　　　　るわね。{k}{n}武蔵野「本当にもう、{x00}君にしても、{n}　　　　吉祥寺君にしても、男の子ってどう{n}　　　　してこうなのかな。{k}{n}武蔵野「でも、{x00}君の場合は特別かな{n}　　　　なーんてね。{k}{n}武蔵野「さっ、早くお弁当を食べましょ。{k}{n}武蔵野「ほら、吉祥寺君もいじけてないで、{n}　　　　早く食べちゃいましょ。",
-  "en": "Musashino: What do you mean, \"my Musashino-san\"!? There you go again, saying whatever you please.{k}{n}Musashino: Honestly, {x00}-kun and Kichijoji-kun both. Why are boys always like this?{k}{n}Musashino: But maybe you're a special case, {x00}-kun... Just kidding!{k}{n}Musashino: C'mon, let's hurry up and eat.{k}{n}Musashino: You too, Kichijoji-kun. Quit sulking and let's finish our lunch.",
+  "en": "Musashino: What do you mean, \"my Musashino-san\"!? There you go again, saying whatever you please.{k}{n}Musashino: Honestly, first you, {x00}-kun, and now Kichijoji-kun. Why are boys always like this?{k}{n}Musashino: But maybe you're a special case, {x00}-kun... Just kidding!{k}{n}Musashino: C'mon, let's hurry up and eat.{k}{n}Musashino: You too, Kichijoji-kun. Quit sulking and let's finish our lunch.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3960,7 +3960,7 @@
  {
   "id": "m2_0339",
   "jp": "武蔵野「誰が－僕の－よっ。{n}　　　　相変わらず勝手なことばかり言って{n}　　　　るわね。{k}{n}武蔵野「吉祥寺君。{n}　　　　いま、食事中なんだから、後でね。{k}{n}武蔵野「さっ、早くお弁当をたべましょ。",
-  "en": "Musashino: What do you mean, \"my Musashino-san\"!? There you go again, saying whatever you please.{k}{n}Musashino: Kichijoji-kun, we're in the middle of eating, so later, okay?{k}{n}Musashino: C'mon, let's hurry up and have our lunch.",
+  "en": "Musashino: What do you mean, \"my Musashino-san\"!? There you go again, saying whatever you please.{k}{n}Musashino: Kichijoji-kun, we're in the middle of eating, so later, okay?{k}{n}Musashino: C'mon, let's hurry up and finish our lunch.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3971,7 +3971,7 @@
  {
   "id": "m2_0340",
   "jp": "武蔵野「えーっ、ひっどーい。{n}　　　　全然無理になんか誘ってないよ！{n}　　　　{x00}君、幻滅したわ。",
-  "en": "Musashino: Whaaat? That's so mean! I didn't force you into anything! I've lost all respect for you, {x00}-kun.",
+  "en": "Musashino: Whaaat? That's so mean! I didn't force you into anything! I'm so disappointed in you, {x00}-kun.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -3982,7 +3982,7 @@
  {
   "id": "m2_0341",
   "jp": "吉祥寺「{x00}君、人に責任を押しつける{n}　　　　のは、男として失格だぞ。",
-  "en": "Kichijoji: {x00}-kun, a man who pushes the blame onto others is no man at all.",
+  "en": "Kichijoji: {x00}-kun, a man who shifts the blame onto others is no man at all.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4224,7 +4224,7 @@
  {
   "id": "m2_0363",
   "jp": "{x00}（間一髪セーフ！書類のぐらつきを{n}　　　　　押さえつつ、武蔵野さんが倒れない{n}　　　　　ように支えた。{k}{n}武蔵野「あ、危なかったぁ。{n}　　　　ありがとう、{x00}君。{n}　　　　助かったわ。{k}{n}武蔵野「意外と頼りになるじゃない。{n}　　　　ちょっと見直したよ。{n}　　　　ごめんね、早く終わらせよっか。{k}{n}{x00}（そうして雑用は終わった。{n}　　　　　武蔵野さんからの信頼も、少しは{n}　　　　　回復したかな？",
-  "en": "{x00}: (Safe, by a hair! I steadied the wobbling papers and held Musashino-san up so she wouldn't fall.){k}{n}Musashino: Th-That was close. Thanks, {x00}-kun. You saved me.{k}{n}Musashino: You're more dependable than I thought. I think a little more of you now. Sorry about that. Let's hurry and finish up, okay?{k}{n}{x00}: (And so our chores were done. I wonder if I've won back a little of Musashino-san's trust?)",
+  "en": "{x00}: (Safe, by a hair! I steadied the wobbling papers and held Musashino-san up so she wouldn't fall.){k}{n}Musashino: Th-That was close. Thanks, {x00}-kun. You saved me.{k}{n}Musashino: You're more dependable than I thought. You just went up a notch in my book. Sorry about that. Let's hurry and finish up, okay?{k}{n}{x00}: (And so our chores were done. I wonder if I've won back a little of Musashino-san's trust?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4235,7 +4235,7 @@
  {
   "id": "m2_0364",
   "jp": "{x00}（書類が崩れるのを間一髪防いだ。{n}　　　　　武蔵野さんも転ばずに済んだ。{k}{n}武蔵野「ありがとう。{n}　　　　助かったぁ。{k}{n}武蔵野「書類につられて転んじゃう所だった{n}　　　　ね。{k}{n}武蔵野「{x00}君って、頼りになるじゃな{n}　　　　い。{k}{n}武蔵野「ちょっぴり見直しちゃった。{n}　　　　ごめんね、さっさと済ませちゃお。{k}{n}{x00}（手分けして雑用を片づけた。{n}　　　　　これで武蔵野さんも見直してくれ{n}　　　　　たはず。",
-  "en": "{x00}: (I stopped the papers from toppling in the nick of time. Musashino-san managed not to fall, too.){k}{n}Musashino: Thanks. What a relief.{k}{n}Musashino: The papers almost took me down with them.{k}{n}Musashino: You know, {x00}-kun, a girl can count on you.{k}{n}Musashino: I think a teeny bit more of you now. Sorry about that. C'mon, let's get this over with.{k}{n}{x00}: (We split up the work and got the chores done. That must have raised Musashino-san's opinion of me.)",
+  "en": "{x00}: (I stopped the papers from toppling in the nick of time. Musashino-san stayed on her feet, too.){k}{n}Musashino: Thanks. What a relief.{k}{n}Musashino: The papers almost took me down with them.{k}{n}Musashino: You know, {x00}-kun, a girl can count on you.{k}{n}Musashino: Guess I underestimated you a teeny bit. Sorry about that. C'mon, let's get this over with.{k}{n}{x00}: (We split up the work and got the chores done. That must have raised Musashino-san's opinion of me.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4246,7 +4246,7 @@
  {
   "id": "m2_0365",
   "jp": "{x00}（書類はもう絶望的だったから、{n}　　　　　瞬時の判断で武蔵野さんだけでも{n}　　　　　助けることにした。{k}{n}武蔵野「ありがとう。{n}　　　　おかげで転ばずに済んだわ。{n}　　　　でも、書類は全部くずしちゃったね{k}{n}武蔵野「・・・ごめんね。{k}{n}武蔵野「私ったらドジっちゃって。{k}{n}{x00}（手分けして雑用を片づけた。{n}　　　　　今日は疲れちゃったな。",
-  "en": "{x00}: (The papers were already a lost cause, so I made a split-second decision to at least save Musashino-san.){k}{n}Musashino: Thank you. I didn't fall, thanks to you. But we dropped every last one of the papers, huh?{k}{n}Musashino: ...I'm sorry.{k}{n}Musashino: I'm such a klutz.{k}{n}{x00}: (We split up the work and got the chores done. Boy, am I tired today.)",
+  "en": "{x00}: (The papers were already a lost cause, so I made a split-second decision to at least save Musashino-san.){k}{n}Musashino: Thank you. I didn't fall, thanks to you. But the whole stack came down, huh?{k}{n}Musashino: ...I'm sorry.{k}{n}Musashino: I'm such a klutz.{k}{n}{x00}: (We split up the work and got the chores done. Boy, am I tired today.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4279,7 +4279,7 @@
  {
   "id": "m2_0368",
   "jp": "武蔵野「こんにちは！{n}　　　　{x00}君！{n}　　　　これからお昼？{k}{n}武蔵野「良かったら、私が作ったお弁当食べ{n}　　　　てくれないかな？{k}{n}{x00}「え、本当？{k}{n}武蔵野「た・だ・し。{n}　　　　このお弁当の中身を当ててもらわな{n}　　　　いとね。{k}{n}武蔵野「もちろん、幼馴染みなんだから{n}　　　　わかって当然よね。",
-  "en": "Musashino: Hi there, {x00}-kun! Are you about to have lunch?{k}{n}Musashino: If you'd like, would you eat this lunch I made?{k}{n}{x00}: Huh? Really?{k}{n}Musashino: On-one-con-di-tion. You have to guess what's in it first.{k}{n}Musashino: We're childhood friends, so of course you'll know, right?",
+  "en": "Musashino: Hi there, {x00}-kun! Are you about to have lunch?{k}{n}Musashino: Hey, if you're up for it, wanna try this lunch I made?{k}{n}{x00}: Huh? Really?{k}{n}Musashino: On-one-con-di-tion. You have to guess what's in it first.{k}{n}Musashino: We're childhood friends, so of course you'll know, right?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4312,7 +4312,7 @@
  {
   "id": "m2_0371",
   "jp": "「ノリ弁当かな？」",
-  "en": "\"Is it rice topped with seaweed?\"",
+  "en": "\"Is it seaweed on rice?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -4378,7 +4378,7 @@
  {
   "id": "m2_0377",
   "jp": "武蔵野「このお弁当、けっこう気合い入れて{n}　　　　作ったんだよ？どう、すごくおいし{n}　　　　いでしょ？{k}{n}{x00}（武蔵野さんのお手製弁当なんて、{n}　　　　　生きてて良かった・・・。{k}{n}{x00}（・・・これ、本当においしいよ。{k}{n}{x00}（あれ、武蔵野さんがずっとこっち{n}　　　　　を見ている。{k}{n}{x00}（あの行動は、僕の反応を待ってい{n}　　　　　る証拠だ。{n}　　　　　なんと答えてあげようか？",
-  "en": "Musashino: I put a lot into making this lunch, you know. Well? It's really good, isn't it?{k}{n}{x00}: (A lunch handmade by Musashino-san... I'm so glad I'm alive...){k}{n}{x00}: (...Hey, this really is good.){k}{n}{x00}: (Huh? Musashino-san hasn't taken her eyes off me.){k}{n}{x00}: (That's proof she's waiting to see my reaction. What should I tell her?)",
+  "en": "Musashino: I put a lot into making this lunch, you know. Well? It's really good, isn't it?{k}{n}{x00}: (A lunch handmade by Musashino-san... I'm so glad I'm alive...){k}{n}{x00}: (...Hey, this really is good.){k}{n}{x00}: (Huh? Musashino-san hasn't taken her eyes off me.){k}{n}{x00}: (She's obviously waiting to see my reaction. What should I tell her?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4477,7 +4477,7 @@
  {
   "id": "m2_0386",
   "jp": "{x00}（今日から修学旅行だ。{n}　　　　　ウチの学校では京都に行くのが昔{n}　　　　　からの習わしらしい。{k}{n}{x00}　１日目はクラス別行動、{n}　　　　　２日目は自由行動となっている。{k}{n}{x00}（今日は初日だからクラス別行動に{n}　　　　　なるか。{k}{n}{x00}（やっと、最初の見学場所である薬{n}　　　　　師寺についたぞ。",
-  "en": "{x00}: (Our school trip starts today. Apparently it's a long-standing tradition for our school to go to Kyoto.){k}{n}{x00}: (On day one we go around with our classes, and on day two we're free to do as we like.){k}{n}{x00}: (Today's the first day, so I'll be with my class.){k}{n}{x00}: (We've finally made it to our first sight, Yakushiji Temple.)",
+  "en": "{x00}: (Our school trip starts today. Apparently it's a long-standing tradition for our school to go to Kyoto.){k}{n}{x00}: (On day one we go around with our classes, and on day two we're free to do as we like.){k}{n}{x00}: (Today's the first day, so I'll be with my class.){k}{n}{x00}: (We've finally made it to our first stop, Yakushiji Temple.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4598,7 +4598,7 @@
  {
   "id": "m2_0397",
   "jp": "武蔵野「ふーん、{x00}君、やるわねぇ。{n}　　　　二人っきりでお熱いこと。{k}{n}{x00}「な、なんで武蔵野さんがここに。{n}　　　　　確か違うクラスだったよね。{k}{n}武蔵野「確かもなにも、違うクラスに決まっ{n}　　　　てるでしょ。{k}{n}武蔵野「たまたま、コースが重なっていただ{n}　　　　けよ。",
-  "en": "Musashino: Well, well, {x00}-kun, you sly dog. Just the two of you, all lovey-dovey.{k}{n}{x00}: M-Musashino-san, what are you doing here? You're in a different class, if I'm not mistaken.{k}{n}Musashino: \"If I'm not mistaken\"? Of course I'm in a different class!{k}{n}Musashino: Our routes just happened to overlap, that's all.",
+  "en": "Musashino: Well, well, {x00}-kun, you sly dog. Just the two of you, all lovey-dovey.{k}{n}{x00}: M-Musashino-san, what are you doing here? I'm pretty sure you're in a different class.{k}{n}Musashino: \"Pretty sure\"? Of course I'm in a different class!{k}{n}Musashino: Our routes just happened to overlap, that's all.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4609,7 +4609,7 @@
  {
   "id": "m2_0398",
   "jp": "巣鴨　「武蔵野さん邪魔しないでください。{n}　　　　せっかく{x00}君との、思い出を{n}　　　　刻んでいるところだったのに。",
-  "en": "Sugamo: Kindly do not interfere, Musashino-san. {x00}-kun and I were just engraving a precious memory.",
+  "en": "Sugamo: Kindly do not interfere, Musashino-san. {x00}-kun and I were just making a memory to treasure forever.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4719,7 +4719,7 @@
  {
   "id": "m2_0408",
   "jp": "武蔵野「よくわからないよ。{n}　　　　私は、見たまんまの事実を信じるし{n}　　　　かないんだから。{k}{n}武蔵野「言い訳なんて聞かないよ。{n}　　　　それじゃあね。",
-  "en": "Musashino: I don't really get it. All I can do is believe the facts I see with my own eyes.{k}{n}Musashino: I don't want to hear any excuses. See you.",
+  "en": "Musashino: I don't really get it. All I can go by is what I saw with my own eyes.{k}{n}Musashino: I don't want to hear any excuses. See you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4840,7 +4840,7 @@
  {
   "id": "m2_0419",
   "jp": "武蔵野「へえー。{n}　　　　キミの運動能力で私にかなうかな？{k}{n}武蔵野「全力で行くから、覚悟しなさい。{k}{n}{x00}（絶対に勝って昨日のことを清算し{n}　　　　　なきゃ。",
-  "en": "Musashino: Oh, really? You think you're athletic enough to beat me?{k}{n}Musashino: I'm going all out, so prepare yourself!{k}{n}{x00}: (I've got to win this and settle what happened yesterday, no matter what.)",
+  "en": "Musashino: Oh, really? You think you're athletic enough to beat me?{k}{n}Musashino: I'm going all out, so prepare yourself!{k}{n}{x00}: (I've got to win this and make up for yesterday, no matter what.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4851,7 +4851,7 @@
  {
   "id": "m2_0420",
   "jp": "武蔵野「パズルかぁ。冷静さが勝負の分け目{n}　　　　になるね。{k}{n}武蔵野「とにかく、全力で行くよ。{n}　　　　覚悟しなさい。{k}{n}{x00}（うーん、勝って昨日のことを清算{n}　　　　　しなきゃ。",
-  "en": "Musashino: A puzzle, huh? Then whoever keeps calm is going to come out on top.{k}{n}Musashino: Anyway, I'm not holding back. Prepare yourself!{k}{n}{x00}: (Hmm, I've got to win this and settle what happened yesterday.)",
+  "en": "Musashino: A puzzle, huh? Then whoever keeps calm is going to come out on top.{k}{n}Musashino: Anyway, I'm not holding back. Prepare yourself!{k}{n}{x00}: (Hmm, I've got to win this and make up for yesterday.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4862,7 +4862,7 @@
  {
   "id": "m2_0421",
   "jp": "武蔵野「クイズねえ。{n}　　　　雑学勝負ってことになるかな？{k}{n}武蔵野「とにかく、全力で行くからね。{n}　　　　覚悟しなさい。{k}{n}{x00}（絶対に勝って昨日のことを清算し{n}　　　　　なくちゃ。",
-  "en": "Musashino: A quiz, huh? So I guess it's a battle of trivia?{k}{n}Musashino: Anyway, I'm giving it everything I've got. Prepare yourself!{k}{n}{x00}: (I've just got to win this and settle what happened yesterday.)",
+  "en": "Musashino: A quiz, huh? So I guess it's a battle of trivia?{k}{n}Musashino: Anyway, I'm giving it everything I've got. Prepare yourself!{k}{n}{x00}: (I've just got to win this and make up for yesterday.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -4873,7 +4873,7 @@
  {
   "id": "m2_0422",
   "jp": "武蔵野「対戦格闘・・・。{n}　　　　情熱と一瞬の隙も見逃さない厳しさ{n}　　　　が必要ね。{k}{n}武蔵野「全力で行くから覚悟してね。{n}　　　　うふふっ、腕がなるわ。{k}{n}{x00}（な、なんだ？{n}　　　　　この絶対的な自信は・・・。{k}{n}{x00}（とにかくこの試合に勝って昨日の{n}　　　　　ことを弁明しなくちゃな。",
-  "en": "Musashino: A fighting game... That takes passion, and the strictness to never let a split-second opening go by.{k}{n}Musashino: I'm going all out, so be ready. Heehee, I can't wait to show you what I've got.{k}{n}{x00}: (Wh-What's this? Where does she get that absolute confidence...?){k}{n}{x00}: (Anyway, I've got to win this match and explain about yesterday.)",
+  "en": "Musashino: A fighting game... That takes passion, and you've gotta be strict about never missing even a split-second opening.{k}{n}Musashino: I'm going all out, so be ready. Heehee, I can't wait to show you what I've got.{k}{n}{x00}: (Wh-What's this? Where does she get that absolute confidence...?){k}{n}{x00}: (Anyway, I've got to win this match and explain about yesterday.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5060,7 +5060,7 @@
  {
   "id": "m2_0439",
   "jp": "武蔵野「うふふふ、冗談よ、冗談。{n}　　　　実は私、今回のテストは自信がない{n}　　　　んだ。{k}{n}武蔵野「おとといから完徹２日目。{n}　　　　もう、目にクマができちゃうよ。{k}{n}武蔵野「これじゃあ、せっかくの美ぼうも台{n}　　　　無しね。",
-  "en": "Musashino: Heeheehee, I'm kidding, just kidding! To tell the truth, I'm not feeling too confident about these exams.{k}{n}Musashino: I've pulled two all-nighters in a row, starting the day before yesterday. I'm going to get bags under my eyes!{k}{n}Musashino: And there go my stunning good looks.",
+  "en": "Musashino: Heeheehee, I'm kidding, just kidding! To tell the truth, I'm not feeling too confident about these exams.{k}{n}Musashino: I've been up since the day before yesterday. That's two all-nighters in a row! I'm going to get bags under my eyes!{k}{n}Musashino: And there go my stunning good looks.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5082,7 +5082,7 @@
  {
   "id": "m2_0441",
   "jp": "武蔵野「ふーん、キミって、そんなにさみし{n}　　　　いこと言うんだ。{k}{n}武蔵野「この武蔵野様がキミの緊張を解いて{n}　　　　あげようかなって思ったのに。{n}　　　　もう、がっかりだなぁ。",
-  "en": "Musashino: Hmm, so you're the type who says cold things like that.{k}{n}Musashino: And here the great Musashino-sama thought she'd help you loosen up a little. Boy, what a letdown.",
+  "en": "Musashino: Hmm, I didn't know you could be so cold.{k}{n}Musashino: And here the great Musashino-sama thought she'd help you loosen up a little. Boy, what a letdown.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5115,7 +5115,7 @@
  {
   "id": "m2_0444",
   "jp": "{x00}（それから、嵐のような時間が始ま{n}　　　　　った。",
-  "en": "{x00}: (And so began the hours that would rage by like a storm.)",
+  "en": "{x00}: (And then the storm hit.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5170,7 +5170,7 @@
  {
   "id": "m2_0449",
   "jp": "{x00}（あちゃー、全然だめ。{n}　　　　　僕の力はここまでか。",
-  "en": "{x00}: (Oh, man, that was a disaster. So this is the limit of my abilities.)",
+  "en": "{x00}: (Oh, man, that was a disaster. Guess that's all I've got.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5335,7 +5335,7 @@
  {
   "id": "m2_0464",
   "jp": "武蔵野「ぶー。{n}　　　　ずいぶんな勝ちっぷりね。{n}　　　　廊下に順位が張り出してあったわ。{k}{n}武蔵野「ぜーったい次は負けないんだから。",
-  "en": "Musashino: Boo. That's quite the win you pulled off. I saw the rankings posted in the hallway.{k}{n}Musashino: There's no waaay I'm losing next time!",
+  "en": "Musashino: Boo. You sure beat me by a mile. I saw the rankings posted in the hallway.{k}{n}Musashino: There's no waaay I'm losing next time!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5434,7 +5434,7 @@
  {
   "id": "m2_0473",
   "jp": "「僕、一緒に走りたかったな」",
-  "en": "\"I wanted to run together with you.\"",
+  "en": "\"I was hoping we could run together.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -5467,7 +5467,7 @@
  {
   "id": "m2_0476",
   "jp": "武蔵野「うん、確かにそうなんだけど。{n}　　　　自分自身へのけじめがつかなくなっ{n}　　　　ちゃうの。{k}{n}武蔵野「私自身もかなり負けず嫌いなのはわ{n}　　　　かってる。{k}{n}武蔵野「軽い考えで走ることはできないの。{n}　　　　お願い、許してくれないかな。{k}{n}{x00}「わかった。{n}　　　　　僕も、武蔵野さんが思う走りをし{n}　　　　　た方が絶対良いと思うよ。{k}{n}武蔵野「ありがとう。{n}　　　　絶対走り抜いて、その後答えを出す{n}　　　　よ。{k}{n}{x00}「お、おい。{k}{n}{x00}（そう言うやいなや、武蔵野さんは{n}　　　　　ウォーミングアップに出かけてし{n}　　　　　まった。",
-  "en": "Musashino: Yeah, you've got a point. But then I couldn't square things with myself.{k}{n}Musashino: I know how competitive I can be.{k}{n}Musashino: I just can't take a race lightly. Please, can you forgive me?{k}{n}{x00}: I get it. I really do think you should run the way you want to, Musashino-san.{k}{n}Musashino: Thanks. I'm gonna run this thing to the end, and then I'll find my answer.{k}{n}{x00}: H-Hey.{k}{n}{x00}: (No sooner had she said it than Musashino-san was off to warm up.)",
+  "en": "Musashino: Yeah, you've got a point. But then I'd never feel right with myself.{k}{n}Musashino: I know how competitive I can be.{k}{n}Musashino: I just can't take a race lightly. Please, can you forgive me?{k}{n}{x00}: I get it. I really do think you should run the way you want to, Musashino-san.{k}{n}Musashino: Thanks. I'm gonna run this thing to the end, and then I'll find my answer.{k}{n}{x00}: H-Hey.{k}{n}{x00}: (No sooner had she said it than Musashino-san was off to warm up.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5533,7 +5533,7 @@
  {
   "id": "m2_0482",
   "jp": "{x00}（武蔵野さんは本気モードで走るこ{n}　　　　　とになった。{k}{n}{x00}（僕もなるべくついて行きたいのだ{n}　　　　　が、自信がない。{k}{n}武蔵野「じゃあ{x00}君、がんばろうね。{n}　　　　先にゴールで待ってるから。",
-  "en": "{x00}: (So Musashino-san is going to run in serious mode.){k}{n}{x00}: (I'd like to stick with her as long as I can, but I'm not too confident.){k}{n}Musashino: Okay, {x00}-kun, let's both do our best. I'll be waiting for you at the finish line.",
+  "en": "{x00}: (So Musashino-san's decided to go all out.){k}{n}{x00}: (I'd like to stick with her as long as I can, but I'm not too confident.){k}{n}Musashino: Okay, {x00}-kun, let's both do our best. I'll be waiting for you at the finish line.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5643,7 +5643,7 @@
  {
   "id": "m2_0492",
   "jp": "武蔵野「　　　　　　・{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}武蔵野「ここにいる訳にも行かないし、{k}{n}武蔵野「とりあえず進みましょ。{n}　　　　ごめん、肩を貸してくれる？{k}{n}武蔵野「う、痛・・・。{k}{n}武蔵野「ごめん、もう立てないよ。{n}　　　　足が、足が痛いの・・・。{k}{n}武蔵野「うちまで送ってくれるの？{n}　　　　　　　　　　・{n}　　　　　　　　　　・{k}{n}武蔵野「どうもありがとう。{n}　　　　今日は、キミに甘えさせてね。{k}{n}{x00}（僕は武蔵野さんを家に送って行く{n}　　　　　ことにした。{n}　　　　　そしていろいろな話をした。{k}{n}武蔵野「たぶん今日捻挫したのも、私の心に{n}　　　　ゆとりがなくて、ついつい無理をし{n}　　　　ちゃったからだと思うの。{k}{n}武蔵野「次に走るときは、もう少し心にゆと{n}　　　　りを持って走らなくちゃね。{k}{n}武蔵野「・・・あ、もうすぐ家に着くわ。{n}　　　　今日はありがとう。",
-  "en": "Musashino: .{n}.{n}.{k}{n}Musashino: Well, we can't just stay here,{k}{n}Musashino: so let's get moving, at least. Sorry, could you lend me your shoulder?{k}{n}Musashino: Ow... that hurts...{k}{n}Musashino: I'm sorry, I can't stand up anymore. My foot... my foot hurts...{k}{n}Musashino: You'll take me all the way home?...{k}{n}Musashino: Thank you so much. Just for today, let me lean on you, okay?{k}{n}{x00}: (I decided to see Musashino-san home. We talked about all sorts of things on the way.){k}{n}Musashino: I think I sprained my ankle today because I was so wound up that I pushed myself too hard.{k}{n}Musashino: Next time I run, I've got to relax a little, huh?{k}{n}Musashino: ...Oh, we're almost at my house. Thanks for today.",
+  "en": "Musashino: .{n}.{n}.{k}{n}Musashino: Well, we can't just stay here,{k}{n}Musashino: so let's get moving, at least. Sorry, could you lend me your shoulder?{k}{n}Musashino: Ow... that hurts...{k}{n}Musashino: I'm sorry, I can't stand up anymore. My ankle... my ankle hurts...{k}{n}Musashino: You'll take me all the way home?...{k}{n}Musashino: Thank you so much. Just for today, let me lean on you, okay?{k}{n}{x00}: (I decided to see Musashino-san home. We talked about all sorts of things on the way.){k}{n}Musashino: I think I sprained my ankle today because I was so wound up that I pushed myself too hard.{k}{n}Musashino: Next time I run, I've got to relax a little, huh?{k}{n}Musashino: ...Oh, we're almost at my house. Thanks for today.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5654,7 +5654,7 @@
  {
   "id": "m2_0493",
   "jp": "武蔵野「あーあ、今日はもう走れないな。{n}　　　　ちょうどいいか。{n}　　　　ちょっとお話でもしましょ。{k}{n}{x00}（僕は武蔵野さんをうちに送って行{n}　　　　　くことにした。{n}　　　　　そしていろいろな話をした。{k}{n}武蔵野「たぶん今日捻挫したのも、私の心に{n}　　　　ゆとりがなくて、ついつい無理をし{n}　　　　ちゃったからだと思うの。{k}{n}武蔵野「次に走るときはもう少し心にゆとり{n}　　　　を持って走らなくちゃね。{k}{n}武蔵野「・・・あ、もうすぐ家に着くわ。{n}　　　　今日はありがとう。",
-  "en": "Musashino: Aww, no more running for me today. Oh well, good timing. C'mon, let's talk for a bit.{k}{n}{x00}: (I decided to see Musashino-san home. We talked about all sorts of things on the way.){k}{n}Musashino: I think I sprained my ankle today because I was so wound up that I pushed myself too hard.{k}{n}Musashino: Next time I run, I've got to relax a little, huh?{k}{n}Musashino: ...Oh, we're almost at my house. Thanks for today.",
+  "en": "Musashino: Aww, no more running for me today. Well, maybe it's just as well. C'mon, let's talk for a bit.{k}{n}{x00}: (I decided to see Musashino-san home. We talked about all sorts of things on the way.){k}{n}Musashino: I think I sprained my ankle today because I was so wound up that I pushed myself too hard.{k}{n}Musashino: Next time I run, I've got to relax a little, huh?{k}{n}Musashino: ...Oh, we're almost at my house. Thanks for today.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5731,7 +5731,7 @@
  {
   "id": "m2_0500",
   "jp": "武蔵野「私が部活を辞めたとき、心のどこか{n}　　　　で後悔していたの。{k}{n}武蔵野「でも、煮え切らない自分の気持ちを{n}　　　　認めたくなかったから、{k}{n}武蔵野「そんな自分を見つめたくなかったか{n}　　　　ら{x00}君につらくあたっちゃっ{n}　　　　たの。",
-  "en": "Musashino: When I quit the club, somewhere in my heart I regretted it.{k}{n}Musashino: But I didn't want to admit I was that wishy-washy,{k}{n}Musashino: and I didn't want to look at that side of myself, so I took it out on you, {x00}-kun.",
+  "en": "Musashino: When I quit the club, part of me regretted it.{k}{n}Musashino: But I didn't want to admit how torn I was,{k}{n}Musashino: and I didn't want to look at that side of myself, so I took it out on you, {x00}-kun.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5753,7 +5753,7 @@
  {
   "id": "m2_0502",
   "jp": "武蔵野「でも、あなたはそんな私を優しく見{n}　　　　守っていてくれたわ。{n}　　　　あんなにつらくあたった私なのに。",
-  "en": "Musashino: But you kept watching over me so kindly, even like that. Even after I was so hard on you.",
+  "en": "Musashino: But you were so kind, and you kept looking out for me. Even after I was so hard on you.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5764,7 +5764,7 @@
  {
   "id": "m2_0503",
   "jp": "武蔵野「そればかりか、マラソン大会で足を{n}　　　　怪我した私を家まで送ってくれたり{n}　　　　もしてくれた。",
-  "en": "Musashino: And not only that, when I hurt my foot in the marathon, you even took me all the way home.",
+  "en": "Musashino: And not only that, when I hurt my ankle in the marathon, you even took me all the way home.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -5885,7 +5885,7 @@
  {
   "id": "m2_0514",
   "jp": "武蔵野「もうダメ。{n}　　　　いくら練習したってこれが限界だっ{n}　　　　たのよ。{k}{n}武蔵野「恐れていたの。{n}　　　　いつも、どんなことにも終わりがあ{n}　　　　るってことに。{k}{n}武蔵野「そして、それを気付かずに進むこと{n}　　　　ができないことに。{k}{n}武蔵野「お願い、私を一人にして。",
-  "en": "Musashino: It's over. No matter how much I practiced, this was as far as I could go.{k}{n}Musashino: I was always afraid. Afraid that everything, no matter what it is, comes to an end.{k}{n}Musashino: And that I can't move forward without noticing it.{k}{n}Musashino: Please, just leave me alone.",
+  "en": "Musashino: It's over. No matter how much I practiced, this was as far as I could go.{k}{n}Musashino: I was always afraid. Afraid that everything, no matter what it is, comes to an end.{k}{n}Musashino: And that I couldn't just keep going without seeing it coming.{k}{n}Musashino: Please, just leave me alone.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6149,7 +6149,7 @@
  {
   "id": "m2_0538",
   "jp": "武蔵野「私の家ね、また引っ越すことになっ{n}　　　　たの。{n}　　　　まるで八年前と一緒。",
-  "en": "Musashino: My family, you see... It was decided that we'd move again. Exactly like eight years ago.",
+  "en": "Musashino: My family, you see... We're going to be moving again. Just like eight years ago.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6171,7 +6171,7 @@
  {
   "id": "m2_0540",
   "jp": "武蔵野「でも私、また八年前のように家族の{n}　　　　都合で引っ越すのはいやなのよ。",
-  "en": "Musashino: But I don't want to move away for my family's sake again, like I did eight years ago.",
+  "en": "Musashino: But I don't want to have to move because of my family again, like I did eight years ago.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6336,7 +6336,7 @@
  {
   "id": "m2_0555",
   "jp": "{x00}（僕は偶然にも街中で仲良く歩いて{n}　　　　　いる神保と武蔵野さんを見つけて{n}　　　　　しまった。{k}{n}{x00}（やっぱりあの二人は仲がいいみた{n}　　　　　いだ。{k}{n}{x00}（どうしよう、話しかけようか。",
-  "en": "{x00}: (By pure chance, I've gone and spotted Jinbo and Musashino-san walking through town, looking awfully friendly.){k}{n}{x00}: (I knew it. Those two really do get along well.){k}{n}{x00}: (What now? Should I talk to them?)",
+  "en": "{x00}: (I just happened to spot Jinbo and Musashino-san walking through town, looking awfully friendly.){k}{n}{x00}: (I knew it. Those two really do get along well.){k}{n}{x00}: (What now? Should I talk to them?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6369,7 +6369,7 @@
  {
   "id": "m2_0558",
   "jp": "「知らぬフリで通り抜ける」",
-  "en": "\"Pretend I don't know them and walk past.\"",
+  "en": "\"Pretend I didn't see them and walk past.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -6424,7 +6424,7 @@
  {
   "id": "m2_0563",
   "jp": "武蔵野「あ、もしかして{x00}君？{n}　　　　やっぱりそうだ。",
-  "en": "Musashino: Oh, could that be {x00}-kun? I knew it, it is you.",
+  "en": "Musashino: Oh, could that be {x00}-kun? I knew it! It is you!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6490,7 +6490,7 @@
  {
   "id": "m2_0569",
   "jp": "武蔵野「なんでって・・・、{n}　　　　そんなこと、あなたには関係ないで{n}　　　　しょ？{k}{n}武蔵野「もう、{x00}君なんて大っ嫌い！",
-  "en": "Musashino: Why?... What's that got to do with you?{k}{n}Musashino: Ooh, I can't stand you, {x00}-kun!",
+  "en": "Musashino: Why?... What's that got to do with you?{k}{n}Musashino: Ugh, I hate you, {x00}-kun!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6611,7 +6611,7 @@
  {
   "id": "m2_0580",
   "jp": "武蔵野「やっぱり来てくれたんだ・・・。{k}{n}武蔵野「もしかしたら来てくれないんじゃな{n}　　　　いかって思ってた。{k}{n}武蔵野「ありがとう、本当に来てくれて。",
-  "en": "Musashino: So you came after all...{k}{n}Musashino: I was thinking maybe you wouldn't come.{k}{n}Musashino: Thank you. For really coming.",
+  "en": "Musashino: So you came after all...{k}{n}Musashino: I was thinking maybe you wouldn't come.{k}{n}Musashino: Thank you. You really came.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6699,7 +6699,7 @@
  {
   "id": "m2_0588",
   "jp": "{x00}（彼女は、武蔵野さんはそう言うと{n}　　　　　うつむいてしまった。{k}{n}{x00}（そんな彼女を見ていたらささいな{n}　　　　　ことで腹を立ててた自分が恥ずか{n}　　　　　しくなった。{k}{n}{x00}（僕は自然に、武蔵野さんの手を握{n}　　　　　り締めていた。{k}{n}{x00}（温かく、また・・・。",
-  "en": "{x00}: (With that, she... Musashino-san looked down at the ground.){k}{n}{x00}: (Seeing her like that, I felt ashamed of myself for getting angry over something so small.){k}{n}{x00}: (Without even thinking, I was holding Musashino-san's hand tight.){k}{n}{x00}: (It was warm, and also...)",
+  "en": "{x00}: (With that, she... Musashino-san looked down at the ground.){k}{n}{x00}: (Seeing her like that, I felt ashamed of myself for getting angry over something so small.){k}{n}{x00}: (Without even thinking, I was holding Musashino-san's hand tight.){k}{n}{x00}: (It was warm, and...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6754,7 +6754,7 @@
  {
   "id": "m2_0593",
   "jp": "武蔵野「{x00}君、最近変わっちゃったよ{n}　　　　ね。{k}{n}武蔵野「前のあなただったらあんなこと言う{n}　　　　人じゃなかったのに。",
-  "en": "Musashino: You've changed lately, {x00}-kun.{k}{n}Musashino: The person you were before would never have said a thing like that.",
+  "en": "Musashino: You've changed lately, {x00}-kun.{k}{n}Musashino: The old you would never have said a thing like that.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6765,7 +6765,7 @@
  {
   "id": "m2_0594",
   "jp": "武蔵野「それに比べて神保君は本当に優しい{n}　　　　人だわ。",
-  "en": "Musashino: Compared to that, Jinbo-kun is a truly kind person.",
+  "en": "Musashino: Jinbo-kun, on the other hand, is a really kind person.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6787,7 +6787,7 @@
  {
   "id": "m2_0596",
   "jp": "武蔵野「もう{x00}君とはやっていけそう{n}　　　　にないわ。{k}{n}武蔵野「それに私、神保君が好きなの。{k}{n}武蔵野「もうキミとは会えない。{n}　　　　キミと会ったら感情にだけ押し流さ{n}　　　　れてしまうわ。{k}{n}武蔵野「好きって気持ちは感情だけで決まる{n}　　　　ものじゃないの・・・。{k}{n}武蔵野「じゃあ彼が待っているから。{n}　　　　さよなら。",
-  "en": "Musashino: I don't think things can work out with you anymore, {x00}-kun.{k}{n}Musashino: Besides, I love Jinbo-kun.{k}{n}Musashino: I can't see you again. If I did, I'd just get swept away by my emotions.{k}{n}Musashino: And loving someone isn't something you decide on emotion alone...{k}{n}Musashino: Well, he's waiting for me. Goodbye.",
+  "en": "Musashino: I don't think things can work out with you anymore, {x00}-kun.{k}{n}Musashino: Besides, I love Jinbo-kun.{k}{n}Musashino: I can't see you again. If I did, I'd just get swept away by my emotions.{k}{n}Musashino: And love isn't decided by emotion alone...{k}{n}Musashino: Well, he's waiting for me. Goodbye.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6809,7 +6809,7 @@
  {
   "id": "m2_0598",
   "jp": "{x00}（最近武蔵野さんの噂が絶えない。{k}{n}{x00}（そして、僕も何か疑問を引きずっ{n}　　　　　ていた。{k}{n}{x00}（確か、今日は陸上部の練習があっ{n}　　　　　たはずだから、学校にいることは{n}　　　　　間違いない。{k}{n}{x00}（どこから探そうか？",
-  "en": "{x00}: (Lately there's no end to the rumors about Musashino-san.){k}{n}{x00}: (And I've been dragging around some doubts of my own, too.){k}{n}{x00}: (I'm pretty sure the track club has practice today, so she's got to be at school.){k}{n}{x00}: (Where should I start looking?)",
+  "en": "{x00}: (Lately there's no end to the rumors about Musashino-san.){k}{n}{x00}: (And I haven't been able to shake some doubts of my own, either.){k}{n}{x00}: (I'm pretty sure the track club has practice today, so she's got to be at school.){k}{n}{x00}: (Where should I start looking?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6908,7 +6908,7 @@
  {
   "id": "m2_0607",
   "jp": "{x00}（校内を探したけど、どこにもいな{n}　　　　　い。{k}{n}{x00}（僕はとりあえず校門前に戻った。{n}　　　　　そこには、うつむいている武蔵野{n}　　　　　さんの姿があった。",
-  "en": "{x00}: (I searched the whole school, but she's nowhere to be found.){k}{n}{x00}: (I went back to the school gate for the time being. And there was Musashino-san, her head hung low.)",
+  "en": "{x00}: (I searched the whole school, but she was nowhere to be found.){k}{n}{x00}: (So I headed back to the school gate. And there was Musashino-san, her head hung low.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -6996,7 +6996,7 @@
  {
   "id": "m2_0615",
   "jp": "武蔵野「うん・・・。{n}　　　　私は変わってしまったわ。{n}　　　　昔の私とは違うの。{k}{n}武蔵野「でも、今も昔と変わらないものが一{n}　　　　つだけあるわ。{k}{n}武蔵野「それは、{x00}君が好きだという{n}　　　　こと・・・。{k}{n}武蔵野「ごめんなさい。{n}　　　　今はこれしか言えない。{k}{n}武蔵野「さよなら・・・。",
-  "en": "Musashino: Yeah... I have changed. I'm not the same as I used to be.{k}{n}Musashino: But there's just one thing that's the same now as it was back then.{k}{n}Musashino: And that's that I love you, {x00}-kun...{k}{n}Musashino: I'm sorry. That's all I can say right now.{k}{n}Musashino: Goodbye...",
+  "en": "Musashino: Yeah... I have changed. I'm not the same as I used to be.{k}{n}Musashino: But there's just one thing that's the same now as it was back then.{k}{n}Musashino: I still love you, {x00}-kun...{k}{n}Musashino: I'm sorry. That's all I can say right now.{k}{n}Musashino: Goodbye...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7051,7 +7051,7 @@
  {
   "id": "m2_0620",
   "jp": "{x00}（そして２４日がやってきた。{n}　　　　　真実を知るため、僕のすべてを告{n}　　　　　げるため、僕は公園へと向かった",
-  "en": "{x00}: (And then the 24th arrived. I headed for the park, to learn the truth, and to tell her everything I feel.)",
+  "en": "{x00}: (And then the 24th arrived. I headed for the park to learn the truth and to tell her everything I feel.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7073,7 +7073,7 @@
  {
   "id": "m2_0622",
   "jp": "武蔵野「なんでだろう・・・。{n}　　　　涙が止まらない。{k}{n}武蔵野「魔法が解けてしまったの・・・。{k}{n}武蔵野「キミが！{n}　　　　キミが本当のことに気づいてしまっ{n}　　　　たから・・・。",
-  "en": "Musashino: I wonder why... I can't stop crying.{k}{n}Musashino: The magic's been broken...{k}{n}Musashino: Because you! Because you found out the truth...",
+  "en": "Musashino: I wonder why... I can't stop crying.{k}{n}Musashino: The magic's been broken...{k}{n}Musashino: It's you! It's because you found out the truth...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7117,7 +7117,7 @@
  {
   "id": "m2_0626",
   "jp": "武蔵野「不思議と体に損傷はなかったんだ。{n}　　　　でも打ち所が悪かったんですって。",
-  "en": "Musashino: The strange thing is, there wasn't a scratch on me. They say I just hit the wrong spot.",
+  "en": "Musashino: The strange thing is, there wasn't a scratch on me. But they say I got hit in just the wrong spot.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7172,7 +7172,7 @@
  {
   "id": "m2_0631",
   "jp": "{x00}（そして２４日がやってきた。{k}{n}{x00}（真実を知るため、{n}　　　　　そして僕のすべてを告げるため、{n}　　　　　この公園へやってきた。",
-  "en": "{x00}: (And then the 24th arrived.){k}{n}{x00}: (To learn the truth, and to tell her everything I feel, I came to this park.)",
+  "en": "{x00}: (And then the 24th arrived.){k}{n}{x00}: (I came to this park to learn the truth, and to tell her everything I feel.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7205,7 +7205,7 @@
  {
   "id": "m2_0634",
   "jp": "武蔵野「なんで、気づいちゃったの！{n}　　　　なんで、探ったりしたの！{k}{n}武蔵野「私は、私。武蔵野香なのよ。{n}　　　　キミのことが忘れられなかったから{n}　　　　好きだったから。{k}{n}武蔵野「だから、こうしてもう１度姿を現し{n}　　　　たのに・・・。",
-  "en": "Musashino: Why did you have to figure it out!? Why did you have to go digging!?{k}{n}Musashino: I'm me. I'm Kaori Musashino! I couldn't forget you, because I loved you.{k}{n}Musashino: That's why I came back, to appear before you one more time like this...",
+  "en": "Musashino: Why did you have to figure it out!? Why did you have to go digging!?{k}{n}Musashino: I'm me. I'm Kaori Musashino! I couldn't forget you. I loved you!{k}{n}Musashino: That's why I came back to see you again, and now...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7238,7 +7238,7 @@
  {
   "id": "m2_0637",
   "jp": "武蔵野「大丈夫。{n}　　　　そんなに悪い思いはさせないわ。{k}{n}武蔵野「だって、私といつまでも一緒になれ{n}　　　　るんだもの・・・。",
-  "en": "Musashino: It's all right. I won't let it be too bad for you.{k}{n}Musashino: After all, you get to be with me forever and ever...",
+  "en": "Musashino: It's all right. It won't be so bad. I'll make sure of it.{k}{n}Musashino: After all, you get to be with me forever and ever...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7249,7 +7249,7 @@
  {
   "id": "m2_0638",
   "jp": "{x00}（彼女は、武蔵野さんはそういうと{n}　　　　　僕の意識は徐々に消えていった。{k}{n}{x00}（消えいく意識の中で一瞬、武蔵野{n}　　　　　さんの悲しげな瞳が僕の心をよぎ{n}　　　　　った。{k}{n}{x00}（彼女はこれで幸せになれたのだろ{n}　　　　　うか？{k}{n}{x00}（しかし、僕がそう疑問に思う必要{n}　　　　　はすでになくなっていた。{k}{n}{x00}（なぜなら、僕の意識はすべて消え{n}　　　　　去っていたからだった。{k}{n}武蔵野「いつまでも一緒よ・・・。{n}　　　　もう、離さない・・・。",
-  "en": "{x00}: (As she... as Musashino-san said that, my consciousness slowly began to fade.){k}{n}{x00}: (As I slipped away, for just a moment, Musashino-san's sorrowful eyes crossed my mind.){k}{n}{x00}: (Did this make her happy, I wonder?){k}{n}{x00}: (But there was no longer any need for me to wonder about that.){k}{n}{x00}: (Because every last bit of my consciousness had already faded away.){k}{n}Musashino: We'll be together forever... I'll never let you go again...",
+  "en": "{x00}: (As she... as Musashino-san said that, my consciousness slowly began to fade.){k}{n}{x00}: (As I slipped away, for just a moment, the image of Musashino-san's sorrowful eyes crossed my mind.){k}{n}{x00}: (Did this make her happy, I wonder?){k}{n}{x00}: (But there was no longer any need for me to wonder about that.){k}{n}{x00}: (Because every last bit of my consciousness had already faded away.){k}{n}Musashino: We'll be together forever... I'll never let you go again...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7260,7 +7260,7 @@
  {
   "id": "m2_0639",
   "jp": "{x00}（今日は武蔵野さんと、いろんな店{n}　　　　　を見て回ろう。",
-  "en": "{x00}: (Today I'm going to go around all kinds of shops with Musashino-san.)",
+  "en": "{x00}: (Today I'm going to check out all sorts of shops with Musashino-san.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7337,7 +7337,7 @@
  {
   "id": "m2_0646",
   "jp": "武蔵野「そうね。{n}　　　　じゃあ、あそこの服屋さんにでも行{n}　　　　こうよ。{k}{n}武蔵野「あそこのお店、けっこう好みなの。{n}　　　　私に合ってるって感じかな？{k}{n}武蔵野「実は、この服もあそこで買ったのよ{n}　　　　ね。{k}{n}武蔵野「ねえ{x00}君。{n}　　　　私の服選んでくれないかな？",
-  "en": "Musashino: Good idea. Then let's go to that clothing store over there.{k}{n}Musashino: That place is pretty much my taste. It just feels like me, you know?{k}{n}Musashino: Actually, I bought what I'm wearing there, too.{k}{n}Musashino: Hey, {x00}-kun. Would you pick out some clothes for me?",
+  "en": "Musashino: Good idea. Then let's go to that clothing store over there.{k}{n}Musashino: That place is pretty much my style. It just feels like me, you know?{k}{n}Musashino: Actually, I bought what I'm wearing there, too.{k}{n}Musashino: Hey, {x00}-kun. Would you pick out some clothes for me?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7381,7 +7381,7 @@
  {
   "id": "m2_0650",
   "jp": "{x00}（ふとある店で、武蔵野さんが足を{n}　　　　　止めた。{k}{n}{x00}（武蔵野さんは、下の棚にある商品{n}　　　　　を熱心に見ている。{k}{n}{x00}（それはオルゴールだった。{k}{n}武蔵野「・・・実は私、オルゴールを集めて{n}　　　　るんだ。{k}{n}武蔵野「オルゴールの音色って、なんだか懐{n}　　　　かしくて不思議な響きがするのよ。{k}{n}{x00}（ふーん、武蔵野さんってオルゴー{n}　　　　　ルが好きだったんだ。{n}　　　　　どうしよう？",
-  "en": "{x00}: (In one of the shops, Musashino-san suddenly stopped.){k}{n}{x00}: (She's looking intently at something on the bottom shelf.){k}{n}{x00}: (It was a music box.){k}{n}Musashino: ...Actually, I collect music boxes.{k}{n}Musashino: The sound of a music box is kind of nostalgic. It's got this mysterious ring to it.{k}{n}{x00}: (Huh, so Musashino-san likes music boxes. What should I do?)",
+  "en": "{x00}: (In one of the shops, Musashino-san suddenly stopped.){k}{n}{x00}: (She was looking intently at something on the bottom shelf.){k}{n}{x00}: (It was a music box.){k}{n}Musashino: ...Actually, I collect music boxes.{k}{n}Musashino: The sound of a music box is kind of nostalgic. It's got this mysterious ring to it.{k}{n}{x00}: (Huh, so Musashino-san likes music boxes. What should I do?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7458,7 +7458,7 @@
  {
   "id": "m2_0657",
   "jp": "{x00}（・・・二人でしばらく、オルゴー{n}　　　　　ルが奏でる神秘的なメロディーに{n}　　　　　聴き入っていた。{k}{n}{x00}（武蔵野さんは、ずっと黙ったまま{n}　　　　　だ・・・。{k}{n}{x00}（何回か聴き直した後、武蔵野さん{n}　　　　　がぽつりと話し出した。{k}{n}武蔵野「私、小さい頃からオルゴールが好き{n}　　　　だったの。{k}{n}武蔵野「私がまだ幼いときは、一日中オルゴ{n}　　　　ールを聴いてたんだって。{k}{n}武蔵野「昔からこの音色で、なぜか安心でき{n}　　　　るんだ・・・。{n}　　　　本当に、心がやすらぐの・・・。{k}{n}{x00}（そう話す武蔵野さんは、{n}　　　　　いつもと別人みたいだった。{k}{n}{x00}（武蔵野さんは、オルゴールを買う{n}　　　　　と、大事そうに抱えていた。{n}　　　　　本当にうれしそうだった。",
-  "en": "{x00}: (...For a while, the two of us listened closely to the mysterious melody the music box played.){k}{n}{x00}: (Musashino-san hasn't said a word this whole time...){k}{n}{x00}: (After we'd listened to it several times over, Musashino-san quietly began to talk.){k}{n}Musashino: I've loved music boxes ever since I was little.{k}{n}Musashino: They tell me that when I was really small, I'd listen to one all day long.{k}{n}Musashino: For some reason, this sound has always made me feel safe... It really puts my heart at ease...{k}{n}{x00}: (Talking like that, Musashino-san seemed like a different person.){k}{n}{x00}: (She bought the music box and held it close, like a treasure. She looked really happy.)",
+  "en": "{x00}: (...For a while, the two of us listened closely to the mysterious melody the music box played.){k}{n}{x00}: (Musashino-san didn't say a word the whole time...){k}{n}{x00}: (After we'd listened to it several times over, Musashino-san quietly began to talk.){k}{n}Musashino: I've loved music boxes ever since I was little.{k}{n}Musashino: They tell me that when I was really small, I'd listen to one all day long.{k}{n}Musashino: For some reason, this sound has always made me feel safe... It really puts my heart at ease...{k}{n}{x00}: (Talking like that, Musashino-san seemed like a different person.){k}{n}{x00}: (She bought the music box and held it close, like a treasure. She looked really happy.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7480,7 +7480,7 @@
  {
   "id": "m2_0659",
   "jp": "武蔵野「今日は、いい一日だったね。{k}{n}{x00}（武蔵野さんは、ぽつりと一言つぶ{n}　　　　　やいた。",
-  "en": "Musashino: Today was a good day, wasn't it?{k}{n}{x00}: (Musashino-san murmured just that one thing.)",
+  "en": "Musashino: Today was a good day, wasn't it?{k}{n}{x00}: (That one quiet remark was all Musashino-san said.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7579,7 +7579,7 @@
  {
   "id": "m2_0668",
   "jp": "{x00}（今日は、武蔵野さんと遊園地に{n}　　　　　来ている。{k}{n}{x00}（ここは、大きく分けると、{n}　　　　　アトラクションのゾーンと、{k}{n}{x00}（室内プールのゾーンの２つに分か{n}　　　　　れている。",
-  "en": "{x00}: (Today I'm at the amusement park with Musashino-san.){k}{n}{x00}: (Roughly speaking, this place is split into two parts: the attractions zone,){k}{n}{x00}: (and the indoor pool zone.)",
+  "en": "{x00}: (Today I'm at the amusement park with Musashino-san.){k}{n}{x00}: (This place is basically split into two parts. There's the area with the attractions...){k}{n}{x00}: (...and the area with the indoor pool.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7656,7 +7656,7 @@
  {
   "id": "m2_0675",
   "jp": "武蔵野「うん、いいよ。{n}　　　　ジェットコースター好きなんだ。{k}{n}武蔵野「なんていうか、乗るとスカッとする{n}　　　　よね。{n}　　　　あの落ちる感覚がたまらないのよ。",
-  "en": "Musashino: Yeah, sure. I love roller coasters.{k}{n}Musashino: How do I put it, they really clear your head. I just can't get enough of that falling feeling.",
+  "en": "Musashino: Yeah, sure. I love roller coasters.{k}{n}Musashino: How do I put it? They really clear your head. I just can't get enough of that falling feeling.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7700,7 +7700,7 @@
  {
   "id": "m2_0679",
   "jp": "武蔵野「さて、そろそろ観覧車に乗ろうか。{k}{n}武蔵野「私、観覧車には思い出があってね。{k}{n}武蔵野「小さい頃、お父さんと遊園地に行っ{n}　　　　たんだけど。その時、お父さんに急{n}　　　　な仕事が入っちゃって・・・。{k}{n}武蔵野「お父さんの仕事が終わって遊園地に{n}　　　　ついたときにはもう閉園時間だった{n}　　　　けど、何とか観覧車だけ乗れたの。{k}{n}武蔵野「その時の景色が、すごくきれいだっ{n}　　　　たな。それしか乗れなかったけど、{n}　　　　とても満足したの。{k}{n}武蔵野「それ以来、観覧車は最後に乗って、{n}　　　　じっくり楽しむことにしてるの。{n}　　　　大事な思い出があるから・・・。",
-  "en": "Musashino: Okay, how about we go ride the Ferris wheel?{k}{n}Musashino: You know, I've got a special memory of Ferris wheels.{k}{n}Musashino: When I was little, my dad was taking me to an amusement park. But then he got called in to work all of a sudden...{k}{n}Musashino: By the time he was done and we got there, it was already closing time, but we did manage to ride the Ferris wheel.{k}{n}Musashino: The view was so beautiful that time. It was the only ride we got to go on, but I was perfectly happy.{k}{n}Musashino: Ever since, I save the Ferris wheel for last and take my time enjoying it. Because that memory's precious to me...",
+  "en": "Musashino: Okay, how about we go ride the Ferris wheel?{k}{n}Musashino: You know, I've got a special memory of Ferris wheels.{k}{n}Musashino: When I was little, my dad was taking me to an amusement park. But then he got called in to work all of a sudden...{k}{n}Musashino: By the time he was done and we got there, it was already closing time, but we did manage to ride the Ferris wheel.{k}{n}Musashino: The view was so beautiful that time. It was the only ride we got to go on, but I was perfectly happy.{k}{n}Musashino: Ever since then, I've saved the Ferris wheel for last and taken my time enjoying it. Because that memory's precious to me...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7711,7 +7711,7 @@
  {
   "id": "m2_0680",
   "jp": "「僕と乗ったことも、思い出になる？」",
-  "en": "\"Will riding it with me be a memory, too?\"",
+  "en": "\"Will riding it with me become a memory, too?\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -7777,7 +7777,7 @@
  {
   "id": "m2_0686",
   "jp": "武蔵野「キミとだから、一緒に乗りたいの。{n}　　　　親以外の人と一緒に乗るのは、{k}{n}武蔵野「初めてなの・・・。{k}{n}{x00}（その言葉に、僕は幸せを感じた。{n}　　　　　今日のことは、一生忘れないだろ{n}　　　　　う。",
-  "en": "Musashino: I want to ride it with you because it's you. Riding with someone who isn't my mom or dad...{k}{n}Musashino: It's my first time...{k}{n}{x00}: (Those words made me happy. I'll probably never forget today for as long as I live.)",
+  "en": "Musashino: I want to ride it with you because it's you. Riding with someone who isn't my mom or dad...{k}{n}Musashino: It's my first time...{k}{n}{x00}: (Those words made me happy. I don't think I'll ever forget today, as long as I live.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -7854,7 +7854,7 @@
  {
   "id": "m2_0693",
   "jp": "武蔵野「あ、そうね。{n}　　　　なにか買って帰りましょ。{n}　　　　私、アクセサリーでも買おうかな。{k}{n}武蔵野「人に買っていくんじゃなくて私たち{n}　　　　の分だね。{k}{n}{x00}「そうだね・・・お揃いのキーホル{n}　　　　　ダーでも、買おうか・・・。",
-  "en": "Musashino: Oh, good idea. Let's get something to take home. Maybe I'll buy an accessory.{k}{n}Musashino: Not presents for other people, though. These are just for us.{k}{n}{x00}: Yeah... Why don't we get matching keychains or something...?",
+  "en": "Musashino: Oh, good idea. Let's get something to take home. Maybe I'll pick up some jewelry or something.{k}{n}Musashino: Not presents for other people, though. These are just for us.{k}{n}{x00}: Yeah... Why don't we get matching keychains or something...?",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8063,7 +8063,7 @@
  {
   "id": "m2_0712",
   "jp": "武蔵野「いえーい！かっこいいぞー！{k}{n}{x00}（まあそれなりに、{n}　　　　　自信はあるけど・・・。",
-  "en": "Musashino: Yeaaah! You're so cool!{k}{n}{x00}: (Well, I do have a certain amount of confidence...)",
+  "en": "Musashino: Yeaaah! You're so cool!{k}{n}{x00}: (Well, I guess I am pretty confident about this one...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8074,7 +8074,7 @@
  {
   "id": "m2_0713",
   "jp": "武蔵野「へえー、ずいぶん古風なのね。{n}　　　　でも、渋くていいと思うよ。{n}　　　　恥ずかしがることないよ。{k}{n}{x00}（優しいなあ、武蔵野さん・・・。{k}{n}{x00}（武蔵野さんの歌も、ちゃんと聴い{n}　　　　　てあげなきゃな。",
-  "en": "Musashino: Wow, that's pretty old-school of you. But it's got a mellow kind of cool. Nothing to be shy about!{k}{n}{x00}: (She's so nice, that Musashino-san...){k}{n}{x00}: (I'd better give her songs a proper listen, too.)",
+  "en": "Musashino: Wow, that's pretty old-school of you. But I think it's cool, in a classic sort of way. Nothing to be shy about!{k}{n}{x00}: (She's so nice, that Musashino-san...){k}{n}{x00}: (I'd better give her songs a proper listen, too.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8151,7 +8151,7 @@
  {
   "id": "m2_0720",
   "jp": "武蔵野「そうそう。{n}　　　　なんだ、自信ないって言ってたわり{n}　　　　には上手いじゃない。{k}{n}武蔵野「その調子、その調子！{k}{n}{x00}（武蔵野さんはそう言ってくれてる{n}　　　　　けど、武蔵野さんのペースについ{n}　　　　　ていくのがやっとだな。",
-  "en": "Musashino: That's it, that's it. Hey, for a guy with no confidence, you're pretty good!{k}{n}Musashino: Keep it up, keep it up!{k}{n}{x00}: (It's nice of her to say so, but it's all I can do to keep up with Musashino-san's pace.)",
+  "en": "Musashino: That's it, that's it. Hey, for a guy who said he wasn't too confident, you're pretty good!{k}{n}Musashino: Keep it up, keep it up!{k}{n}{x00}: (It's nice of her to say so, but it's all I can do to keep up with Musashino-san's pace.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8382,7 +8382,7 @@
  {
   "id": "m2_0741",
   "jp": "武蔵野「ふふ、何言っても結局それだよね。{k}{n}武蔵野「でも、食べ過ぎないように気を付け{n}　　　　なくちゃ。{n}　　　　ぶつぶつ・・・。{k}{n}{x00}（何か嫌な過去でもあるのかな？",
-  "en": "Musashino: Heh, whatever you say, it always comes down to that, doesn't it?{k}{n}Musashino: I've gotta watch that I don't eat too much, though. Mutter, mutter...{k}{n}{x00}: (Does she have some bad memory about that?)",
+  "en": "Musashino: Heh, whatever you say, it always comes down to that, doesn't it?{k}{n}Musashino: I've gotta watch that I don't eat too much, though. Mutter, mutter...{k}{n}{x00}: (Is there some painful past behind that?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8426,7 +8426,7 @@
  {
   "id": "m2_0745",
   "jp": "「うーん、覚えてるような、ないような」",
-  "en": "\"Hmm, maybe I remember, maybe I don't.\"",
+  "en": "\"Hmm, I sort of remember, and I sort of don't.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8448,7 +8448,7 @@
  {
   "id": "m2_0747",
   "jp": "武蔵野「えっ、ほんと・・・？{n}　　　　うれしい・・・。{k}{n}{x00}（武蔵野さんは、見る見るうちに赤{n}　　　　　くなった。{n}　　　　　どうしたんだろう。{k}{n}武蔵野「・・・ごめん。{n}　　　　本当は私、全然覚えてないの。{n}　　　　全部お母さんに聞いただけ・・・。{k}{n}{x00}（武蔵野さんはうつむいてしまった{n}　　　　　別に気にすることないのに。",
-  "en": "Musashino: Huh? Really...? That makes me so happy...{k}{n}{x00}: (Musashino-san turned redder and redder before my eyes. I wonder what's wrong.){k}{n}Musashino: ...Sorry. The truth is, I don't remember it at all. I only heard about it all from my mom...{k}{n}{x00}: (Musashino-san hung her head. She really doesn't need to feel bad about it.)",
+  "en": "Musashino: Huh? Really...? That makes me so happy...{k}{n}{x00}: (Musashino-san turned redder and redder before my eyes. I wonder what's wrong.){k}{n}Musashino: ...Sorry. The truth is, I don't remember it at all. I just heard the whole story from my mom...{k}{n}{x00}: (Musashino-san hung her head. She really doesn't need to feel bad about it.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8481,7 +8481,7 @@
  {
   "id": "m2_0750",
   "jp": "武蔵野「・・・そう。{k}{n}武蔵野「しょうがないよね。{n}　　　　私も、そんなにはっきり覚えてるわ{n}　　　　けじゃないけどね・・・。{k}{n}{x00}（武蔵野さん、すごく残念そうだ。{n}　　　　　うそでも「覚えてる」って言って{n}　　　　　あげるべきだったのかな。",
-  "en": "Musashino: ...Oh.{k}{n}Musashino: Well, it can't be helped. It's not like I remember it all that clearly myself...{k}{n}{x00}: (Musashino-san looks really let down. Maybe I should've said I remembered, even if it was a lie.)",
+  "en": "Musashino: ...Oh.{k}{n}Musashino: Well, it can't be helped. It's not like I remember it all that clearly myself...{k}{n}{x00}: (Musashino-san looks really let down. Maybe I should've said \"I remember,\" even if it was a lie.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8536,7 +8536,7 @@
  {
   "id": "m2_0755",
   "jp": "「まぁ、感じるままに受けとめるよ」",
-  "en": "\"Well, I'll just take it in as I feel it.\"",
+  "en": "\"Well, I'll just go with what I feel.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8690,7 +8690,7 @@
  {
   "id": "m2_0769",
   "jp": "武蔵野「へえー。{n}　　　　私も、この絵好きなんだ。{k}{n}武蔵野「描いた人はそんなに有名じゃないん{n}　　　　だけど、この作品の評価は高いの。",
-  "en": "Musashino: Oh yeah? I like this painting too.{k}{n}Musashino: The artist isn't all that famous, but this particular work is very highly thought of.",
+  "en": "Musashino: Oh yeah? I like this painting too.{k}{n}Musashino: The artist isn't all that famous, but people think very highly of this painting.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8723,7 +8723,7 @@
  {
   "id": "m2_0772",
   "jp": "{x00}（そろそろ閉館の時間だ。{n}　　　　　今日一日で、ずいぶんいろんなも{n}　　　　　のを見たなぁ。{k}{n}武蔵野「ねえ、{x00}君。{n}　　　　今日は、楽しかった？{k}{n}武蔵野「私の趣味に無理矢理つきあわせ{n}　　　　ちゃったから・・・。{n}　　　　どうかなと思って・・・。",
-  "en": "{x00}: (It's almost closing time. I sure saw a lot of different things in one day.){k}{n}Musashino: Hey, {x00}-kun. Did you have fun today?{k}{n}Musashino: I kind of dragged you along for my own hobby, so... I was wondering how you felt about it...",
+  "en": "{x00}: (It's almost closing time. I sure saw a lot of different things in one day.){k}{n}Musashino: Hey, {x00}-kun. Did you have fun today?{k}{n}Musashino: I kind of dragged you along to something only I'm into, so... I was wondering how you felt about it...",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8734,7 +8734,7 @@
  {
   "id": "m2_0773",
   "jp": "「今の僕にはまだ無理だよ」",
-  "en": "\"It's still beyond me, the way I am now.\"",
+  "en": "\"I don't think I'm ready for this stuff yet.\"",
   "max": null,
   "box": "choice4",
   "status": "done",
@@ -8778,7 +8778,7 @@
  {
   "id": "m2_0777",
   "jp": "武蔵野「そんな風には思わないで。{n}　　　　別に難しい世界じゃないんだから。{k}{n}武蔵野「風景を見るような感覚でいいの。{n}　　　　とにかく感じたままを素直に受け止{n}　　　　めれば自然と絵が教えてくれるわ。{k}{n}{x00}（うーん・・・。{k}{n}{x00}（もう一度、武蔵野さんの説明を聞{n}　　　　　けば、もう少しわかるようになる{n}　　　　　のかな？",
-  "en": "Musashino: Don't think of it like that. It's not some difficult world.{k}{n}Musashino: Look at it like you'd look at scenery. Just be open to whatever you feel, and the painting will tell you the rest.{k}{n}{x00}: (Hmm...){k}{n}{x00}: (If I hear Musashino-san explain it one more time, will I understand it a little better?)",
+  "en": "Musashino: Don't think of it like that. It's really not that hard to get into.{k}{n}Musashino: Look at it like you'd look at scenery. Just be open to whatever you feel, and the painting will tell you the rest.{k}{n}{x00}: (Hmm...){k}{n}{x00}: (If I hear Musashino-san explain it one more time, will I understand it a little better?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8811,7 +8811,7 @@
  {
   "id": "m2_0780",
   "jp": "武蔵野「ほんと？{n}　　　　良かった・・・。{k}{n}武蔵野「絵をもっと好きになってくれれば、{n}　　　　もっともっと楽しくなるから。{k}{n}武蔵野「また今度、一緒に行こうね。{k}{n}{x00}（今日は、ホント来て良かった。{n}　　　　　感性が磨かれた気がするよ。",
-  "en": "Musashino: Really? I'm so glad...{k}{n}Musashino: The more you get to like paintings, the more and more fun it gets.{k}{n}Musashino: Let's go together again sometime.{k}{n}{x00}: (I'm really glad I came today. I feel like my sensibilities got a good polish.)",
+  "en": "Musashino: Really? I'm so glad...{k}{n}Musashino: The more you get to like paintings, the more and more fun it gets.{k}{n}Musashino: Let's go together again sometime.{k}{n}{x00}: (I'm really glad I came today. I feel like I've sharpened my eye for art.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -8833,7 +8833,7 @@
  {
   "id": "m2_0782",
   "jp": "武蔵野「あれ、{x00}君じゃない。{k}{n}{x00}「あれ、武蔵野さんじゃないか。",
-  "en": "Musashino: Oh, if it isn't {x00}-kun.{k}{n}{x00}: Oh, hey, Musashino-san.",
+  "en": "Musashino: Oh, if it isn't {x00}-kun.{k}{n}{x00}: Oh, if it isn't Musashino-san.",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9020,7 +9020,7 @@
  {
   "id": "m2_0799",
   "jp": "{x00}（やばい、完全に怒らせちゃったみ{n}　　　　　たいだ。{k}{n}{x00}（どうしよう。",
-  "en": "{x00}: (Uh-oh. Looks like I've made her completely furious.){k}{n}{x00}: (What do I do?)",
+  "en": "{x00}: (Uh-oh. Looks like I've really made her mad.){k}{n}{x00}: (What do I do?)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9031,7 +9031,7 @@
  {
   "id": "m2_0800",
   "jp": "武蔵野「私、{x00}君となんか帰りたくな{n}　　　　いわ！",
-  "en": "Musashino: I don't want to walk home with the likes of you, {x00}-kun!",
+  "en": "Musashino: You're the last person I want to walk home with, {x00}-kun!",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9273,7 +9273,7 @@
  {
   "id": "m2_0822",
   "jp": "{x00}（よし、完ぺきにグーな印象を与え{n}　　　　　たみたいだな。",
-  "en": "{x00}: (All right! Looks like I made a perfectly groovy impression.)",
+  "en": "{x00}: (All right! Looks like I made an absolutely killer impression.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9515,7 +9515,7 @@
  {
   "id": "m2_0844",
   "jp": "{x00}（完全に怒ってるな、武蔵野さん。{n}　　　　　なんとかしないと・・・。",
-  "en": "{x00}: (Musashino-san is completely mad at me. I've got to do something...)",
+  "en": "{x00}: (Musashino-san's definitely mad at me. I've got to do something...)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9669,7 +9669,7 @@
  {
   "id": "m2_0858",
   "jp": "{x00}（げっ、しまった。{n}　　　　　すっかり忘れてた。{k}{n}{x00}（小学生の頃から覚えていたはずな{n}　　　　　のに。",
-  "en": "{x00}: (Oh, crap. It completely slipped my mind.){k}{n}{x00}: (And I'm supposed to have had it memorized since grade school.)",
+  "en": "{x00}: (Oh, crap. It completely slipped my mind.){k}{n}{x00}: (And here I thought I'd known it by heart since grade school.)",
   "max": null,
   "box": "dialogue",
   "status": "done",
@@ -9900,7 +9900,7 @@
  {
   "id": "m2_0879",
   "jp": "　ありがとう。{n}　やっぱり陸上を途{n}中でやめないで良か{n}った。",
-  "en": "Thank you.{n}I'm glad I didn't quit track halfway.",
+  "en": "Thank you.{n}I'm glad I stuck with track after all.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -9911,7 +9911,7 @@
  {
   "id": "m2_0880",
   "jp": "　その方がいいよ。{n}　きっと{x00}君{n}も充実感があって楽{n}しくなるよ。",
-  "en": "You should!{n}It'll be so fulfilling, {x00}-kun. You'll have fun.",
+  "en": "You should!{n}It's so satisfying, {x00}-kun. I bet you'll have fun!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10065,7 +10065,7 @@
  {
   "id": "m2_0894",
   "jp": "　{x00}君、そん{n}なことじゃ、一人前{n}のギャンブラーには{n}なれないよ。",
-  "en": "{x00}-kun, you'll never make a real gambler with that attitude.",
+  "en": "{x00}-kun, you'll never be a real gambler with that attitude.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10219,7 +10219,7 @@
  {
   "id": "m2_0908",
   "jp": "　{x00}君、今日{n}の遠足、楽しかった{n}ね。私、日光ってと{n}ころに初めて行った{n}けど、とってもいい{n}ところね。{n}　私、自然の中にい{n}るのってとっても好{n}きなんだ。{n}　やっぱり、自然が{n}一番ね。{x00}君{n}もそう思わない？",
-  "en": "{x00}-kun, wasn't today's outing fun? It was my first time in Nikko, and it's such a lovely place.{n}I really love being out in nature.{n}Nature beats everything. Don't you think so too, {x00}-kun?",
+  "en": "{x00}-kun, wasn't today's outing fun? It was my first time in Nikko, and it's such a lovely place.{n}I really love being out in nature.{n}Nothing beats nature. Don't you think so too, {x00}-kun?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10230,7 +10230,7 @@
  {
   "id": "m2_0909",
   "jp": "　{x00}君、今日{n}の遠足、楽しかった{n}ね。私、日光ってと{n}ころに初めて行った{n}けど、とってもいい{n}ところね。{n}　私、自然の中にい{n}るのってとっても好{n}きなんだ。{n}　やっぱり、自然が{n}一番ね。",
-  "en": "{x00}-kun, wasn't today's outing fun? It was my first time in Nikko, and it's such a lovely place.{n}I really love being out in nature.{n}Nature beats everything.",
+  "en": "{x00}-kun, wasn't today's outing fun? It was my first time in Nikko, and it's such a lovely place.{n}I really love being out in nature.{n}Nothing beats nature.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10362,7 +10362,7 @@
  {
   "id": "m2_0921",
   "jp": "　今日の放課後、私{n}と{x00}君でＰＴ{n}Ａ用に資料を作成す{n}るよう、先生に呼ば{n}れたじゃない？{n}　廊下にはたくさん{n}人がいたのに、私と{n}{x00}君の二人が{n}呼ばれるなんて、交{n}換日記のことが、ば{n}れてるのかな。",
-  "en": "Sensei called on you and me to make those PTA handouts after school today, right, {x00}-kun?{n}The hall was full of people, but she picked the two of us. Has our exchange diary been found out?",
+  "en": "Sensei called on you and me to make those PTA handouts after school today, right, {x00}-kun?{n}The hall was full of people, but she picked the two of us. Has someone found out about our exchange diary?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10560,7 +10560,7 @@
  {
   "id": "m2_0939",
   "jp": "　ホントに？{n}　それを聞いたら安{n}心したな。{n}　頑張らなきゃね。",
-  "en": "Really?{n}What a relief to hear.{n}I've gotta go for it!",
+  "en": "Really?{n}That's a relief to hear.{n}I've gotta go for it!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10659,7 +10659,7 @@
  {
   "id": "m2_0948",
   "jp": "京都は修学旅行の定番だよね。",
-  "en": "Kyoto's the classic school trip, all right.",
+  "en": "Kyoto's the classic school trip spot, all right.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10670,7 +10670,7 @@
  {
   "id": "m2_0949",
   "jp": "どうせなら北海道に行きたかったな。",
-  "en": "If we're going anywhere, I wanted Hokkaido.",
+  "en": "If it were up to me, I'd have picked Hokkaido.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -10692,7 +10692,7 @@
  {
   "id": "m2_0951",
   "jp": "　どうしてそうやっ{n}て夢のないこという{n}の。{x00}君こそ{n}つまらない人ね。",
-  "en": "Why must you spoil the dream? You're the boring one, {x00}-kun.",
+  "en": "Why do you have to be such a wet blanket? You're the boring one, {x00}-kun.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -10747,7 +10747,7 @@
  {
   "id": "m2_0956",
   "jp": "　修学旅行で行った{n}京都は、本当に楽し{n}かったね。{n}　やっぱり修学旅行{n}は京都よね。{n}　だって、京都って{n}街そのものが古風で{n}静かでいい雰囲気な{n}んですもの。{n}　{x00}君もそう{n}思わない？{n}　また行きたいな。",
-  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city is so old-fashioned and quiet, with such a nice mood.{n}Don't you think so too, {x00}-kun?{n}I want to go back.",
+  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city has such a lovely, quiet, old-fashioned feel to it.{n}Don't you think so too, {x00}-kun?{n}I want to go back.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10758,7 +10758,7 @@
  {
   "id": "m2_0957",
   "jp": "　修学旅行で行った{n}京都は、本当に楽し{n}かったね。{n}　やっぱり修学旅行{n}は京都よね。{n}　だって、京都って{n}街そのものが古風で{n}静かでいい雰囲気な{n}んですもの。{n}　{x00}君もそう{n}思わない？",
-  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city is so old-fashioned and quiet, with such a nice mood.{n}Don't you think so too, {x00}-kun?",
+  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city has such a lovely, quiet, old-fashioned feel to it.{n}Don't you think so too, {x00}-kun?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10769,7 +10769,7 @@
  {
   "id": "m2_0958",
   "jp": "　修学旅行で行った{n}京都は、本当に楽し{n}かったね。{n}　やっぱり修学旅行{n}は京都よね。{n}　だって、京都って{n}街そのものが古風で{n}静かでいい雰囲気な{n}んですもの。",
-  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city is so old-fashioned and quiet, with such a nice mood.",
+  "en": "Kyoto was so much fun on our school trip.{n}Kyoto really is the place for one.{n}I mean, the whole city has such a lovely, quiet, old-fashioned feel to it.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -10824,7 +10824,7 @@
  {
   "id": "m2_0963",
   "jp": "　そうかしら。{n}　{x00}君には京{n}都の良さがわからな{n}いのかな。",
-  "en": "You think so?{n}Maybe Kyoto's charm is lost on you, {x00}-kun.",
+  "en": "You didn't?{n}Maybe Kyoto's charm is lost on you, {x00}-kun.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11275,7 +11275,7 @@
  {
   "id": "m2_1004",
   "jp": "　私ね、最近ラジオ{n}の深夜放送を聴くの{n}が好きなの。{n}　その番組って、内{n}容もいいんだけど、{n}パーソナリティーの{n}人がとっても面白い{n}んだ。{n}　{x00}君も一度{n}聴いてみたら？{n}　きっと気に入ると{n}思うな。",
-  "en": "Lately I love listening to late-night radio.{n}The show itself is good, but the host is what makes it. Such a funny person!{n}Why don't you give it a listen too, {x00}-kun?{n}I'm sure you'd like it.",
+  "en": "Lately I love listening to late-night radio.{n}The show itself is good, but what makes it is the host. Absolutely hilarious!{n}Why don't you give it a listen too, {x00}-kun?{n}I'm sure you'd like it.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11286,7 +11286,7 @@
  {
   "id": "m2_1005",
   "jp": "　私ね、最近ラジオ{n}の深夜放送を聴くの{n}が好きなの。{n}　その番組って、内{n}容もいいんだけど、{n}パーソナリティーの{n}人がとっても面白い{n}んだ。{n}　{x00}君も一度{n}聴いてみたら？",
-  "en": "Lately I love listening to late-night radio.{n}The show itself is good, but the host is what makes it. Such a funny person!{n}Why don't you give it a listen too, {x00}-kun?",
+  "en": "Lately I love listening to late-night radio.{n}The show itself is good, but what makes it is the host. Absolutely hilarious!{n}Why don't you give it a listen too, {x00}-kun?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11297,7 +11297,7 @@
  {
   "id": "m2_1006",
   "jp": "　私ね、最近ラジオ{n}の深夜放送を聴くの{n}が好きなの。{n}　その番組ってね、{n}パーソナリティーの{n}人がとっても面白い{n}んだ。{n}　{x00}君も一度{n}聴いてみたら？",
-  "en": "Lately I love listening to late-night radio.{n}The host of this one show is such a funny person!{n}Why don't you give it a listen too, {x00}-kun?",
+  "en": "Lately I love listening to late-night radio.{n}The host of this one show is absolutely hilarious!{n}Why don't you give it a listen too, {x00}-kun?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -11715,7 +11715,7 @@
  {
   "id": "m2_1044",
   "jp": "そんなに高い服なら無理して買わなくても。",
-  "en": "If it costs that much, don't force yourself.",
+  "en": "If it's that expensive, don't go broke over it.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -11770,7 +11770,7 @@
  {
   "id": "m2_1049",
   "jp": "　ホントに？{n}　でも、その気持ち{n}だけで充分よ。{n}　ありがと！",
-  "en": "Really?{n}The thought alone is plenty, though.{n}Thanks!",
+  "en": "Really?{n}Just the thought is enough for me, though.{n}Thanks!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -11891,7 +11891,7 @@
  {
   "id": "m2_1060",
   "jp": "　うーん。{n}　何でこの世に生物{n}なんて科目があるん{n}だろうね。",
-  "en": "Hmm.{n}Why does a subject like biology even exist in this world?",
+  "en": "Hmm.{n}Why on earth does a subject like biology even exist?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12067,7 +12067,7 @@
  {
   "id": "m2_1076",
   "jp": "　結果はともかく、{n}やっと期末テストが{n}終わったわね。{n}　{x00}君赤点は{n}まぬがれた？{n}　お互い追試だけは{n}避けたいよね。{n}　放課後に学校で補{n}習をするなんて私は{n}絶対にいやだわ。{n}　でも、生物のテス{n}トが・・・。",
-  "en": "However they went, finals are finally over!{n}Did you manage not to fail any, {x00}-kun?{n}Let's both stay clear of makeup exams.{n}Extra lessons after school? I absolutely refuse.{n}But that biology test...",
+  "en": "However they went, finals are finally over!{n}Did you manage not to fail any, {x00}-kun?{n}I sure hope we both dodge the makeup exams.{n}Extra lessons after school? I absolutely refuse.{n}But that biology test...",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12078,7 +12078,7 @@
  {
   "id": "m2_1077",
   "jp": "　結果はともかく、{n}やっと期末テストが{n}終わったわね。{n}　{x00}君赤点は{n}まぬがれた？{n}　お互い追試だけは{n}避けたいよね。",
-  "en": "However they went, finals are finally over!{n}Did you manage not to fail any, {x00}-kun?{n}Let's both stay clear of makeup exams.",
+  "en": "However they went, finals are finally over!{n}Did you manage not to fail any, {x00}-kun?{n}I sure hope we both dodge the makeup exams.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12089,7 +12089,7 @@
  {
   "id": "m2_1078",
   "jp": "　結果はともかく、{n}やっと期末テストが{n}終わったわね。{n}　お互い追試だけは{n}避けたいよね。",
-  "en": "However they went, finals are finally over!{n}Let's both stay clear of makeup exams.",
+  "en": "However they went, finals are finally over!{n}I sure hope we both dodge the makeup exams.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12144,7 +12144,7 @@
  {
   "id": "m2_1083",
   "jp": "　やっぱりそう思う{n}でしょ？{n}　絶対にそんなのは{n}嫌だわ。",
-  "en": "You feel the same way, right?{n}I absolutely do not want that.",
+  "en": "You feel the same way, right?{n}No way do I want to take one of those!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12155,7 +12155,7 @@
  {
   "id": "m2_1084",
   "jp": "　それがそうでもな{n}いの。{n}　私、本当に生物が{n}苦手なんだから。",
-  "en": "I'm afraid it isn't.{n}I really am terrible at biology.",
+  "en": "Don't be so sure.{n}I really am terrible at biology.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12166,7 +12166,7 @@
  {
   "id": "m2_1085",
   "jp": "　そうよね、やっと{n}テストが終わったん{n}だもんね。{n}　忘れようっと。",
-  "en": "You're right, the tests are finally over.{n}I'm going to forget them!",
+  "en": "You're right, the tests are finally over.{n}Time to forget all about them!",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12199,7 +12199,7 @@
  {
   "id": "m2_1088",
   "jp": "　{x00}君、私ね{n}今日限りで陸上を辞{n}めることにしたの。{n}　実はもう陸上部の{n}先生に退部届けを出{n}してきたんだ。{n}　もう陸上を続けて{n}いく自信がなくなっ{n}ちゃって・・・。で{n}も、これからは今よ{n}り{x00}君と一緒{n}にいられるよ。",
-  "en": "{x00}-kun, as of today, I'm quitting track.{n}I've already given my notice to the track club coach.{n}I just lost the confidence to keep going... But from now on I can be with you more than before, {x00}-kun.",
+  "en": "{x00}-kun, as of today, I'm quitting track.{n}I already turned in my withdrawal form to the track club coach.{n}I just lost the confidence to keep going... But from now on I can be with you more than before, {x00}-kun.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12210,7 +12210,7 @@
  {
   "id": "m2_1089",
   "jp": "　{x00}君、私ね{n}今日限りで陸上を辞{n}めることにしたの。{n}　実はもう陸上部の{n}先生に退部届けを出{n}してきたんだ。{n}　でも、これからは{n}今よりもっと{n}{x00}君と一緒に{n}いられるよ。",
-  "en": "{x00}-kun, as of today, I'm quitting track.{n}I've already given my notice to the track club coach.{n}But from now on I can be with you even more than before, {x00}-kun.",
+  "en": "{x00}-kun, as of today, I'm quitting track.{n}I already turned in my withdrawal form to the track club coach.{n}But from now on I can be with you even more than before, {x00}-kun.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12331,7 +12331,7 @@
  {
   "id": "m2_1100",
   "jp": "　私ね、陸上を辞め{n}たのにはちゃんと理{n}由があるの。{n}　私ね、ある時自分{n}の限界が見えちゃっ{n}たの。{n}　どうしてもその一{n}線を乗り越えられな{n}いことに気づいて。{n}　そうしたらもう陸{n}上を続けていく自信{n}無くなっちゃった。",
-  "en": "There's a real reason I quit track.{n}You see, one day I saw my own limit.{n}I realized there was a line I just couldn't get past, no matter what.{n}And then I lost all confidence that I could keep on running.",
+  "en": "There's a real reason I quit track.{n}You see, one day I saw that I'd hit my limit.{n}I realized there was a line I just couldn't get past, no matter what.{n}And then I lost all confidence that I could keep on running.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12342,7 +12342,7 @@
  {
   "id": "m2_1101",
   "jp": "　私ね、陸上を辞め{n}たのにはちゃんと理{n}由があるの。{n}　私ね、ある時自分{n}の限界が見えちゃっ{n}たの。{n}　それで、陸上を続{n}けていく自信無く{n}なっちゃったの。",
-  "en": "There's a real reason I quit track.{n}You see, one day I saw my own limit.{n}And so I lost all confidence that I could keep on running.",
+  "en": "There's a real reason I quit track.{n}You see, one day I saw that I'd hit my limit.{n}And so I lost all confidence that I could keep on running.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12353,7 +12353,7 @@
  {
   "id": "m2_1102",
   "jp": "　私ね、陸上を辞め{n}たのにはちゃんと理{n}由があるの。{n}　自分の限界が見え{n}て陸上を続けていく{n}自信無くなっちゃっ{n}たから。",
-  "en": "There's a real reason I quit track.{n}I saw my own limit, and I lost all confidence that I could keep on running.",
+  "en": "There's a real reason I quit track.{n}I saw that I'd hit my limit, and I lost all confidence that I could keep on running.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12430,7 +12430,7 @@
  {
   "id": "m2_1109",
   "jp": "　そうね、私も私自{n}身を見損なったわ。{n}　本当に情けないね{n}私って。",
-  "en": "Yeah, I thought better of me too.{n}I'm really pathetic, aren't I?",
+  "en": "Yeah, I thought better of myself too.{n}I'm really pathetic, aren't I?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12551,7 +12551,7 @@
  {
   "id": "m2_1120",
   "jp": "　本当ね。{n}　今でも心のどこか{n}で後悔しているの。{n}　情けないよね。",
-  "en": "It's true.{n}Part of me still regrets it. Pathetic, isn't it?",
+  "en": "It's true.{n}Part of me still regrets it.{n}Pathetic, isn't it?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12595,7 +12595,7 @@
  {
   "id": "m2_1124",
   "jp": "　今日のマラソン大{n}会では家まで送って{n}くれてありがとう。{n}　{x00}君、クリ{n}スマスイブに公園に{n}来てくれない？{n}　この前のマラソン{n}大会の時に私なりに{n}出した答えをあなた{n}に話したいの。{n}　だから、絶対に来{n}てね。",
-  "en": "Thank you for seeing me home from the marathon today.{n}{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found, in my own way, during the marathon.{n}So please, be there.",
+  "en": "Thank you for seeing me home from the marathon today.{n}{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found for myself during the marathon.{n}So please, be there.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12606,7 +12606,7 @@
  {
   "id": "m2_1125",
   "jp": "　今日のマラソン大{n}会では家まで送って{n}くれてありがとう。{n}　{x00}君、クリ{n}スマスイブに公園に{n}来てくれない？{n}　この前のマラソン{n}大会の時に私なりに{n}出した答えをあなた{n}に話したいの。",
-  "en": "Thank you for seeing me home from the marathon today.{n}{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found, in my own way, during the marathon.",
+  "en": "Thank you for seeing me home from the marathon today.{n}{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found for myself during the marathon.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12617,7 +12617,7 @@
  {
   "id": "m2_1126",
   "jp": "　{x00}君、クリ{n}スマスイブに公園に{n}来てくれない？{n}　この前のマラソン{n}大会の時に私なりに{n}出した答えをあなた{n}に話したいの。",
-  "en": "{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found, in my own way, during the marathon.",
+  "en": "{x00}-kun, will you come to the park on Christmas Eve?{n}I want to tell you the answer I found for myself during the marathon.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -12683,7 +12683,7 @@
  {
   "id": "m2_1132",
   "jp": "　行けたらじゃなく{n}て絶対に来てね。{n}　じゃあ来週の火曜{n}日公園で待ってる。",
-  "en": "Not \"if you can.\" Be there!{n}I'll be waiting in the park next Tuesday.",
+  "en": "What's this \"if I can\"? Be there!{n}I'll be waiting in the park next Tuesday.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -12793,7 +12793,7 @@
  {
   "id": "m2_1142",
   "jp": "そんなこといっていたら何も始まらないよ。",
-  "en": "If you talk like that, nothing will ever begin.",
+  "en": "You'll never get anywhere talking like that.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13090,7 +13090,7 @@
  {
   "id": "m2_1169",
   "jp": "　どうして？{n}　どうしてそんなこ{n}とができるの？{n}　私のため・・・？",
-  "en": "Why?{n}You'd really stay behind all by yourself?{n}For me...?",
+  "en": "Why?{n}Why would you go that far?{n}For my sake...?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13222,7 +13222,7 @@
  {
   "id": "m2_1181",
   "jp": "　それは当日に話す{n}わ。{n}　だから、忘れない{n}できてね。",
-  "en": "I'll tell you on the day itself.{n}So don't forget to come, okay?",
+  "en": "I'll tell you when the day comes.{n}So don't forget to come, okay?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13321,7 +13321,7 @@
  {
   "id": "m2_1190",
   "jp": "どうして神保と行ったりするんだよ。",
-  "en": "Why would you go and do that with Jinbo?",
+  "en": "Why'd you have to go with Jinbo, of all people?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -13332,7 +13332,7 @@
  {
   "id": "m2_1191",
   "jp": "　美術部なんだ、神{n}保君って。{n}　何だか神保君らし{n}いね。",
-  "en": "So he's in the art club?{n}That's just like Jinbo-kun somehow.",
+  "en": "So he's in the art club?{n}Somehow, that really suits Jinbo-kun.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13486,7 +13486,7 @@
  {
   "id": "m2_1205",
   "jp": "　それはどういう意{n}味かしら？{n}　それは私に対して{n}失礼じゃない？",
-  "en": "And what do you mean by that?{n}Isn't that a little rude to me?",
+  "en": "And what do you mean by that?{n}Isn't that a little rude?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13497,7 +13497,7 @@
  {
   "id": "m2_1206",
   "jp": "　{x00}君、お世{n}辞でもうれしいな。{n}　完成したら見せて{n}あげるね。",
-  "en": "I'm glad, flattery or not, {x00}-kun.{n}I'll show you when it's done.",
+  "en": "Even flattery's nice, {x00}-kun.{n}I'll show you when it's done.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13629,7 +13629,7 @@
  {
   "id": "m2_1218",
   "jp": "　{x00}君、どう{n}してそういう言い方{n}しかできないの？{n}　もういいわ。",
-  "en": "Why must you always talk like that, {x00}-kun?{n}Just forget it.",
+  "en": "Why do you always have to talk like that, {x00}-kun?{n}Just forget it.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13739,7 +13739,7 @@
  {
   "id": "m2_1228",
   "jp": "　うん、絶対来てね{n}　あなたにとっても{n}私にとっても大切な{n}ことだから・・・。",
-  "en": "Yes, please do come.{n}It matters so much, to you and to me...",
+  "en": "Yeah, you've got to be there.{n}It matters so much, to you and to me...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13761,7 +13761,7 @@
  {
   "id": "m2_1230",
   "jp": "　ごめんね、わざわ{n}ざクリスマスなんか{n}に呼び出して。{n}　でも・・・。",
-  "en": "Sorry to call you out at Christmas, of all times.{n}But...",
+  "en": "Sorry to drag you out at Christmas, of all times.{n}But...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13860,7 +13860,7 @@
  {
   "id": "m2_1239",
   "jp": "　そんなことわかっ{n}てるつもりだよ。{n}　でも・・・。",
-  "en": "I like to think I know that.{n}But still...",
+  "en": "I know that. At least, I think I do.{n}But still...",
   "max": null,
   "box": "response",
   "status": "done",
@@ -13948,7 +13948,7 @@
  {
   "id": "m2_1247",
   "jp": "そんなことないよ。",
-  "en": "No, I'm not.",
+  "en": "No, it's nothing like that.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14135,7 +14135,7 @@
  {
   "id": "m2_1264",
   "jp": "　それじゃ、学校で{n}のことは偶然なの？{n}　わかったわ。キミ{n}を信じてあげる。",
-  "en": "So that time at school was just chance?{n}Okay. I'll believe you.",
+  "en": "So what happened at school was a coincidence?{n}Okay. I'll believe you.",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14146,7 +14146,7 @@
  {
   "id": "m2_1265",
   "jp": "　関係あるわよ、私{n}のことじゃない。{n}　どうしてそんなこ{n}というのよ。",
-  "en": "It does so! It's about me!{n}Why would you say such a thing?",
+  "en": "Of course it does! It's about me!{n}Why would you say such a thing?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14377,7 +14377,7 @@
  {
   "id": "m2_1286",
   "jp": "今度は僕の買い物にも付き合ってほしいな。",
-  "en": "Next time, come along on my shopping trip.",
+  "en": "Next time, I'd like you to come on my shopping trip.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14575,7 +14575,7 @@
  {
   "id": "m2_1304",
   "jp": "　{x00}君、今日{n}はとっても楽しかっ{n}たね。{n}　やっぱりカラオケ{n}ってストレス発散に{n}なるわね。{n}　今日は{x00}君{n}と一緒だったから特{n}に楽しかったな。{n}　それにしても、君{n}って意外と歌が上手{n}いのね。",
-  "en": "I had a great time today, {x00}-kun!{n}Nothing blows off stress like karaoke.{n}It was extra fun today because I was with you, {x00}-kun.{n}By the way, you're a surprisingly good singer.",
+  "en": "I had a great time today, {x00}-kun!{n}Nothing beats karaoke for blowing off steam.{n}It was extra fun today because I was with you, {x00}-kun.{n}By the way, you're a surprisingly good singer.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14586,7 +14586,7 @@
  {
   "id": "m2_1305",
   "jp": "　{x00}君、今日{n}はとっても楽しかっ{n}たね。{n}　やっぱりカラオケ{n}ってストレス発散に{n}なるわね。{n}　それにしても、君{n}って意外と歌が上手{n}いのね。",
-  "en": "I had a great time today, {x00}-kun!{n}Nothing blows off stress like karaoke.{n}By the way, you're a surprisingly good singer.",
+  "en": "I had a great time today, {x00}-kun!{n}Nothing beats karaoke for blowing off steam.{n}By the way, you're a surprisingly good singer.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14707,7 +14707,7 @@
  {
   "id": "m2_1316",
   "jp": "　{x00}君、今日{n}のデートは本当に楽{n}しかったね。{n}　何といっても私達{n}の思い出の公園だも{n}んね。{n}　公園って、緑が多{n}くてとっても気持ち{n}がいいものね。{n}　また今度、一緒に{n}行こうね。{n}　あの公園に。",
-  "en": "Our date today was really fun, {x00}-kun.{n}After all, that park is full of our memories.{n}Parks are so green, and it feels so good to be there.{n}Let's go again together.{n}To that park.",
+  "en": "Our date today was really fun, {x00}-kun.{n}After all, that park is full of our memories.{n}Parks are so green and refreshing, aren't they?{n}Let's go again together.{n}To that park.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14762,7 +14762,7 @@
  {
   "id": "m2_1321",
   "jp": "武蔵野さんとなら何度でも行きたいな。",
-  "en": "I'd go any number of times with you, Musashino-san.",
+  "en": "I'd go again and again with you, Musashino-san.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14795,7 +14795,7 @@
  {
   "id": "m2_1324",
   "jp": "　{x00}君って、{n}どうしてそういう考{n}え方しかできないの{n}かな。",
-  "en": "{x00}-kun, why is that the only way you can ever think?",
+  "en": "{x00}-kun, why do you always have to think that way?",
   "max": null,
   "box": "response",
   "status": "done",
@@ -14839,7 +14839,7 @@
  {
   "id": "m2_1328",
   "jp": "　{x00}君、今日{n}の美術館でのデート{n}はどうだった？{n}　誘ってくれた君の{n}方がつまらなかった{n}らどうしようかと思{n}って。{n}　美術館って興味の{n}ない人にはホントに{n}つまらないところじ{n}ゃない？だから、気{n}になっちゃって。",
-  "en": "How was our art museum date today, {x00}-kun?{n}You're the one who asked me, so I worried you might be the one who got bored.{n}Art museums are really dull if you're not interested, right? So it's been on my mind.",
+  "en": "How was our art museum date today, {x00}-kun?{n}You're the one who asked me, but I was worried you might have been bored.{n}Art museums are really dull if you're not interested, right? So it's been on my mind.",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14850,7 +14850,7 @@
  {
   "id": "m2_1329",
   "jp": "　{x00}君、今日{n}の美術館でのデート{n}はどうだった？{n}　誘ってくれた君の{n}方がつまらなかった{n}らどうしようかと思{n}って。{n}　美術館って興味の{n}ない人にはホントに{n}つまらないところじ{n}ゃない？",
-  "en": "How was our art museum date today, {x00}-kun?{n}You're the one who asked me, so I worried you might be the one who got bored.{n}Art museums are really dull if you're not interested, right?",
+  "en": "How was our art museum date today, {x00}-kun?{n}You're the one who asked me, but I was worried you might have been bored.{n}Art museums are really dull if you're not interested, right?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14949,7 +14949,7 @@
  {
   "id": "m2_1338",
   "jp": "　たまにはってとこ{n}ろが{x00}君らし{n}いね。じゃあ、たま{n}に行きましょう。",
-  "en": "\"Once in a while\" is so you, {x00}-kun. Then once in a while, let's go.",
+  "en": "\"Once in a while\" is so you, {x00}-kun. Then let's go once in a while.",
   "max": null,
   "box": "response",
   "status": "done",

@@ -1412,7 +1412,7 @@
  {
   "id": "e80011EB8",
   "jp": "番号[%d]が未定義です、最大は[%d]番です",
-  "en": "Number [%d] is undefined. The last one is [%d].",
+  "en": "Number [%d] is undefined. The maximum is [%d].",
   "max": 39,
   "box": "error",
   "status": "done",
@@ -1438,7 +1438,7 @@
  {
   "id": "e800126C0",
   "jp": "セーブができません",
-  "en": "Saving is not possible.",
+  "en": "Cannot save.",
   "max": 19,
   "box": "card",
   "status": "done",
@@ -2613,7 +2613,7 @@
  {
   "id": "e800ADA68",
   "jp": "作画",
-  "en": "Key Animation",
+  "en": "Animation",
   "max": 7,
   "box": "credits",
   "status": "done",
