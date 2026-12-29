@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 
 import bdp
 import build
+import extract
 import gfx
 import layout
 import marker
@@ -22,12 +23,16 @@ BASE = 0x8000F800
 
 
 def encode_message(text, box):
-    """{n} {k} {x00} -> /n /k /x00. A literal slash travels as DEL, which english.asm turns back into '/'."""
+    """{n} {k} {x00} -> /n /k /x00. A literal slash travels as DEL, which english.asm turns back into '/'.
+    {tab} is left out with its spaces: the font has no tab, and the original shows a stray "?" there."""
+    text = re.sub(r"\{tab\} *", "", text)
     out = (layout.render(text, box).replace("/", "\x7f").replace("{n}", "/n").replace("{k}", "/k")
-           .replace("{x00}", "/x00").replace("{tab}", "\t"))
+           .replace("{x00}", "/x00"))
     if "{" in out:
         raise ValueError(f"unknown code in {text!r}")
-    raw = out.encode("ascii")
+    if not out.replace("\u30fb", "").isascii():  # the stacked dots of layout.wrap are the only two-byte text
+        raise ValueError(f"not a letter of the English font in {text!r}")
+    raw = out.encode("cp932")
     if len(raw) + out.count("/x00") * 4 >= 2048:
         raise ValueError(f"message over 2 KB: {text[:60]!r}")
     return raw
@@ -181,6 +186,30 @@ def patch_exe(tree, script=build.ROOT / "script", writes=None):
         raise ValueError(f"relocated strings pass {marker.LIMIT:#x}")
     path.write_bytes(exe)
     print(f"EXE: {done} strings, relocated {cursor - marker.POOL} bytes")
+
+
+SHARED = 230  # the first slots hold the same text in all four banks
+
+
+def write_lists(tree, folder, script=build.ROOT / "script"):
+    """strings.tsv (id, hex number, the one tools/debug/tour.lua logs when the game reads the string: bank and slot
+    of a message, address of an EXE string) and text.tsv (id, group, jp, en) of a built tree, for the QA gates."""
+    exe = (tree / "SLPS_003.93").read_bytes()
+    literals = {pc: address for address, pc in extract.literal_refs(exe)}
+    strings, text = [], ["id\tgroup\tjp\ten"]
+    for path in sorted(script.glob("*.json")):
+        for r in json.loads(path.read_text(encoding="utf-8")):
+            if not r["en"]:
+                continue
+            if path.stem == "exe":
+                at = literals[int(r["lui"][0], 16)] if r["lui"] else struct.unpack_from(
+                    "<I", exe, int(r["ptr"][0], 16) - BASE)[0]
+            else:
+                at = 0x10000 * (1 if r["slot"] < SHARED else int(path.stem[-1])) + r["slot"]
+            strings.append(f"{r['id']}\t{at:X}")
+            text.append("\t".join([r["id"], r["box"], r["jp"], r["en"]]))
+    for name, lines in (("strings.tsv", strings), ("text.tsv", text)):
+        (folder / name).write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def patch_tree(tree, script=build.ROOT / "script"):

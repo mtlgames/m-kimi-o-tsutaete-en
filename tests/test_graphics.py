@@ -17,7 +17,7 @@ pytestmark = pytest.mark.skipif(not (TREE / "SLPS_003.93").is_file(), reason="no
 
 def test_redraws_stay_in_their_rectangles():
     done = gfx.redraw(TREE)
-    assert sum(map(len, done.values())) == 15
+    assert sum(map(len, done.values())) == 17
     for file, entries in done.items():
         for entry, (name, old, new, rects) in entries.items():
             assert old.px != new.px, (name, file, entry)

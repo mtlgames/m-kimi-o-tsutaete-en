@@ -1,0 +1,2 @@
+e80011E9C	Diagnostic for a message without its line end (8001CE60). Every message line on the disc has one: check_build.py compares all of them.
+e8006CF74	The save's title, drawn by the console's own memory card manager, never by the game. Read back from the card in phase 5 (docs/re/engine.md).

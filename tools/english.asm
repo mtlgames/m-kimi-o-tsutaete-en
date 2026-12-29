@@ -51,10 +51,18 @@
     .ascii "%s"
     .byte 0
 
-; The action caption used a fixed X for every Japanese item.
+; The action caption has an X per item, 200 for every Japanese one: they start near the middle of the bar. The English
+; ones are centred on x216 (tests/test_english.py holds them to it). The marker build needs the whole bar.
 .org 0x800684E8
+.ifdef PROPORTIONAL
+    .word 175, 204, 197, 185, 197, 205, 201
+.else
     .word 138, 138, 138, 138, 138, 138, 138
+.endif
 
+; The font's only double quote is a closing one: straight marks read right at both ends of a quoted choice.
+.org 0x8006DE24 + (0x22 - 0x21) * 11
+    .byte 0x50,0x50,0x50,0,0,0,0,0,0,0,0
 ; JIS Roman yen and overline -> ASCII backslash and tilde.
 .org 0x8006DE24 + (0x5C - 0x21) * 11
     .byte 0,0x80,0x80,0x40,0x40,0x20,0x10,0x10,8,8,0

@@ -22,7 +22,7 @@
 | `/x00` | 2,930 | Player surname macro | Expanded by `0x8001CFB8` (`sprintf("%-8s", 0x800C2FD0)` + `strcat`). Watch the 8-byte padding in `%-8s` when testing English player names! |
 | `/x01` | 4 | Player given name macro | Only appears in unused slot `[0]` (`"/x00/x01"`) of each file. (`0x8001D000` formats `0x800C2FDA` into stack and doesn't `strcat`.) |
 | `/x02`..`/x1F` | 0 | Unused stubs | No-ops (`02..05`) or debug placeholders `[0b]`..`[--]` (`06..1F`) in table `0x8006A258`. |
-| `\t` (`0x09`) | 57 | Raw tab | Leading indent on 14 routine activity lines per file (`\t  （勉強するか・・・。`) and one tab inside the MESS04 diary header. |
+| `\t` (`0x09`) | 57 | Raw tab | Leading indent on 14 routine activity lines per file (`\t  （勉強するか・・・。`) and one tab inside the MESS04 diary header. The original draws it as a stray `?` (seen on the Japanese disc, `m1_0001`); the English build leaves it out. |
 
 ### Low-Level Renderer Slash Codes (`0x80030414`, jump table `0x80013508`)
 

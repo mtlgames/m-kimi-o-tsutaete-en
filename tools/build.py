@@ -11,6 +11,7 @@ ISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 DISC = "m [emu] - Kimi o Tsutaete (Japan)"
 CUE = ROOT / "rom" / f"{DISC}.cue"
 OUTPUT = ROOT / "build/m_kimi_o_tsutaete_en.cue"
+MARKER = ROOT / "build/marker.cue"  # its own file: the marker check must not replace the English disc under test
 
 
 def run_iso(tool: str, cwd: Path, *args):
@@ -40,8 +41,9 @@ def main():
     parser.add_argument("--marker", action="store_true", help="Build the English engine with stress markers")
     parser.add_argument("--identity", action="store_true", help="Change nothing: rebuild the Japanese disc")
     parser.add_argument("--english", action="store_true", help="The English build, which is the default")
-    parser.add_argument("--out", type=Path, default=OUTPUT, help="CUE path (default: %(default)s)")
+    parser.add_argument("--out", type=Path, help=f"CUE path (default: {OUTPUT}, with --marker {MARKER})")
     args = parser.parse_args()
+    args.out = args.out or (MARKER if args.marker else OUTPUT)
     if args.marker + args.identity + args.english > 1:
         parser.error("choose one of --marker, --identity and --english")
     args.english = not args.marker and not args.identity
@@ -52,9 +54,11 @@ def main():
             from marker import patch_tree
             patch_tree(stage / "tree")
         if args.english:
-            from english import patch_tree
+            from english import patch_tree, write_lists
             patch_tree(stage / "tree")
         repack(stage, args.out)
+        if args.english:
+            write_lists(stage / "tree", args.out.parent)
     kind = "English markers" if args.marker else "English" if args.english else "original Japanese, identity build"
     print(f"Built {args.out} ({kind})")
 

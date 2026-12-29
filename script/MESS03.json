@@ -12463,7 +12463,7 @@
  {
   "id": "m3_1112",
   "jp": "芝居を見る暇あったら受験勉強すれば？",
-  "en": "If you've got time for plays, why not study instead?",
+  "en": "Got time for plays? Why not study for your exams?",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -12991,7 +12991,7 @@
  {
   "id": "m3_1160",
   "jp": "羽田さんは晴れた日が好きなんだ。",
-  "en": "So you like sunny days, Haneda-san.",
+  "en": "So you, for one, like sunny days, Haneda-san.",
   "max": null,
   "box": "reply",
   "status": "done",
@@ -14641,7 +14641,7 @@
  {
   "id": "m3_1310",
   "jp": "　私、この前吉祥寺{n}さんと演劇について{n}話し合ったんです。{n}　吉祥寺さんは私の{n}芝居はまだまだだっ{n}ていうんです。{n}　彼は私のことを嫌{n}いなのかしら。{n}　だって、私の演技{n}の全てを否定するの{n}ですよ。{n}　なぜでしょう。",
-  "en": "The other day, Kichijoji-san and I had a discussion about theater.{n}He says my acting still has a long way to go.{n}I wonder, does he dislike me?{n}After all, he rejects everything about my performance.{n}Why would that be?",
+  "en": "The other day, I discussed theater with Kichijoji-san.{n}He says my acting still has a long way to go.{n}I wonder, does he dislike me?{n}After all, he rejects everything about my performance.{n}Why would that be?",
   "max": null,
   "box": "diary",
   "status": "done",
@@ -14850,7 +14850,7 @@
  {
   "id": "m3_1329",
   "jp": "　本当に良かった。{n}　だって、お互いに{n}否定しあうなんて悲{n}しいでしょ。",
-  "en": "I truly am glad.{n}It is sad to dismiss each other's views, is it not?",
+  "en": "I truly am glad.{n}It is sad when two actors dismiss each other, is it not?",
   "max": null,
   "box": "response",
   "status": "done",

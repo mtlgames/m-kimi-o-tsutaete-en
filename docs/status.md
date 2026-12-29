@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started (phase 7 passed 2026-12-30). `python -X utf8 tools/build.py` builds the English disc.
+- **Phase:** 9. Release: not started (phase 8 passed 2026-12-30). `python -X utf8 tools/build.py` builds the English disc.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -23,17 +23,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - All 37 debug scenes, the two edited saves included, boot on the English disc (`work/qa/en_all`).
     - Outside review of phase 7 (2026-12-30), 4 Important findings, all fixed: eight-letter names overlapped on save and load (now stacked, seen with `MMMMMMMM`/`WWWWWWWW` on both screens, `work/qa/names`); the disc check passed with translations and pointers missing (`check_build.py` now reads every message, pointer, key, redraw and sprite list back against pinned counts); the fit check skipped prompts, defaults and fixed fields (`layout.row_problems`, plus the English export through `boxes.py`); writes and hooks had no ledger (`romdiff.py --writes`, `tools/exe_sites.tsv`, incoming-branch scan; the slash hook no longer breaks the branch at 8003061C). The 2 Minor findings are open, below.
   - Second outside review of phase 7 (2026-12-30), 2 Important findings, fixed: the EXE check replayed the patcher and so allowed its own stray writes (`check_build.py` now also holds the EXE to declared ranges, and `english.Exe` logs every single write, the .asm ones from armips' listing); the fit check ignored printf widths (a translation must keep the Japanese conversions exactly). `check.py` passes, the built disc is unchanged (SHA-1 `63fe028a...`) and cold boot smoke passes. Of the 3 Minor findings the engine notes are fixed; 2 are under Next.
-- **Next:** phase 8.
-  - Minor, phase 7 review: add the built-text Japanese scan (`jp_left.py --sjis`, and `--kanji-runs --min 2`, on EXE targets and decoded banks) to the check, with each non-display hit explained. The reviewer found kept strings such as `m1_1375` and `m4_0488`, labelled comments.
-  - Minor, phase 7 review: the `diary_read` warp pairs `m1_1002` with `m1_1003`, a data label (`/*Ｒ０１*/`), which is the stray `R 0 1 *` on the shot. Use a real entry and response in `tools/debug/warp.lua` and recapture before visual QA.
-  - Visual QA tour and verdicts (`work/qa/manifest.tsv`), agent playtest later at phase 9. Cold boot every time.
-  - Stress saves with 8-letter names (`MMMMMMMM`) in dialogue, profile and diary screens (entry, save and load are checked).
-  - `textcover.py` needs tours that reach the strings; long credits and heap use are only covered by one credits warp.
-  - A Japanese save's two-byte name shows correctly on the English load screen (`work/saves/base.mcd`); not tried in dialogue.
+  - Phase 8 (2026-12-30) passed `python -X utf8 tools/check_qa.py` (visual verdicts, text coverage, centred labels, smoke).
+    - Tour, all from cold boots on the built disc: `tools/tour.py` plays every message in its own box through the game's event engine and diary (67 blocks), `tools/screens.py` every menu, card message, name entry, the credits and the stress cases with eight-letter names (66 rows). 496 contact sheets, each read by codex (`docs/visual-qa-brief.md`), the menu screens beside the original's. Disc SHA-1 `4083d24e...`. 5,411 of 5,413 strings seen; `docs/text_unshown.tsv` gives the reason for the other 2.
+    - Found and fixed: action captions off-centre; quotes that opened with a closing mark; one-word last lines; diary lines behind the avatar (her answer comes above the entry, so lines 3 to 8 can land there); the diary's weekday against its bracket; a stray `?` before the routine lines, a bug of the original; "time passes" dots too faint to see; two signs in backdrops still in Japanese (scoreboard, drama contest; both seen in the game, `m1_0325` and `m1_0577`). Four story chapters with changed lines were read again and passed.
+    - `check_build.py` now also fails on Japanese left in the EXE's display strings. Message lines kept in Japanese are the data rows of `script/keep_jp.txt`.
+    - The marker build has its own file (`build/marker.cue`), so the phase 5 check no longer replaces the English disc.
+- **Next:** phase 9, release.
+  - Agent playtest of every chapter on the release candidate, 4 page screenshots, `tools/release.py` from the skill's `assets/release.py`, the zip. After any change to text or code: the QA tour line in `AGENTS.md`.
+  - Not covered by the tour: the game's own path from day to day over a whole route. The tour starts each event by number.
 - **Open bugs:** none known.
 - **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
   - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.
   - D13: one swimsuit joke by Kamiya, who is 15, is milder than the Japanese.
   - D12: the title's subtitle 君を伝えて and the school crest 翔 stay Japanese.
+  - D14: small signs in photographs (festival stalls, a temple lantern, a shop) and 神 on a festival coat stay Japanese.
   - Keyboard input in the emulator's own window was not tried: it needs a person at the machine. Scripted input works. To
     try it, run `tools/pcsx/pcsx-redux.exe` and open the disc's `.cue`.

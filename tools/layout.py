@@ -9,6 +9,7 @@ Script text holds paragraphs: {k}{n} starts a new page, {n} forces a line break,
 import re
 import string
 import sys
+from itertools import combinations
 
 FONT = 0x8006DE24  # 11 bytes per glyph, '!' first
 ADVANCE = 0x80093200
@@ -20,12 +21,14 @@ SURNAME = 56  # {x00}: the name entry takes eight letters, the widest are 7 px (
 TOKEN = re.compile(r"\{[^}]*\}")
 DOTS = ".{n}.{n}."
 # box: (line widths in px, the last one repeats; lines per page; pages allowed)
-DIARY = [112] * 6 + [102] * 2 + [112] * 4  # the avatar covers the end of lines 7 and 8
+# The avatar covers the end of page lines 7 and 8. Her answer to the last reply, none or up to 4 lines, is printed above
+# the entry (8001FF60), so any of the entry's lines 3 to 8 can land there.
+DIARY = [112] * 2 + [102] * 6 + [112] * 4
 BOXES = {
     "dialogue": ([236, 236, 230], 3, True),  # the page arrow sits at the end of line 3
     "choice2": ([236], 1, False), "choice4": ([236], 1, False), "reply": ([236], 1, False),
     "diary": (DIARY, 12, False),
-    "response": ([102], 4, False),  # may start beside the avatar when the entry is short
+    "response": ([102], 4, False),  # tops the next page of the diary, above that day's entry
     "schedule": ([150], 1, False), "weekday": ([18], 1, False), "diary_weekday": ([18], 1, False),
     "location": ([92], 1, False), "job": ([92], 1, False), "job_label": ([42], 1, False),
     "weekend": ([92], 1, False), "gift": ([92], 1, False), "price": ([42], 1, False),
@@ -120,16 +123,30 @@ def limit(box, line):
     return widths[min(line, len(widths) - 1)]
 
 
+def balance(lines, at, box, indent):
+    """The end of a paragraph (page lines at, at + 1, ..) broken anew into as many lines, so that its last line is not
+    one word alone. Then the fewest one-word lines, then the breaks nearest to the old ones. Unchanged if none fits."""
+    words, best = " ".join(lines).split(), None
+    for cuts in combinations(range(1, len(words)), len(lines) - 1):
+        ends = (0, *cuts, len(words))
+        new = [(indent if n == 0 else "") + " ".join(words[a:b]) for n, (a, b) in enumerate(zip(ends, ends[1:]))]
+        if ends[-1] - ends[-2] > 1 and all(px(line) <= limit(box, at + n) for n, line in enumerate(new)):
+            key = sum(b - a == 1 for a, b in zip(ends, ends[1:])), -sum(cuts)
+            best = min(best or (key, new), (key, new))
+    return best[1] if best else lines
+
+
 def wrap(text, box):
     """[[line, ..], ..] per page. Words never split; a word wider than the line is left for problems() to report."""
     pages = []
     for page in re.split(r"\{[kK]\}\{n\}", re.sub(r"\{k\}$", "", text)):
         lines = []
-        if page == DOTS:
-            pages.append([" " * 38 + "."] * 3)  # "time passes", centred like the original
+        if page.endswith(DOTS):  # "time passes": the original's own dots in their old place, 120 px in; "." is too faint
+            speaker = page[:-len(DOTS)].rstrip()
+            pages.append([start + " " * ((120 - px(start)) // px(" ")) + "\u30fb" for start in (speaker, "", "")])
             continue
         for part in page.split("{n}"):
-            line = ""
+            first, line = len(lines), ""
             # Diary paragraphs are indented like the original: it also sets her response off from the entry above.
             indent = "   " if box in ("diary", "response") else re.match(" *", part)[0]
             for word in part.split():
@@ -140,6 +157,9 @@ def wrap(text, box):
                 else:
                     line = trial
             lines.append(line)
+            if len(lines) > first + 1 and " " not in line:
+                at = max(first, len(lines) - 4)
+                lines[at:] = balance(lines[at:], at, box, indent if at == first else "")
         pages.append(lines)
     return pages
 

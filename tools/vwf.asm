@@ -31,7 +31,7 @@
 .org 0x80024FF0
     addiu a1, s1, 0x35     ; diary screen: day x, was 0x38 (now as on the daily screen)
 .org 0x80025020
-    addiu a1, s1, 0x47     ; diary screen: weekday x, was 0x50
+    addiu a1, s1, 0x4B     ; diary screen: weekday x, was 0x50 (s1 is 4 px left of the daily screen's origin)
 
 ; Month and day of the daily screen are printed "%6d": the padding must keep its 6 px.
 .org 0x80017258

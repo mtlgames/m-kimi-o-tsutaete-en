@@ -108,7 +108,7 @@ local SCENES = {
   profile_mayumi    = { mode = "system_sub", route = 3, day = 5, sub = 2 },
   -- Exchange Diary & Reply / Present / Date-Spot Selection (DIARY00, MG01..04, MTP13)
   diary_read        = { mode = "system_sub", route = 0, day = 5, sub = 1,
-                        diary_entries = { {1000, 1001}, {1002, 1003} } },
+                        diary_entries = { {905, 910}, {915, 920} } },  -- her answer, then the next entry
   diary_stress      = { mode = "system_sub", route = 0, day = 5, sub = 1,
                         diary_entries = { {896, 903}, {897, 904} } },
   diary_choices     = { mode = "prologue_quiz", four = true },

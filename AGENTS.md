@@ -8,9 +8,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests, translation gate, disc write check; the pre-commit hook runs this)
 - Text:     `python -X utf8 tools/check_translation.py`  (lint, story gate, graphics; `tools/batches.py`, `tools/review.py` and `tools/gfx.py` do the parts)
 - Build:    `python -X utf8 tools/build.py`  -> build/m_kimi_o_tsutaete_en.cue + .bin  (`--identity`: the unchanged disc)
-- Markers:  `python -X utf8 tools/check_marker.py` builds with `--marker` and verifies the width tour. See `docs/re/engine.md`.
+- Markers:  `python -X utf8 tools/check_marker.py` builds `build/marker.cue` with `--marker` and verifies the width tour. See `docs/re/engine.md`.
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/m_kimi_o_tsutaete_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Regen:    `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/m [emu] - Kimi o Tsutaete (Japan).cue" --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --resume --sav-cases "work/saves/test_*.mcd" --sav-route "2000 -;6 start;300 -;6 start;300 -;6 start;120 -;6 right;60 -;6 circle;750 -;6 circle;90 -;6 circle;1400 -" --sav-flag 800AE330=02`
+- QA tour: `python -X utf8 tools/tour.py run` and `tools/screens.py run` (unchanged blocks are skipped), then both with `sheets`, `python -X utf8 tools/check_qa.py init`, new verdicts (`docs/visual-qa-brief.md`), `python -X utf8 tools/check_qa.py`. Don't build while a tour runs.
 - Viewer:   `python -X utf8 tools/debug/string_viewer.py --route 1 --start 230 --end 234 --out work/qa/viewer_test`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (lists rebuildable/downloadable files; `--yes` deletes)

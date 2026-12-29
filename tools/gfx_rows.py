@@ -365,7 +365,77 @@ def cards(tims):
     return [(x0, top - 2, x1 - x0, height + 4) for top, height in CARD]
 
 
+# The scoreboard photo: the upright lines between its columns, and heights of the roof's shadow and of the first cross
+# line, both straight. The board climbs to the right, so columns 8 and 9 leave the picture at the top.
+COLUMNS = (0, 40, 64, 90, 117, 147, 178, 212, 250, 291, 332)
+
+
+def shadow(x):
+    return 85 - 0.4 * x
+
+
+def crossline(x):
+    return 142 - 0.33 * x + 0.00003 * x * x
+
+
+def sample(mask, u, v):
+    x, y = u * mask.width - 0.5, v * mask.height - 0.5
+    return mask.getpixel((round(x), round(y))) if 0 <= round(x) < mask.width and 0 <= round(y) < mask.height else 0
+
+
+def scoreboard(tims):
+    tim, rects = tims[0], []
+    for n, (left, right) in enumerate(zip(COLUMNS, COLUMNS[1:])):
+        cell = {(x, y) for x in range(left + (n and 3), min(right - 2, 320))
+                for y in range(max(0, round(shadow(x)) + 3), round(crossline(x)) - 3)}
+        white = {p for p in cell if min(gfx.rgb(tim.px[p[1]][p[0]])) > 150 or gfx.rgb(tim.px[p[1]][p[0]])[0] > 125}
+        ink = {p for p in cell if any((p[0] + a, p[1] + b) in white for a in range(-2, 3) for b in range(-2, 3))}
+        old = {p: gfx.rgb(tim.px[p[1]][p[0]]) for p in cell - ink}
+        for x, y in ink:  # the board shades slowly: mix the nearest clean pixels of the four directions
+            near = []
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                for d in range(1, 60):
+                    if (x + d * dx, y + d * dy) in old:
+                        near.append((1 / d, old[x + d * dx, y + d * dy]))
+                        break
+            total = sum(w for w, _ in near)
+            tim.px[y][x] = gfx.rgb15([sum(w * c[i] for w, c in near) / total for i in range(3)], tim.px[y][x] & 0x8000)
+        text = str(n) if n else "TEAM"
+        mask = gfx.text_mask(text, 40, 200)
+        mask = mask.crop(mask.getbbox())
+        a, b = (0.06, 0.9) if not n else (0.24, 0.76)
+        for x, y in cell:
+            f = 0
+            for i in range(9):  # 3 x 3 samples a pixel
+                px, py = x + (i % 3 - 1) / 3, y + (i // 3 - 1) / 3
+                top, bottom = shadow(px), crossline(px)
+                u, v = (px - left) / (right - left), (py - top) / (bottom - top)
+                low, high = (0.3, 0.76) if not n else (0.2, 0.84)
+                f += sample(mask, (u - a) / (b - a), (v - low) / (high - low)) / 255 / 9
+            if f > 0.05:
+                back = gfx.rgb(tim.px[y][x])
+                tim.px[y][x] = gfx.rgb15([(1 - f) * c + f * w for c, w in zip(back, (238, 238, 248))], tim.px[y][x] & 0x8000)
+        rects.append((min(x for x, _ in cell), min(y for _, y in cell), max(x for x, _ in cell) - min(x for x, _ in cell) + 1,
+                      max(y for _, y in cell) - min(y for _, y in cell) + 1))
+    return rects
+
+
+def contest(tims):
+    """The sign over the stage at the drama contest, 70 x 9 px and 3 px higher at its right end."""
+    tim, mask = tims[0], gfx.text_mask("Drama Contest", 60, 1000)
+    mask = mask.crop(mask.getbbox())
+    for x in range(157, 224):
+        top = 77 - (x - 155) * 3 / 70
+        for y in range(round(top), round(top) + 7):
+            f = sum(sample(mask, (x + (i % 6 + 0.5) / 6 - 157.5) / 66, (y + (i // 6 + 0.5) / 6 - round(top)) / 7)
+                    for i in range(36)) / 255 / 36
+            tim.px[y][x] = gfx.rgb15([255 - min(1, 1.5 * f) * 235] * 3, tim.px[y][x] & 0x8000)
+    return [(157, 73, 67, 12)]
+
+
 ROWS = {
+    "scoreboard": ([("BG02/EV_00_04.BDP", 0)], scoreboard),
+    "contest_sign": ([("BG03/EV_09_02.BDP", 0)], contest),
     "title_buttons": ([("DIARY00/OPENING.BDP", 35)], title),
     "entry_help": ([("DIARY00/ENTRY.BDP", 6)], help_bar),
     "entry_tabs": ([("DIARY00/ENTRY.BDP", 7)], tabs),

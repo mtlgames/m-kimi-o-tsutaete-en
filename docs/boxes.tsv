@@ -2,8 +2,8 @@
 dialogue	px	240	work/qa/marker/event_route1_intro/final.png	x40 y160/176/192. 40,40,39 cells per page. Arrow at x275.
 choice2	none	40	work/qa/marker/prologue_quiz/final.png	x40..279, two rows 30px apart.
 choice4	px	240	work/qa/marker/diary_choices/final.png	x40..279, one line of 40 each, four rows 20px apart.
-diary	self	18	work/qa/marker/diary_stress/final.png	x32/176, y66..178. Lines 7-8 max 17 beside avatar. Reserve four of 16 for the response.
-response	self	18	work/qa/marker/diary_stress/final.png	Right leaf lines 5..8 when appended to a 12-line entry.
+diary	self	18	work/qa/marker/diary_stress/final.png	x32/176, y66..178. Page lines 7-8 max 17 beside avatar. Her answer to the last reply, up to four lines, comes above the entry.
+response	self	18	work/qa/marker/diary_stress/final.png	Left leaf lines 1..4, above the next day's entry.
 schedule	none	26	work/qa/marker/daily_ability/final.png	x138..293, y27. Action caption.
 weekday	none	2	work/qa/marker/daily_ability/final.png	x79 y27, between parentheses.
 location	none	16	work/qa/marker/school_map/final.png	x205..300. School destination.

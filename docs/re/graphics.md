@@ -25,6 +25,8 @@ the listed rectangles; `gfx.py preview NAME` writes before and after pictures to
 | 10 | `date_menu` | The same three buttons, ten date spots, the date bar |
 | 11, 12 | `save_slots` | `/` in the date line; 円 removed, the coin icon already shows the yen sign |
 | 13-16 | `profile_cards` | All seven lines, parchment and English watermarks rebuilt from the other cards |
+| - (`BG02/EV_00_04`) | `scoreboard` | Backdrop of the baseball match: TEAM, 1 to 9 (added in phase 8: the survey had filed it as scenery, but it fills the screen) |
+| - (`BG03/EV_09_02`) | `contest_sign` | Sign over the stage of the drama contest: Drama Contest (missed by the survey, added in phase 8) |
 | 17 | - | Kept Japanese: `翔` is the school's crest, an emblem and not a message. |
 
 - Sprite records of the `0x0321` entries: 20 bytes `u v x y clut tp w h a b 1000 1000`. With `tp` flag `0x1000` (8x8) or
@@ -63,5 +65,5 @@ the listed rectangles; `gfx.py preview NAME` writes before and after pictures to
 - **`DIARY00/SCH00.BDP[5]`**: Isometric school campus buildings (labels are font-drawn from EXE `0x80068848`).
 - **`DIARY00/SL_MG.BDP[16..19]`**, **`MG00/MG00..04.BDP`**: Chibi character sprite sheets (no Japanese text).
 - **`DIARY00/OPENING.BDP[0..20, 23..32]`**: Character portraits and sky/scene stills.
-- **`BG00..BG04` (104 TIMs)**: Digitized real-world photographs only (zero UI/chapter/ending cards; incidental background photo details such as distant festival stalls in `EV_04_01` and a baseball scoreboard in `EV_00_04` are environmental scenery).
+- **`BG00..BG04` (104 TIMs)**: Digitized real-world photographs only, no UI, chapter or ending cards. All were looked at again in phase 8: the scoreboard and the contest sign above are redrawn; the festival stalls of `EV_04_01`, the temple lantern of `EV_04_02` and the shop sign of `CO_03_05` stay, as signs in photographs of real places (D14).
 - **`GIRL00..GIRL09` (251 TIMs)**: Character standing portraits, event CGs, and 10 ASCII placeholder cards (`17-01`..`17_10` in `GIRL09/A17_01..10.BDP`).

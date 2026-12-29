@@ -7,7 +7,7 @@ import sys
 
 from skill import SCRIPTS
 from marker import QA
-from build import ROOT, OUTPUT
+from build import ROOT, MARKER
 
 SCENES = {
     "boot": 0, "save_test": 6100, "daily_ability": 2900, "daily_personality": 2930,
@@ -23,7 +23,7 @@ def capture(scene):
     frames = SCENES[scene]
     out = QA / scene
     args = [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"),
-            str(OUTPUT), "--out", str(out), "--smoke"]
+            str(MARKER), "--out", str(out), "--smoke"]
     if scene == "boot":
         args.extend(["--route", "tools/routes/boot.txt"])
     else:
@@ -52,7 +52,7 @@ STAMP = QA / "tour.sha256"
 
 
 def sources():
-    paths = [OUTPUT, OUTPUT.with_suffix(".bin"), QA / "markers.tsv", Path(__file__)]
+    paths = [MARKER, MARKER.with_suffix(".bin"), QA / "markers.tsv", Path(__file__)]
     paths.extend(ROOT / "tools" / name for name in (
         "build.py", "extract.py", "marker.py", "bdp.py", "tbl.py", "english.asm",
         "debug/warp.lua", "routes/boot.txt"))

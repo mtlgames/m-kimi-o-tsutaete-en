@@ -1,5 +1,6 @@
 """The English layout: letter widths against the disc's own font, wrapping, labels and copies."""
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -30,6 +31,23 @@ def test_wrap_and_limits():
     lines, = layout.wrap("So today I write.{n}Second paragraph.", "diary")
     assert lines == ["   So today I write.", "   Second paragraph."]
     assert layout.render("A.{k}{n}.{n}.{n}.{k}{n}B.", "dialogue").count("{k}{n}") == 2
+    for page in (".{n}.{n}.", "Musashino: .{n}.{n}."):  # the original's three dots stand 120 px in, one above the other
+        dots, = layout.wrap(page, "dialogue")
+        assert [line[-1] for line in dots] == ["\u30fb"] * 3 and all(117 < layout.px(line[:-1]) <= 120 for line in dots)
+    with pytest.raises(ValueError):
+        english.encode_message("\u541b", "dialogue")
+    page, = layout.wrap("Shinbashi: She only just got here, and she's being transferred already? That's awfully "
+                        "quick, if you ask me.", "dialogue")
+    assert page[-1] == "ask me." and not layout.problems(" ".join(page), "dialogue")  # not "me." alone
+
+
+def test_captions_are_centred():
+    """The seven action captions of the daily screen: x table in english.asm, strings behind the table at 800684CC."""
+    source = (build.ROOT / "tools/english.asm").read_text(encoding="utf-8")
+    table = [int(x) for x in re.search(r"\.org 0x800684E8\n\.ifdef PROPORTIONAL\n +\.word (.+)", source)[1].split(",")]
+    rows = json.loads((build.ROOT / "script/exe.json").read_text(encoding="utf-8"))
+    names = {int(p, 16): r["en"] for r in rows for p in r["ptr"]}
+    assert table == [216 - layout.px(names[0x800684CC + 4 * i]) // 2 for i in range(7)]
 
 
 def test_encoding():

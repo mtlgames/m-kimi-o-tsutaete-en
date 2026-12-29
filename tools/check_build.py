@@ -2,6 +2,7 @@
 
 - Read back: every translated message and EXE string is on the disc (following each pointer and lui pair), every
   keyboard key, redrawn texture and moved sprite list is the expected one, and each table has its expected count.
+- No Japanese string is left where the EXE's pointers or code can reach it, except those script/keep_jp.txt explains.
 - Writes: the EXE differs from the original only inside the declared ranges (hooks, font, advance table, text
   slots, pointers, keyboard, relocation pool), and exactly by the ordered writes of the patch steps
   (tools/romdiff.py: original bytes, final bytes, no two writes overlapping). The .asm hooks sit only on the sites
@@ -40,7 +41,7 @@ FREE = range(0x80093000, 0x80094000)  # hook bodies and the advance table, in un
 BODIES = ((0x80093000, 0x100), (0x80093100, 0x100), (layout.ADVANCE, 0x80), (0x80093300, 0x200))
 # What a complete English disc holds. A translation or a redraw added or dropped on purpose changes a number here.
 COUNTS = {"MESS01": 1332, "MESS02": 1290, "MESS03": 1312, "MESS04": 1290, "EXE strings": 189,
-          "EXE references": 196, "keys": 240, "textures": 15, "sprite lists": 2}
+          "EXE references": 196, "keys": 240, "textures": 17, "sprite lists": 2}
 
 
 def script(name):
@@ -116,6 +117,34 @@ def readback(old, new):
     problems += [f"{table}: {counts.get(table)} read back, expected {COUNTS[table]}"
                  for table in COUNTS if counts.get(table) != COUNTS[table]]
     return problems, counts
+
+
+JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]|[\uff66-\uff9f]{3}")
+STRINGS = (range(0x80010000, 0x80013680), range(0x8006CF74, 0x8006CFB4), range(0x800AD8A8, 0x800AE064),
+           range(marker.POOL, marker.LIMIT))
+TABLES = (range(0x8006846C, 0x8006DE24, 4), range(0x800AD8A8, 0x800AE064, 4))  # the game's pointer words
+
+
+def japanese_problems(exe):
+    """Japanese the game can still reach. Not by the extractor's list: every pointer word of the data sections and every
+    address the code builds is followed. (Unreferenced originals stay behind where a string moved to the pool.)"""
+    keep = {line.split()[0] for line in (build.ROOT / "script/keep_jp.txt").read_text(encoding="utf-8").splitlines()
+            if line and not line.startswith("#")}
+    refs = {unpack_from("<I", exe, offset(at))[0]: at for table in TABLES for at in table}
+    refs |= dict(extract.literal_refs(exe))
+    found, reached = [], 0
+    for address, source in sorted(refs.items()):
+        if not any(address in area for area in STRINGS):
+            continue
+        text = exe[offset(address):exe.index(0, offset(address))].decode("cp932", "replace")
+        if text and min(text) < " ":
+            continue  # a jump table: the game's text holds no control bytes
+        reached += 1
+        if JAPANESE.search(text) and f"e{address:08X}" not in keep:
+            found.append(f"{EXE}: Japanese at {address:08X}, reached from {source:08X}: {text!r}")
+    if reached < 400:  # 477 today: the walk itself must not silently come up empty
+        found.append(f"{EXE}: the scan for Japanese followed only {reached} strings")
+    return found
 
 
 def sites():
@@ -270,6 +299,7 @@ def main():
         problems += compare(old, new)
         found, counts = readback(old, new)
         problems += found
+        problems += japanese_problems((new / EXE).read_bytes())
         problems += site_problems((old / EXE).read_bytes())
         problems += range_problems(old / EXE, new / EXE)
         problems += write_problems(old / EXE, new / EXE, tmp)

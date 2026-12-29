@@ -48,7 +48,7 @@ def verify_disc():
         strings[key] = text
     with TemporaryDirectory() as tmp:
         tree = Path(tmp) / "tree"
-        build.run_iso("dumpsxiso", Path(tmp), "-x", "tree", "-s", "layout.xml", build.OUTPUT)
+        build.run_iso("dumpsxiso", Path(tmp), "-x", "tree", "-s", "layout.xml", build.MARKER)
         exe = (tree / "SLPS_003.93").read_bytes()
         for n in range(1, 5):
             payload, = bdp.unpack((tree / f"EVENT/MESS0{n}.BDP").read_bytes())
