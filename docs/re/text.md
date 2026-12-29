@@ -22,7 +22,7 @@
 | `/x00` | 2,930 | Player surname macro | Expanded by `0x8001CFB8` (`sprintf("%-8s", 0x800C2FD0)` + `strcat`). Watch the 8-byte padding in `%-8s` when testing English player names! |
 | `/x01` | 4 | Player given name macro | Only appears in unused slot `[0]` (`"/x00/x01"`) of each file. (`0x8001D000` formats `0x800C2FDA` into stack and doesn't `strcat`.) |
 | `/x02`..`/x1F` | 0 | Unused stubs | No-ops (`02..05`) or debug placeholders `[0b]`..`[--]` (`06..1F`) in table `0x8006A258`. |
-| `\t` (`0x09`) | 57 | Raw tab | Leading indent on 14–15 routine activity lines per file (`\t  （勉強するか・・・。`). |
+| `\t` (`0x09`) | 57 | Raw tab | Leading indent on 14 routine activity lines per file (`\t  （勉強するか・・・。`) and one tab inside the MESS04 diary header. |
 
 ### Low-Level Renderer Slash Codes (`0x80030414`, jump table `0x80013508`)
 
@@ -66,12 +66,12 @@ Strings live in three regions of `SLPS_003.93`: `.rodata` (`0x8001002C..0x80012D
 | Shop / Gift items | `0x80068788`..`0x800687D4` | 20 | `.rodata` (`0x80010178..9C`) + `.sdata` (`0x800AD97C..EC`) | `ＣＤ`, `花束`, `指輪`, `時計`, `人形`, `詩集`, `靴`, `ゲーム`, `洋服`, `小説`, `帽子`, `マンガ`, `ハーブ`, `まりも`, `鏡`, `参考書`, `鉄アレイ`, `ドリンク剤`, `イヤリング`, `オルゴール` |
 | Price label | `0x800ADA04` | 1 | `.sdata` (`0x800AD9FC`) | `値段 :` |
 | School locations | `0x80068848`..`0x80068854` | 4 | `.rodata` (`0x800101D8`) + `.sdata` (`0x800ADA10..20`) | `実習棟`, `管理棟`, `グラウンド`, `体育館` |
-| Ending credits | `0x8006888C`..`0x8006919C` | ~103 | `.rodata` (`0x800102BC..0x80010D53`) + `.sdata` (`0x800ADA48..68`) | Title, `ＣＡＳＴ`, 4 VAs, `ＳＴＡＦＦ`, roles, names, themes, companies, `(C) 1996` (translate per D3) |
-| Memory card messages | `0x8006CF14`..`0x8006CF70` + `0x800ADB14` | 26 | `.rodata` (`0x800126A8..0x8001289F`) | Save/load/format/corrupt/full prompts (incl. half-width katakana `ﾌｫ-ﾏｯﾄ...`) |
+| Ending credits | `0x8006887C`..`0x800691DC`, stride 8 | 301 pointers, 100 targets | `.rodata` (`0x800102BC..0x80010D57`) + `.sdata` (`0x800ADA48..73`) | 99 nonempty strings plus the shared spacer. Translate per D3. |
+| Memory card messages | `0x8006CF14`..`0x8006CF70` + `0x800ADB14..18` | 26 | `.rodata` (`0x800126A8..0x800128A3`) | Save/load/format/corrupt/full prompts (incl. half-width katakana `ﾌｫ-ﾏｯﾄ...`) |
 | Memory card save title | `lui/addiu` at `0x80021EE4` | 1 | `.data` (`0x8006CF74`, 64-byte slot) | `　ｍ　～　君を伝えて　～　` (PS1 BIOS Memory Card Shift-JIS header) |
 | Date & debug formats | `lui/addiu` in `.text` | 6 | `.rodata` (`0x80012CB8..0x80012D07`) | `%2d月%2d日(%s)`, `[%4d:%4d]`, `[優しさ:%4d]`..`[現実:%4d]` |
-| Name / birthday entry | `lui/addiu` in `.text` | 7 | `.rodata` (`0x80012D08..0x80012DDD`) | Prompts (`名前を教えてね`, `誕生日は？`, `血液型は？`, error prompts) + default name `うえの` `こうすけ` |
-| Name-entry & date grids | `0x8006CFF0`..`0x8006D574` | 315 | `.sdata` (`0x800ADB30..0x800AE064`) | ASCII ` 0`..`31`, days `日`..`土`, full-width `あ..ん`, `ア..ン`, `Ａ..Ｚ`, `ａ..ｚ`, `０..９`, `！？☆`, `AB`, `０１..３１`, `Ａ  ` |
+| Name / birthday entry | `0x8006D4E8..F8` + inline defaults | 5 prompts, 5 defaults | `0x80012D08..0x80012DDF`, `0x800AE050..67` | Default name `うえの` `こうすけ`, month/day `１０` `０１`, blood type `Ａ  ` |
+| Name-entry & date grids | `0x8006CFF0..0x8006D088`, `0x8006D128..0x8006D4E4`, `0x8006D4FC..0x8006D574` | 310 pointers | `.sdata` (`0x800ADB30..0x800AE03F` with a gap at `0x800ADBCC..D7`) | 32 ASCII dates, 7 weekdays, two 120-key pages and 31 full-width dates. The `AB` key also has a code reference at `0x80029534`. |
 | Runtime error strings | `lui/addiu` in `.text` | 2 | `.rodata` (`0x80011E9C..0x80011EDD`) | `エラー：改行がありません`, `番号[%d]が未定義です、最大は[%d]番です` |
 
 ### Non-Text / Untouchable EXE String Tables (DO NOT TRANSLATE)
@@ -84,3 +84,12 @@ Strings live in three regions of `SLPS_003.93`: `.rodata` (`0x8001002C..0x80012D
 - `0x80011E90`: `@MES951201` (validated by `strcmp` in `0x8001CD54`!)
 - `0x800ADAE8..0x800ADB04`: `/x`, `/n`, `bu00:`, `bu10:`, `*`
 - `0x80013680..0x80014D2C`: Sony PsyQ SDK strings
+
+## Phase 4 extraction (verified by `tests/test_extract.py`)
+
+Run `python -X utf8 tools/extract.py` to unpack the verified disc and generate missing JSON banks. Existing files are preserved. Use `--out work/fresh` for a clean comparison and `--lang en` to select the target field. The codec in `tools/tbl.py` uses a CP932 table generated in memory. The original script needs no hex escapes.
+
+- `MESS01..04.json` keep one row per physical slot. The ID matches the viewer, e.g. `m1_0230`. The offset starts at the first byte of the BDP payload. Keep the order, including the 194 data rows (177 event labels, 4 diary headers, 4 name templates and 9 empty slots). `dup` links matching slots in the shared 0–229 prefix by index. Similar lines elsewhere remain independent. Each diary block has a label, three diary variants, four reply choices and four responses. Confirm box assignments in the marker build. Message `max` stays null until measured.
+- Tokens preserve the slash codes verbatim after encoding. Preserve `{tab}`, spaces, `{x00}` and `{x01}`. The 3,719 lowercase page waits include 3,718 `{k}{n}` pairs and a final lone `{k}` at `m3_0234`. Also check the uppercase `{K}` in `m1_0627`. Keep both originals for the Japanese roundtrip.
+- `exe.json` keys each string by RAM address prefixed with `e`. `ptr` gives every pointer word and `lui` every adjacent LUI/ADDIU pair by the first instruction's address. The references are uppercase hex RAM addresses. `also` lists additional uses of the same string. The 497 rows include five engine format strings and the blank credits spacer marked as data. `max` gives the in-place byte budget excluding the NUL. Preserve these physical limits separately from later pixel measurements. The CD item ends at `0x800AD9F0` inclusive, so its next three bytes must stay untouched.
+- The gate reconstructs the four complete BDPs, accounts for 5,525 bytes in 21 EXE extents including terminators and fill, and checks 700 pointer words and 22 instruction pairs. A separate kana/name scan includes all 660 BDP entries after decompression. Incidental matches outside the script were TIM pixels and two sequential kana conversion tables. Short fragments, dynamically built text and lettering drawn as graphics still need in-game checks.

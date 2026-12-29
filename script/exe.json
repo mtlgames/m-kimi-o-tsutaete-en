@@ -1,0 +1,6692 @@
+[
+ {
+  "id": "e8001002C",
+  "jp": "システム",
+  "en": "",
+  "max": 11,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684E4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010038",
+  "jp": "アルバイト",
+  "en": "",
+  "max": 11,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684D8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010044",
+  "jp": "情報収集",
+  "en": "",
+  "max": 11,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010070",
+  "jp": "{V}%d:%2.2d{v}",
+  "en": "",
+  "max": 15,
+  "box": "format",
+  "status": "data",
+  "notes": "Engine format string",
+  "ptr": [],
+  "lui": [
+   "800172A0"
+  ]
+ },
+ {
+  "id": "e80010124",
+  "jp": "レンタルビデオ",
+  "en": "",
+  "max": 15,
+  "box": "job",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800686A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010134",
+  "jp": "ファーストフード",
+  "en": "",
+  "max": 19,
+  "box": "job",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006869C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010148",
+  "jp": "道路工事",
+  "en": "",
+  "max": 11,
+  "box": "job",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068694"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010154",
+  "jp": "土日のみ可",
+  "en": "",
+  "max": 11,
+  "box": "job_label",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800AD970"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010178",
+  "jp": "鉄アレイ",
+  "en": "",
+  "max": 11,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010184",
+  "jp": "ドリンク剤",
+  "en": "",
+  "max": 11,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687C8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010190",
+  "jp": "イヤリング",
+  "en": "",
+  "max": 11,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687B8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001019C",
+  "jp": "オルゴール",
+  "en": "",
+  "max": 11,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800101D8",
+  "jp": "グラウンド",
+  "en": "",
+  "max": 11,
+  "box": "location",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068850"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800102BC",
+  "jp": "（Ｃ）１９９６  Ｄａｚｚ",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006919C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800102D8",
+  "jp": "（Ｃ）１９９６  ＮＥＸＵＳ  ＩＮＴＥＲＡＣＴ",
+  "en": "",
+  "max": 47,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80069194"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010308",
+  "jp": "              有限会社ダズ",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800690A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010324",
+  "jp": "              株式会社ネクサスインターラクト",
+  "en": "",
+  "max": 47,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006909C",
+   "800690D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010354",
+  "jp": "              Ｔｒｅａｓｕｒｅ  Ｈｏｕｓｅ",
+  "en": "",
+  "max": 43,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006904C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010380",
+  "jp": "              ＰＡＧＥ  ＯＮＥ",
+  "en": "",
+  "max": 31,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80069044"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800103A0",
+  "jp": "              代々木アニメーション学院",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80069034"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800103C8",
+  "jp": "              ８１プロデュース",
+  "en": "",
+  "max": 31,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006902C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800103E8",
+  "jp": "              グループ  こまどり",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80069024"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001040C",
+  "jp": "              ＣｏＣｏＳＴＵＤＩＯ",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80069014"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010430",
+  "jp": "              日本アニメーション株式会社",
+  "en": "",
+  "max": 43,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006900C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001045C",
+  "jp": "              芦川  マヤ",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068FCC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010478",
+  "jp": "広報担当",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068FBC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010484",
+  "jp": "              布施  譲",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F9C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001049C",
+  "jp": "              鈴木  謙",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F94"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800104B4",
+  "jp": "販売担当",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F84"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800104C0",
+  "jp": "              出町  浩一郎",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F5C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800104DC",
+  "jp": "              真下  浩一",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800104F8",
+  "jp": "              河野  賢司",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F44"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010514",
+  "jp": "              牧田  優一",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F34"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010530",
+  "jp": "              小林  克規  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F24"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010554",
+  "jp": "              遠藤  重夫  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F1C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010578",
+  "jp": "              高瀬  俊一  （ＷＥＣ）",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068F0C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800105A0",
+  "jp": "制作協力",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068EFC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800105AC",
+  "jp": "              山谷  敏昭  （ＣｏＣｏ）",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068ECC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800105D4",
+  "jp": "録音エンジニア",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068EBC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800105E4",
+  "jp": "              佐藤  浩司  （ＣｏＣｏ）",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068EA4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001060C",
+  "jp": "キャスティング",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068E94"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001061C",
+  "jp": "              小関  芳明  （ＣｏＣｏ）",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068E7C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010644",
+  "jp": "録音ディレクター",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068E6C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010658",
+  "jp": "              「ふたりのクリスマス」",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068E24"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010680",
+  "jp": "エンディングテーマ",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068E0C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010694",
+  "jp": "              歌  ：ＭＯＭＯ",
+  "en": "",
+  "max": 31,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DEC",
+   "80068E4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800106B4",
+  "jp": "              編曲：オガタマサシ（Ｏ－ＧＡＴＡ）",
+  "en": "",
+  "max": 51,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DE4",
+   "80068E44"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800106E8",
+  "jp": "              作曲：Ｔｏｙ’ｓ  Ｐｌａｎｅｔ",
+  "en": "",
+  "max": 47,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DDC",
+   "80068E3C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010718",
+  "jp": "              作詞：Ｔｏｙ’ｓ  Ｐｌａｎｅｔ",
+  "en": "",
+  "max": 47,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DD4",
+   "80068E34"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010748",
+  "jp": "              「そんな君が大好きだから」",
+  "en": "",
+  "max": 43,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DC4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010774",
+  "jp": "オープニングテーマ",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068DAC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010788",
+  "jp": "              尾形  雅史  （Ｏ－ＧＡＴＡ）",
+  "en": "",
+  "max": 43,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D8C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800107B4",
+  "jp": "サウンド",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D7C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800107C0",
+  "jp": "              北本  幸寛",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D64"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800107DC",
+  "jp": "サウンドコーディネーター",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D54"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800107F8",
+  "jp": "              大川  忍",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D2C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010810",
+  "jp": "タイトル",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068D1C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001081C",
+  "jp": "              中島  淑子  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CFC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010840",
+  "jp": "              四俣  理香  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CF4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010864",
+  "jp": "              古里  久代  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CCC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010888",
+  "jp": "色彩設定／仕上げ検査",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CBC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800108A0",
+  "jp": "              富田  和美  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CA4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800108C4",
+  "jp": "              古山  匠    （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C9C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800108E8",
+  "jp": "              伊藤  広治  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C94"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001090C",
+  "jp": "              三浦  久美子（ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C8C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010930",
+  "jp": "              三浦  辰夫  （ＮＡ）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C5C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010954",
+  "jp": "作画監督／キャラクターデザイン",
+  "en": "",
+  "max": 31,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010974",
+  "jp": "              横田  弘志",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C24"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010990",
+  "jp": "              久保  雄樹",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C1C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800109AC",
+  "jp": "              木村  則博",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C14"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800109C8",
+  "jp": "グラフィック",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C04"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800109D8",
+  "jp": "              夏堀   大 ",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068BEC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800109F4",
+  "jp": "アートディレクター",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068BDC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A08",
+  "jp": "              桑原  敏道",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068BB4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A24",
+  "jp": "              佐々木貴之",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068BAC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A40",
+  "jp": "              真継  隆治",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068BA4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A5C",
+  "jp": "              菊地  宏",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B9C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A74",
+  "jp": "              佐藤  信夫",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B94"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010A90",
+  "jp": "              鈴木  治雄",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B8C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010AAC",
+  "jp": "              阿閉  雅宏",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B84"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010AC8",
+  "jp": "プログラム",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B74"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010AD4",
+  "jp": "              水口  大",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B5C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010AEC",
+  "jp": "              梅澤  卓司",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B54"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B08",
+  "jp": "              橋詰  正樹",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B24",
+  "jp": "プランニング",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B3C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B34",
+  "jp": "              松本   健",
+  "en": "",
+  "max": 23,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B1C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B4C",
+  "jp": "システムデザイン",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068B0C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B60",
+  "jp": "              曲木  一博",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068AE4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B7C",
+  "jp": "ディレクター",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068AD4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010B8C",
+  "jp": "              岡野  修身",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068AB4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010BA8",
+  "jp": "プロデューサー",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068AA4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010BB8",
+  "jp": "              藤井  大樹",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068A84"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010BD4",
+  "jp": "制作総指揮",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068A74"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010BE0",
+  "jp": "ＳＴＡＦＦ",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068A4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010BEC",
+  "jp": "              （８１プロデュース）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800689CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C10",
+  "jp": "              山口  由里子",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800689C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C2C",
+  "jp": "    赤坂  真弓",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800689BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C3C",
+  "jp": "              （代々木アニメーション学院）",
+  "en": "",
+  "max": 43,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800689A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C68",
+  "jp": "              宮川  美保",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006899C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C84",
+  "jp": "    羽田  みゆき",
+  "en": "",
+  "max": 19,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068994"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010C98",
+  "jp": "              佐藤  多美",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068974"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010CB4",
+  "jp": "    神谷  高美",
+  "en": "",
+  "max": 15,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006896C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010CC4",
+  "jp": "              （グループこまどり）",
+  "en": "",
+  "max": 35,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068954",
+   "8006897C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010CE8",
+  "jp": "              坂本  真綾",
+  "en": "",
+  "max": 27,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006894C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010D04",
+  "jp": "    武蔵野  香／ナレーション",
+  "en": "",
+  "max": 31,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068944"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010D24",
+  "jp": "ＣＡＳＴ",
+  "en": "",
+  "max": 11,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006891C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80010D30",
+  "jp": "　　　　　　　「ｍ　～君を伝えて～」",
+  "en": "",
+  "max": 39,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006888C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80011E9C",
+  "jp": "エラー：改行がありません",
+  "en": "",
+  "max": 27,
+  "box": "error",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "8001CE68"
+  ]
+ },
+ {
+  "id": "e80011EB8",
+  "jp": "番号[%d]が未定義です、最大は[%d]番です",
+  "en": "",
+  "max": 39,
+  "box": "error",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "8001D2F4"
+  ]
+ },
+ {
+  "id": "e800126A8",
+  "jp": "ファイルがありません",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF70"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800126C0",
+  "jp": "セーブができません",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF6C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800126D4",
+  "jp": "使用できません",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF68"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800126E4",
+  "jp": "よろしいですか？",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF64"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800126F8",
+  "jp": "ロード中です",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF60"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012708",
+  "jp": "セーブ中です",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF5C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012718",
+  "jp": "上書きしても",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF58"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012728",
+  "jp": "抜かないで下さい",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF54"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001273C",
+  "jp": "チェック中です",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF50"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001274C",
+  "jp": "ロードが終わりました",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF4C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012764",
+  "jp": "セーブできました",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF48"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012778",
+  "jp": "ヘッダーがおかしいよ",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF44"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012790",
+  "jp": "チェックサムがおかしいよ",
+  "en": "",
+  "max": 27,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF40"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800127AC",
+  "jp": "このデータは",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF3C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800127BC",
+  "jp": "ファイルの数が多いです",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF38"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800127D4",
+  "jp": "空きブロックが無いので",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF34"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800127EC",
+  "jp": "ﾌｫ-ﾏｯﾄが終わりました",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF30"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012804",
+  "jp": "ﾌｫ-ﾏｯﾄしますか？",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF2C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012818",
+  "jp": "ﾌｫ-ﾏｯﾄされていません",
+  "en": "",
+  "max": 23,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF28"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012830",
+  "jp": "入っていません",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF24"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012840",
+  "jp": "壊れています",
+  "en": "",
+  "max": 15,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF20"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012850",
+  "jp": "メモリーカードに",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF1C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012864",
+  "jp": "メモリーカードが",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF18"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012878",
+  "jp": "メモリーカードを",
+  "en": "",
+  "max": 19,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CF14"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e8001288C",
+  "jp": "がないよ",
+  "en": "",
+  "max": 11,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800ADB18"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012898",
+  "jp": "　でーた",
+  "en": "",
+  "max": 11,
+  "box": "card",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800ADB14"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012CB8",
+  "jp": "%2d月%2d日(%s)",
+  "en": "",
+  "max": 15,
+  "box": "date",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "800257C0"
+  ]
+ },
+ {
+  "id": "e80012CC8",
+  "jp": "[%4d:%4d]",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "800284D4",
+   "8002868C"
+  ]
+ },
+ {
+  "id": "e80012CD4",
+  "jp": "[優しさ:%4d]",
+  "en": "",
+  "max": 15,
+  "box": "debug",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "8002858C"
+  ]
+ },
+ {
+  "id": "e80012CE4",
+  "jp": "[情熱:%4d]",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "800285C4"
+  ]
+ },
+ {
+  "id": "e80012CF0",
+  "jp": "[献身:%4d]",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "800285FC"
+  ]
+ },
+ {
+  "id": "e80012CFC",
+  "jp": "[現実:%4d]",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028634"
+  ]
+ },
+ {
+  "id": "e80012D08",
+  "jp": "名前になってないよ __ __ __ __  __ __ __ __",
+  "en": "",
+  "max": 43,
+  "box": "prompt",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4F8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012D34",
+  "jp": "そんな日付ないよ　 __ __ 月 __ __ 日",
+  "en": "",
+  "max": 39,
+  "box": "prompt",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4F4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012D5C",
+  "jp": "血液型は？         __ 型",
+  "en": "",
+  "max": 27,
+  "box": "prompt",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4F0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012D78",
+  "jp": "誕生日は？         __ __ 月 __ __ 日",
+  "en": "",
+  "max": 39,
+  "box": "prompt",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4EC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012DA0",
+  "jp": "名前を教えてね     __ __ __ __  __ __ __ __",
+  "en": "",
+  "max": 43,
+  "box": "prompt",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4E8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e80012DCC",
+  "jp": "うえの",
+  "en": "",
+  "max": 7,
+  "box": "default_name",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028C48"
+  ]
+ },
+ {
+  "id": "e80012DD4",
+  "jp": "こうすけ",
+  "en": "",
+  "max": 11,
+  "box": "default_name",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028C80"
+  ]
+ },
+ {
+  "id": "e8006CF74",
+  "jp": "　ｍ　～　君を伝えて　～　",
+  "en": "",
+  "max": 63,
+  "box": "card_title",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80021EE4"
+  ]
+ },
+ {
+  "id": "e800AD8A8",
+  "jp": "睡眠",
+  "en": "",
+  "max": 7,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684E0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8B0",
+  "jp": "買物",
+  "en": "",
+  "max": 7,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684DC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8B8",
+  "jp": "運動",
+  "en": "",
+  "max": 7,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684D4",
+   "8006856C"
+  ],
+  "lui": [],
+  "also": [
+   "ability"
+  ]
+ },
+ {
+  "id": "e800AD8C0",
+  "jp": "勉強",
+  "en": "",
+  "max": 7,
+  "box": "schedule",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800684D0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8C8",
+  "jp": "土",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068538"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8CC",
+  "jp": "金",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068534"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8D0",
+  "jp": "木",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068530"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8D4",
+  "jp": "水",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006852C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8D8",
+  "jp": "火",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068528"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8DC",
+  "jp": "月",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068524"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8E0",
+  "jp": "日",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068520"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8E4",
+  "jp": "容姿",
+  "en": "",
+  "max": 7,
+  "box": "ability",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068570"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8EC",
+  "jp": "学力",
+  "en": "",
+  "max": 7,
+  "box": "ability",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068568"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8F4",
+  "jp": "体力",
+  "en": "",
+  "max": 7,
+  "box": "ability",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068564"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD8FC",
+  "jp": "理想",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800685B0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD904",
+  "jp": "現実",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800685AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD90C",
+  "jp": "自尊",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800685A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD914",
+  "jp": "献身",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800685A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD91C",
+  "jp": "冷静",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800685A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD924",
+  "jp": "情熱",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006859C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD92C",
+  "jp": "厳しさ",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068598"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD934",
+  "jp": "優しさ",
+  "en": "",
+  "max": 7,
+  "box": "personality",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068594"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD94C",
+  "jp": "{V}%6d{v}",
+  "en": "",
+  "max": 7,
+  "box": "format",
+  "status": "data",
+  "notes": "Engine format string",
+  "ptr": [],
+  "lui": [
+   "800171C4"
+  ]
+ },
+ {
+  "id": "e800AD954",
+  "jp": "%6d",
+  "en": "",
+  "max": 3,
+  "box": "format",
+  "status": "data",
+  "notes": "Engine format string",
+  "ptr": [],
+  "lui": [
+   "80017230"
+  ]
+ },
+ {
+  "id": "e800AD95C",
+  "jp": "喫茶店",
+  "en": "",
+  "max": 7,
+  "box": "job",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800686A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD964",
+  "jp": "警備員",
+  "en": "",
+  "max": 7,
+  "box": "job",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068698"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD974",
+  "jp": "時給 :",
+  "en": "",
+  "max": 7,
+  "box": "job_label",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800AD96C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD97C",
+  "jp": "参考書",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687D0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD984",
+  "jp": "鏡",
+  "en": "",
+  "max": 3,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD988",
+  "jp": "まりも",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD990",
+  "jp": "ハーブ",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687C0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD998",
+  "jp": "マンガ",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9A0",
+  "jp": "帽子",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687B4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9A8",
+  "jp": "小説",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687B0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9B0",
+  "jp": "洋服",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9B8",
+  "jp": "ゲーム",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9C0",
+  "jp": "靴",
+  "en": "",
+  "max": 3,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800687A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9C4",
+  "jp": "詩集",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006879C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9CC",
+  "jp": "人形",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068798"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9D4",
+  "jp": "時計",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068794"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9DC",
+  "jp": "指輪",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068790"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9E4",
+  "jp": "花束",
+  "en": "",
+  "max": 7,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006878C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9EC",
+  "jp": "ＣＤ",
+  "en": "",
+  "max": 4,
+  "box": "gift",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068788"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AD9FC",
+  "jp": "値段 :",
+  "en": "",
+  "max": 7,
+  "box": "price",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800ADA04"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA10",
+  "jp": "体育館",
+  "en": "",
+  "max": 7,
+  "box": "location",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068854"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA18",
+  "jp": "管理棟",
+  "en": "",
+  "max": 7,
+  "box": "location",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006884C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA20",
+  "jp": "実習棟",
+  "en": "",
+  "max": 7,
+  "box": "location",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068848"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA48",
+  "jp": "販売",
+  "en": "",
+  "max": 7,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "800690C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA50",
+  "jp": "制作",
+  "en": "",
+  "max": 7,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006908C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA58",
+  "jp": "協力",
+  "en": "",
+  "max": 7,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068FFC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA60",
+  "jp": "彩色",
+  "en": "",
+  "max": 7,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068CE4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA68",
+  "jp": "作画",
+  "en": "",
+  "max": 7,
+  "box": "credits",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "80068C7C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADA70",
+  "jp": "",
+  "en": "",
+  "max": 3,
+  "box": "credits",
+  "status": "data",
+  "notes": "Credits spacer",
+  "ptr": [
+   "8006887C",
+   "80068884",
+   "80068894",
+   "8006889C",
+   "800688A4",
+   "800688AC",
+   "800688B4",
+   "800688BC",
+   "800688C4",
+   "800688CC",
+   "800688D4",
+   "800688DC",
+   "800688E4",
+   "800688EC",
+   "800688F4",
+   "800688FC",
+   "80068904",
+   "8006890C",
+   "80068914",
+   "80068924",
+   "8006892C",
+   "80068934",
+   "8006893C",
+   "8006895C",
+   "80068964",
+   "80068984",
+   "8006898C",
+   "800689AC",
+   "800689B4",
+   "800689D4",
+   "800689DC",
+   "800689E4",
+   "800689EC",
+   "800689F4",
+   "800689FC",
+   "80068A04",
+   "80068A0C",
+   "80068A14",
+   "80068A1C",
+   "80068A24",
+   "80068A2C",
+   "80068A34",
+   "80068A3C",
+   "80068A44",
+   "80068A54",
+   "80068A5C",
+   "80068A64",
+   "80068A6C",
+   "80068A7C",
+   "80068A8C",
+   "80068A94",
+   "80068A9C",
+   "80068AAC",
+   "80068ABC",
+   "80068AC4",
+   "80068ACC",
+   "80068ADC",
+   "80068AEC",
+   "80068AF4",
+   "80068AFC",
+   "80068B04",
+   "80068B14",
+   "80068B24",
+   "80068B2C",
+   "80068B34",
+   "80068B44",
+   "80068B64",
+   "80068B6C",
+   "80068B7C",
+   "80068BBC",
+   "80068BC4",
+   "80068BCC",
+   "80068BD4",
+   "80068BE4",
+   "80068BF4",
+   "80068BFC",
+   "80068C0C",
+   "80068C2C",
+   "80068C34",
+   "80068C3C",
+   "80068C44",
+   "80068C54",
+   "80068C64",
+   "80068C6C",
+   "80068C74",
+   "80068C84",
+   "80068CAC",
+   "80068CB4",
+   "80068CC4",
+   "80068CD4",
+   "80068CDC",
+   "80068CEC",
+   "80068D04",
+   "80068D0C",
+   "80068D14",
+   "80068D24",
+   "80068D34",
+   "80068D3C",
+   "80068D44",
+   "80068D4C",
+   "80068D5C",
+   "80068D6C",
+   "80068D74",
+   "80068D84",
+   "80068D94",
+   "80068D9C",
+   "80068DA4",
+   "80068DB4",
+   "80068DBC",
+   "80068DCC",
+   "80068DF4",
+   "80068DFC",
+   "80068E04",
+   "80068E14",
+   "80068E1C",
+   "80068E2C",
+   "80068E54",
+   "80068E5C",
+   "80068E64",
+   "80068E74",
+   "80068E84",
+   "80068E8C",
+   "80068E9C",
+   "80068EAC",
+   "80068EB4",
+   "80068EC4",
+   "80068ED4",
+   "80068EDC",
+   "80068EE4",
+   "80068EEC",
+   "80068EF4",
+   "80068F04",
+   "80068F14",
+   "80068F2C",
+   "80068F3C",
+   "80068F54",
+   "80068F64",
+   "80068F6C",
+   "80068F74",
+   "80068F7C",
+   "80068F8C",
+   "80068FA4",
+   "80068FAC",
+   "80068FB4",
+   "80068FC4",
+   "80068FD4",
+   "80068FDC",
+   "80068FE4",
+   "80068FEC",
+   "80068FF4",
+   "80069004",
+   "8006901C",
+   "8006903C",
+   "80069054",
+   "8006905C",
+   "80069064",
+   "8006906C",
+   "80069074",
+   "8006907C",
+   "80069084",
+   "80069094",
+   "800690AC",
+   "800690B4",
+   "800690BC",
+   "800690CC",
+   "800690DC",
+   "800690E4",
+   "800690EC",
+   "800690F4",
+   "800690FC",
+   "80069104",
+   "8006910C",
+   "80069114",
+   "8006911C",
+   "80069124",
+   "8006912C",
+   "80069134",
+   "8006913C",
+   "80069144",
+   "8006914C",
+   "80069154",
+   "8006915C",
+   "80069164",
+   "8006916C",
+   "80069174",
+   "8006917C",
+   "80069184",
+   "8006918C",
+   "800691A4",
+   "800691AC",
+   "800691B4",
+   "800691BC",
+   "800691C4",
+   "800691CC",
+   "800691D4",
+   "800691DC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADAA8",
+  "jp": "{V}%d{v}",
+  "en": "",
+  "max": 7,
+  "box": "format",
+  "status": "data",
+  "notes": "Engine format string",
+  "ptr": [],
+  "lui": [
+   "8001CF84"
+  ]
+ },
+ {
+  "id": "e800ADAB0",
+  "jp": "%-8s",
+  "en": "",
+  "max": 7,
+  "box": "format",
+  "status": "data",
+  "notes": "Engine format string",
+  "ptr": [],
+  "lui": [
+   "8001CFC4",
+   "8001D008"
+  ]
+ },
+ {
+  "id": "e800ADB30",
+  "jp": "31",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D06C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB34",
+  "jp": "30",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D068"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB38",
+  "jp": "29",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D064"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB3C",
+  "jp": "28",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D060"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB40",
+  "jp": "27",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D05C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB44",
+  "jp": "26",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D058"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB48",
+  "jp": "25",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D054"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB4C",
+  "jp": "24",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D050"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB50",
+  "jp": "23",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D04C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB54",
+  "jp": "22",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D048"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB58",
+  "jp": "21",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D044"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB5C",
+  "jp": "20",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D040"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB60",
+  "jp": "19",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D03C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB64",
+  "jp": "18",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D038"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB68",
+  "jp": "17",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D034"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB6C",
+  "jp": "16",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D030"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB70",
+  "jp": "15",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D02C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB74",
+  "jp": "14",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D028"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB78",
+  "jp": "13",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D024"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB7C",
+  "jp": "12",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D020"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB80",
+  "jp": "11",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D01C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB84",
+  "jp": "10",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D018"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB88",
+  "jp": " 9",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D014"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB8C",
+  "jp": " 8",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D010"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB90",
+  "jp": " 7",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D00C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB94",
+  "jp": " 6",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D008"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB98",
+  "jp": " 5",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D004"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADB9C",
+  "jp": " 4",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D000"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBA0",
+  "jp": " 3",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CFFC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBA4",
+  "jp": " 2",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CFF8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBA8",
+  "jp": " 1",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CFF4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBAC",
+  "jp": " 0",
+  "en": "",
+  "max": 3,
+  "box": "calendar",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006CFF0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBB0",
+  "jp": "土",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D088"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBB4",
+  "jp": "金",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D084"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBB8",
+  "jp": "木",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D080"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBBC",
+  "jp": "水",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D07C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBC0",
+  "jp": "火",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D078"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBC4",
+  "jp": "月",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D074"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBC8",
+  "jp": "日",
+  "en": "",
+  "max": 3,
+  "box": "weekday",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D070"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBD8",
+  "jp": "ｚ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBDC",
+  "jp": "ｙ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBE0",
+  "jp": "ｘ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBE4",
+  "jp": "ｗ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBE8",
+  "jp": "ｖ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D49C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBEC",
+  "jp": "ｕ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D498"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBF0",
+  "jp": "ｔ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D494"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBF4",
+  "jp": "ｓ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D490"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBF8",
+  "jp": "ｒ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D48C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADBFC",
+  "jp": "ｑ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D488"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC00",
+  "jp": "ｐ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D484"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC04",
+  "jp": "ｏ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D480"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC08",
+  "jp": "ｎ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D47C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC0C",
+  "jp": "ｍ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D478"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC10",
+  "jp": "ｌ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D474"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC14",
+  "jp": "ｋ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D470"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC18",
+  "jp": "ｊ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D46C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC1C",
+  "jp": "ｉ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D468"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC20",
+  "jp": "ｈ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D464"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC24",
+  "jp": "ｇ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D460"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC28",
+  "jp": "ｆ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D45C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC2C",
+  "jp": "ｅ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D458"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC30",
+  "jp": "ｄ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D454"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC34",
+  "jp": "ｃ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D450"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC38",
+  "jp": "ｂ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D44C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC3C",
+  "jp": "ａ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D448"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC40",
+  "jp": "＆",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D444"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC44",
+  "jp": "◎",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D440"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC48",
+  "jp": "ン",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D43C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC4C",
+  "jp": "ヲ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D438"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC50",
+  "jp": "ワ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D434"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC54",
+  "jp": "ロ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D430"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC58",
+  "jp": "レ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D42C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC5C",
+  "jp": "ル",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D428"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC60",
+  "jp": "リ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D424"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC64",
+  "jp": "ラ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D420"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC68",
+  "jp": "ッ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D418"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC6C",
+  "jp": "ョ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D414"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC70",
+  "jp": "ュ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D410"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC74",
+  "jp": "ャ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D40C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC78",
+  "jp": "ヨ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D400"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC7C",
+  "jp": "ユ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3FC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC80",
+  "jp": "ヤ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3F8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC84",
+  "jp": "モ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3F4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC88",
+  "jp": "メ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3F0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC8C",
+  "jp": "ム",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3EC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC90",
+  "jp": "ミ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3E8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC94",
+  "jp": "マ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3E4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC98",
+  "jp": "ポ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3E0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADC9C",
+  "jp": "ペ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3DC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCA0",
+  "jp": "プ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3D8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCA4",
+  "jp": "ピ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCA8",
+  "jp": "パ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3D0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCAC",
+  "jp": "ボ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCB0",
+  "jp": "ベ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3C8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCB4",
+  "jp": "ブ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCB8",
+  "jp": "ビ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3C0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCBC",
+  "jp": "バ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCC0",
+  "jp": "ホ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3B8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCC4",
+  "jp": "ヘ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3B4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCC8",
+  "jp": "フ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3B0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCCC",
+  "jp": "ヒ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCD0",
+  "jp": "ハ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCD4",
+  "jp": "ノ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCD8",
+  "jp": "ネ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D3A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCDC",
+  "jp": "ヌ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D39C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCE0",
+  "jp": "ニ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D398"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCE4",
+  "jp": "ナ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D394"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCE8",
+  "jp": "ド",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D390"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCEC",
+  "jp": "デ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D38C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCF0",
+  "jp": "ヅ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D388"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCF4",
+  "jp": "ヂ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D384"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCF8",
+  "jp": "ダ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D380"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADCFC",
+  "jp": "ト",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D37C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD00",
+  "jp": "テ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D378"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD04",
+  "jp": "ツ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D374"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD08",
+  "jp": "チ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D370"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD0C",
+  "jp": "タ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D36C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD10",
+  "jp": "ゾ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D368"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD14",
+  "jp": "ゼ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D364"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD18",
+  "jp": "ズ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D360"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD1C",
+  "jp": "ジ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D35C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD20",
+  "jp": "ザ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D358"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD24",
+  "jp": "ソ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D354"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD28",
+  "jp": "セ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D350"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD2C",
+  "jp": "ス",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D34C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD30",
+  "jp": "シ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D348"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD34",
+  "jp": "サ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D344"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD38",
+  "jp": "ゴ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D340"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD3C",
+  "jp": "ゲ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D33C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD40",
+  "jp": "グ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D338"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD44",
+  "jp": "ギ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D334"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD48",
+  "jp": "ガ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D330"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD4C",
+  "jp": "コ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D32C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD50",
+  "jp": "ケ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D328"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD54",
+  "jp": "ク",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D324"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD58",
+  "jp": "キ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D320"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD5C",
+  "jp": "カ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D31C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD60",
+  "jp": "オ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D318"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD64",
+  "jp": "エ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D314"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD68",
+  "jp": "ウ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D310"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD6C",
+  "jp": "イ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D30C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD70",
+  "jp": "ア",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D308"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD74",
+  "jp": "９",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D304",
+   "8006D4E4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD78",
+  "jp": "８",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D300",
+   "8006D4E0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD7C",
+  "jp": "７",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2FC",
+   "8006D4DC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD80",
+  "jp": "６",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2F8",
+   "8006D4D8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD84",
+  "jp": "５",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2F4",
+   "8006D4D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD88",
+  "jp": "４",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2F0",
+   "8006D4D0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD8C",
+  "jp": "３",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2EC",
+   "8006D4CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD90",
+  "jp": "２",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2E8",
+   "8006D4C8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD94",
+  "jp": "１",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2E4",
+   "8006D4C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD98",
+  "jp": "０",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2E0",
+   "8006D4C0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADD9C",
+  "jp": "？",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2D8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDA0",
+  "jp": "！",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDA4",
+  "jp": "AB",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2D0"
+  ],
+  "lui": [
+   "80029534"
+  ]
+ },
+ {
+  "id": "e800ADDA8",
+  "jp": "Ｚ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDAC",
+  "jp": "Ｙ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2C8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDB0",
+  "jp": "Ｘ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDB4",
+  "jp": "Ｗ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2C0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDB8",
+  "jp": "Ｖ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDBC",
+  "jp": "Ｕ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2B8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDC0",
+  "jp": "Ｔ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2B4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDC4",
+  "jp": "Ｓ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2B0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDC8",
+  "jp": "Ｒ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDCC",
+  "jp": "Ｑ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDD0",
+  "jp": "Ｐ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDD4",
+  "jp": "Ｏ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D2A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDD8",
+  "jp": "Ｎ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D29C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDDC",
+  "jp": "Ｍ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D298"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDE0",
+  "jp": "Ｌ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D294"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDE4",
+  "jp": "Ｋ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D290"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDE8",
+  "jp": "Ｊ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D28C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDEC",
+  "jp": "Ｉ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D288"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDF0",
+  "jp": "Ｈ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D284"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDF4",
+  "jp": "Ｇ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D280"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDF8",
+  "jp": "Ｆ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D27C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADDFC",
+  "jp": "Ｅ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D278"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE00",
+  "jp": "Ｄ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D274"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE04",
+  "jp": "Ｃ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D270"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE08",
+  "jp": "Ｂ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D26C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE0C",
+  "jp": "Ａ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D268"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE10",
+  "jp": "☆",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D260"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE14",
+  "jp": "ん",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D25C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE18",
+  "jp": "を",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D258"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE1C",
+  "jp": "わ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D254"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE20",
+  "jp": "ろ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D250"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE24",
+  "jp": "れ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D24C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE28",
+  "jp": "る",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D248"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE2C",
+  "jp": "り",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D244"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE30",
+  "jp": "ら",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D240"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE34",
+  "jp": "っ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D238"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE38",
+  "jp": "ょ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D234"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE3C",
+  "jp": "ゅ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D230"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE40",
+  "jp": "ゃ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D22C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE44",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D228",
+   "8006D23C",
+   "8006D264",
+   "8006D2DC",
+   "8006D408",
+   "8006D41C",
+   "8006D4B0",
+   "8006D4B4",
+   "8006D4B8",
+   "8006D4BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE48",
+  "jp": "ー",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D224",
+   "8006D404"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE4C",
+  "jp": "よ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D220"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE50",
+  "jp": "ゆ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D21C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE54",
+  "jp": "や",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D218"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE58",
+  "jp": "も",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D214"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE5C",
+  "jp": "め",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D210"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE60",
+  "jp": "む",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D20C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE64",
+  "jp": "み",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D208"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE68",
+  "jp": "ま",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D204"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE6C",
+  "jp": "ぽ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D200"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE70",
+  "jp": "ぺ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1FC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE74",
+  "jp": "ぷ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1F8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE78",
+  "jp": "ぴ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1F4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE7C",
+  "jp": "ぱ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1F0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE80",
+  "jp": "ぼ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1EC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE84",
+  "jp": "べ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1E8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE88",
+  "jp": "ぶ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1E4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE8C",
+  "jp": "び",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1E0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE90",
+  "jp": "ば",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1DC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE94",
+  "jp": "ほ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1D8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE98",
+  "jp": "へ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1D4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADE9C",
+  "jp": "ふ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1D0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEA0",
+  "jp": "ひ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1CC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEA4",
+  "jp": "は",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1C8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEA8",
+  "jp": "の",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1C4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEAC",
+  "jp": "ね",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1C0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEB0",
+  "jp": "ぬ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1BC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEB4",
+  "jp": "に",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1B8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEB8",
+  "jp": "な",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1B4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEBC",
+  "jp": "ど",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1B0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEC0",
+  "jp": "で",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1AC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEC4",
+  "jp": "づ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1A8"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEC8",
+  "jp": "ぢ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1A4"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADECC",
+  "jp": "だ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D1A0"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADED0",
+  "jp": "と",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D19C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADED4",
+  "jp": "て",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D198"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADED8",
+  "jp": "つ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D194"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEDC",
+  "jp": "ち",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D190"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEE0",
+  "jp": "た",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D18C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEE4",
+  "jp": "ぞ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D188"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEE8",
+  "jp": "ぜ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D184"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEEC",
+  "jp": "ず",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D180"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEF0",
+  "jp": "じ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D17C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEF4",
+  "jp": "ざ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D178"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEF8",
+  "jp": "そ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D174"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADEFC",
+  "jp": "せ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D170"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF00",
+  "jp": "す",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D16C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF04",
+  "jp": "し",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D168"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF08",
+  "jp": "さ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D164"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF0C",
+  "jp": "ご",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D160"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF10",
+  "jp": "げ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D15C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF14",
+  "jp": "ぐ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D158"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF18",
+  "jp": "ぎ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D154"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF1C",
+  "jp": "が",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D150"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF20",
+  "jp": "こ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D14C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF24",
+  "jp": "け",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D148"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF28",
+  "jp": "く",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D144"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF2C",
+  "jp": "き",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D140"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF30",
+  "jp": "か",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D13C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF34",
+  "jp": "お",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D138"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF38",
+  "jp": "え",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D134"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF3C",
+  "jp": "う",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D130"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF40",
+  "jp": "い",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D12C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF44",
+  "jp": "あ",
+  "en": "",
+  "max": 3,
+  "box": "keyboard",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D128"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF48",
+  "jp": "３１",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D574"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF50",
+  "jp": "３０",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D570"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF58",
+  "jp": "２９",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D56C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF60",
+  "jp": "２８",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D568"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF68",
+  "jp": "２７",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D564"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF70",
+  "jp": "２６",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D560"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF78",
+  "jp": "２５",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D55C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF80",
+  "jp": "２４",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D558"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF88",
+  "jp": "２３",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D554"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF90",
+  "jp": "２２",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D550"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADF98",
+  "jp": "２１",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D54C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFA0",
+  "jp": "２０",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D548"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFA8",
+  "jp": "１９",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D544"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFB0",
+  "jp": "１８",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D540"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFB8",
+  "jp": "１７",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D53C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFC0",
+  "jp": "１６",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D538"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFC8",
+  "jp": "１５",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D534"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFD0",
+  "jp": "１４",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D530"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFD8",
+  "jp": "１３",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D52C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFE0",
+  "jp": "１２",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D528"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFE8",
+  "jp": "１１",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D524"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFF0",
+  "jp": "１０",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D520"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800ADFF8",
+  "jp": "０９",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D51C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE000",
+  "jp": "０８",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D518"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE008",
+  "jp": "０７",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D514"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE010",
+  "jp": "０６",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D510"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE018",
+  "jp": "０５",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D50C"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE020",
+  "jp": "０４",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D508"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE028",
+  "jp": "０３",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D504"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE030",
+  "jp": "０２",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D500"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE038",
+  "jp": "０１",
+  "en": "",
+  "max": 7,
+  "box": "date_grid",
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   "8006D4FC"
+  ],
+  "lui": []
+ },
+ {
+  "id": "e800AE050",
+  "jp": "１０",
+  "en": "",
+  "max": 7,
+  "box": "default_date",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028CBC"
+  ]
+ },
+ {
+  "id": "e800AE058",
+  "jp": "０１",
+  "en": "",
+  "max": 7,
+  "box": "default_date",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028CE4"
+  ]
+ },
+ {
+  "id": "e800AE060",
+  "jp": "Ａ  ",
+  "en": "",
+  "max": 7,
+  "box": "default_blood",
+  "status": "new",
+  "notes": "",
+  "ptr": [],
+  "lui": [
+   "80028D0C"
+  ]
+ }
+]

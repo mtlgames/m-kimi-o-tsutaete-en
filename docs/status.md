@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started (phase 3 passed 2026-12-29). The identity build is still in Japanese.
+- **Phase:** 5. Engine spike and marker build, not started (phase 4 passed 2026-12-29). The identity build is still in Japanese.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -12,8 +12,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/string_viewer.py` (driving `warp.lua` viewer mode): hooks `expand_mess` (`0x8001D28C`), forces instant-print (`0x8001C918`), logs `TEXT m<route>_<id>` for `textcover.py`, captures every dialogue page at `wait_confirm` (`0x8001CBAC`), and builds 2x-zoomed dialogue contact sheets (`work/qa/viewer_test/sheet.png` verified on `MESS01` 230–234).
   - Phase 3 (2026-12-29) passed `python -X utf8 -m pytest -q tests/test_identity.py`. Fresh extraction and rebuild with `tools/build.py` and mkpsxiso v2.30 reproduced all five tracks byte for byte and verified their CUE indexes. The combined BIN has SHA-1 `089a15df513aec1b66005dd6319cac7856209f8b`. Cold boot reached the title menu (`work/qa/smoke/final.png`).
     - `tools/bdp.py` repacks all 393 BDPs exactly and round-trips all 313 F1 payloads. Preserve stored bytes for unchanged entries. Fresh compression may choose different references. `tools/check.py` passed all 9 tests.
-- **Next:** phase 4 (Extract).
-  - Use `docs/re/text.md` to extract the four `EVENT/MESS01–04.BDP` message banks and `SLPS_003.93` tables into `script/`. Test byte-exact decoding and re-encoding, control codes, pointer targets and full text-range coverage. Keep the identity test independent of future edits to the build tree.
+  - Phase 4 (2026-12-29) passed `python -X utf8 -m pytest -q tests/test_extract.py` (5 tests). `python -X utf8 tools/check.py` passed all 14 tests. `tools/extract.py` wrote 5,418 message slots and 497 EXE strings to `script/`. Verified exact reconstruction against a fresh unpack, all 21 EXE ranges, 700 pointers and 22 inline references. See `docs/re/text.md` for the schema and scan limits.
+- **Next:** phase 5 (Engine spike and marker build).
+  - Read the skill's pipeline marker and PS1 sections. Test the existing half-width font, patch both dialogue loops for single-byte text, and check the player-name expansion and the page waits in `m1_0627` and `m3_0234`. Keep the Japanese source fields and the identity build test intact.
+  - Build with ID markers for player-facing text, preserve data rows and verify the keyboard and save title separately. Cold boot, measure every box in the emulator and run the width gate before translation. The extraction check cannot detect code-built text or Japanese baked into images.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person at
   the machine. Scripted input works. To try it, run `tools/pcsx/pcsx-redux.exe` and open the disc's `.cue`.
