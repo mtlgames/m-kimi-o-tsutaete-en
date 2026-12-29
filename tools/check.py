@@ -9,7 +9,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = [["tools/check_rom.py"], ["-m", "pytest", "-q", "-rs", "tests"]]
+STEPS = [["tools/check_rom.py"], *(["-m", "pytest", "-q", "-rs", "-p", "no:cacheprovider", f"tests/{p.name}"]
+                                 for p in sorted((ROOT / "tests").glob("test_*.py")))]
 
 
 def main():

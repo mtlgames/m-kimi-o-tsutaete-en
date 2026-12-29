@@ -25,7 +25,7 @@ BOXES = {
     "choice2": ([236], 1, False), "choice4": ([236], 1, False), "reply": ([236], 1, False),
     "diary": (DIARY, 12, False),
     "response": ([102], 4, False),  # may start beside the avatar when the entry is short
-    "schedule": ([150], 1, False), "weekday": ([12], 1, False), "diary_weekday": ([12], 1, False),
+    "schedule": ([150], 1, False), "weekday": ([18], 1, False), "diary_weekday": ([18], 1, False),
     "location": ([92], 1, False), "job": ([92], 1, False), "job_label": ([42], 1, False),
     "weekend": ([92], 1, False), "gift": ([92], 1, False), "price": ([42], 1, False),
     "card": ([132], 1, False), "empty_slot": ([48], 1, False), "credits": ([264], 1, False),

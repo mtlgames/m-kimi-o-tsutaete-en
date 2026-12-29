@@ -2,10 +2,10 @@
  {
   "id": "e8001002C",
   "jp": "システム",
-  "en": "",
+  "en": "System",
   "max": 11,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684E4"
@@ -15,10 +15,10 @@
  {
   "id": "e80010038",
   "jp": "アルバイト",
-  "en": "",
+  "en": "Part-Time Job",
   "max": 11,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684D8"
@@ -28,10 +28,10 @@
  {
   "id": "e80010044",
   "jp": "情報収集",
-  "en": "",
+  "en": "Gather Information",
   "max": 11,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684CC"
@@ -54,10 +54,10 @@
  {
   "id": "e80010124",
   "jp": "レンタルビデオ",
-  "en": "",
+  "en": "Video Rental",
   "max": 15,
   "box": "job",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800686A4"
@@ -67,10 +67,10 @@
  {
   "id": "e80010134",
   "jp": "ファーストフード",
-  "en": "",
+  "en": "Fast Food",
   "max": 19,
   "box": "job",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006869C"
@@ -80,10 +80,10 @@
  {
   "id": "e80010148",
   "jp": "道路工事",
-  "en": "",
+  "en": "Road Work",
   "max": 11,
   "box": "job",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068694"
@@ -93,10 +93,10 @@
  {
   "id": "e80010154",
   "jp": "土日のみ可",
-  "en": "",
+  "en": "Weekends only",
   "max": 11,
-  "box": "job_label",
-  "status": "new",
+  "box": "weekend",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800AD970"
@@ -106,10 +106,10 @@
  {
   "id": "e80010178",
   "jp": "鉄アレイ",
-  "en": "",
+  "en": "Dumbbells",
   "max": 11,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687D4"
@@ -119,10 +119,10 @@
  {
   "id": "e80010184",
   "jp": "ドリンク剤",
-  "en": "",
+  "en": "Energy Drink",
   "max": 11,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687C8"
@@ -132,10 +132,10 @@
  {
   "id": "e80010190",
   "jp": "イヤリング",
-  "en": "",
+  "en": "Earrings",
   "max": 11,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687B8"
@@ -145,10 +145,10 @@
  {
   "id": "e8001019C",
   "jp": "オルゴール",
-  "en": "",
+  "en": "Music Box",
   "max": 11,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687A0"
@@ -158,10 +158,10 @@
  {
   "id": "e800101D8",
   "jp": "グラウンド",
-  "en": "",
+  "en": "Athletic Field",
   "max": 11,
   "box": "location",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068850"
@@ -171,10 +171,10 @@
  {
   "id": "e800102BC",
   "jp": "（Ｃ）１９９６  Ｄａｚｚ",
-  "en": "",
+  "en": "(C) 1996 DaZZ",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006919C"
@@ -184,10 +184,10 @@
  {
   "id": "e800102D8",
   "jp": "（Ｃ）１９９６  ＮＥＸＵＳ  ＩＮＴＥＲＡＣＴ",
-  "en": "",
+  "en": "(C) 1996 NEXUS INTERACT",
   "max": 47,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80069194"
@@ -197,10 +197,10 @@
  {
   "id": "e80010308",
   "jp": "              有限会社ダズ",
-  "en": "",
+  "en": "                            DaZZ Co., Ltd.",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800690A4"
@@ -210,10 +210,10 @@
  {
   "id": "e80010324",
   "jp": "              株式会社ネクサスインターラクト",
-  "en": "",
+  "en": "                            Nexus Interact Co., Ltd.",
   "max": 47,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006909C",
@@ -224,10 +224,10 @@
  {
   "id": "e80010354",
   "jp": "              Ｔｒｅａｓｕｒｅ  Ｈｏｕｓｅ",
-  "en": "",
+  "en": "                            Treasure House",
   "max": 43,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006904C"
@@ -237,10 +237,10 @@
  {
   "id": "e80010380",
   "jp": "              ＰＡＧＥ  ＯＮＥ",
-  "en": "",
+  "en": "                            PAGE ONE",
   "max": 31,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80069044"
@@ -250,10 +250,10 @@
  {
   "id": "e800103A0",
   "jp": "              代々木アニメーション学院",
-  "en": "",
+  "en": "                            Yoyogi Animation Gakuin",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80069034"
@@ -263,10 +263,10 @@
  {
   "id": "e800103C8",
   "jp": "              ８１プロデュース",
-  "en": "",
+  "en": "                            81 Produce",
   "max": 31,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006902C"
@@ -276,10 +276,10 @@
  {
   "id": "e800103E8",
   "jp": "              グループ  こまどり",
-  "en": "",
+  "en": "                            Group Komadori",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80069024"
@@ -289,10 +289,10 @@
  {
   "id": "e8001040C",
   "jp": "              ＣｏＣｏＳＴＵＤＩＯ",
-  "en": "",
+  "en": "                            CoCo STUDIO",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80069014"
@@ -302,10 +302,10 @@
  {
   "id": "e80010430",
   "jp": "              日本アニメーション株式会社",
-  "en": "",
+  "en": "                            Nippon Animation Co., Ltd.",
   "max": 43,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006900C"
@@ -315,10 +315,10 @@
  {
   "id": "e8001045C",
   "jp": "              芦川  マヤ",
-  "en": "",
+  "en": "                            Maya Ashikawa",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068FCC"
@@ -328,10 +328,10 @@
  {
   "id": "e80010478",
   "jp": "広報担当",
-  "en": "",
+  "en": "Public Relations",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068FBC"
@@ -341,10 +341,10 @@
  {
   "id": "e80010484",
   "jp": "              布施  譲",
-  "en": "",
+  "en": "                            Yuzuru Fuse",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F9C"
@@ -354,10 +354,10 @@
  {
   "id": "e8001049C",
   "jp": "              鈴木  謙",
-  "en": "",
+  "en": "                            Ken Suzuki",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F94"
@@ -367,10 +367,10 @@
  {
   "id": "e800104B4",
   "jp": "販売担当",
-  "en": "",
+  "en": "Sales",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F84"
@@ -380,10 +380,10 @@
  {
   "id": "e800104C0",
   "jp": "              出町  浩一郎",
-  "en": "",
+  "en": "                            Koichiro Demachi",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F5C"
@@ -393,10 +393,10 @@
  {
   "id": "e800104DC",
   "jp": "              真下  浩一",
-  "en": "",
+  "en": "                            Koichi Mashimo",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F4C"
@@ -406,10 +406,10 @@
  {
   "id": "e800104F8",
   "jp": "              河野  賢司",
-  "en": "",
+  "en": "                            Kenji Kono",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F44"
@@ -419,10 +419,10 @@
  {
   "id": "e80010514",
   "jp": "              牧田  優一",
-  "en": "",
+  "en": "                            Yuichi Makita",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F34"
@@ -432,10 +432,10 @@
  {
   "id": "e80010530",
   "jp": "              小林  克規  （ＮＡ）",
-  "en": "",
+  "en": "                            Katsunori Kobayashi (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F24"
@@ -445,10 +445,10 @@
  {
   "id": "e80010554",
   "jp": "              遠藤  重夫  （ＮＡ）",
-  "en": "",
+  "en": "                            Shigeo Endo (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F1C"
@@ -458,10 +458,10 @@
  {
   "id": "e80010578",
   "jp": "              高瀬  俊一  （ＷＥＣ）",
-  "en": "",
+  "en": "                            Shunichi Takase (WEC)",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068F0C"
@@ -471,10 +471,10 @@
  {
   "id": "e800105A0",
   "jp": "制作協力",
-  "en": "",
+  "en": "Production Assistance",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068EFC"
@@ -484,10 +484,10 @@
  {
   "id": "e800105AC",
   "jp": "              山谷  敏昭  （ＣｏＣｏ）",
-  "en": "",
+  "en": "                            Toshiaki Yamaya (CoCo)",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068ECC"
@@ -497,10 +497,10 @@
  {
   "id": "e800105D4",
   "jp": "録音エンジニア",
-  "en": "",
+  "en": "Recording Engineer",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068EBC"
@@ -510,10 +510,10 @@
  {
   "id": "e800105E4",
   "jp": "              佐藤  浩司  （ＣｏＣｏ）",
-  "en": "",
+  "en": "                            Koji Sato (CoCo)",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068EA4"
@@ -523,10 +523,10 @@
  {
   "id": "e8001060C",
   "jp": "キャスティング",
-  "en": "",
+  "en": "Casting",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068E94"
@@ -536,10 +536,10 @@
  {
   "id": "e8001061C",
   "jp": "              小関  芳明  （ＣｏＣｏ）",
-  "en": "",
+  "en": "                            Yoshiaki Koseki (CoCo)",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068E7C"
@@ -549,10 +549,10 @@
  {
   "id": "e80010644",
   "jp": "録音ディレクター",
-  "en": "",
+  "en": "Recording Director",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068E6C"
@@ -562,10 +562,10 @@
  {
   "id": "e80010658",
   "jp": "              「ふたりのクリスマス」",
-  "en": "",
+  "en": "                            \"Christmas for Two\"",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068E24"
@@ -575,10 +575,10 @@
  {
   "id": "e80010680",
   "jp": "エンディングテーマ",
-  "en": "",
+  "en": "Ending Theme",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068E0C"
@@ -588,10 +588,10 @@
  {
   "id": "e80010694",
   "jp": "              歌  ：ＭＯＭＯ",
-  "en": "",
+  "en": "                            Vocals: MOMO",
   "max": 31,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DEC",
@@ -602,10 +602,10 @@
  {
   "id": "e800106B4",
   "jp": "              編曲：オガタマサシ（Ｏ－ＧＡＴＡ）",
-  "en": "",
+  "en": "                            Arrangement: Masashi Ogata (O-GATA)",
   "max": 51,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DE4",
@@ -616,10 +616,10 @@
  {
   "id": "e800106E8",
   "jp": "              作曲：Ｔｏｙ’ｓ  Ｐｌａｎｅｔ",
-  "en": "",
+  "en": "                            Music: Toy's Planet",
   "max": 47,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DDC",
@@ -630,10 +630,10 @@
  {
   "id": "e80010718",
   "jp": "              作詞：Ｔｏｙ’ｓ  Ｐｌａｎｅｔ",
-  "en": "",
+  "en": "                            Lyrics: Toy's Planet",
   "max": 47,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DD4",
@@ -644,10 +644,10 @@
  {
   "id": "e80010748",
   "jp": "              「そんな君が大好きだから」",
-  "en": "",
+  "en": "                            \"Because I Love You Just As You Are\"",
   "max": 43,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DC4"
@@ -657,10 +657,10 @@
  {
   "id": "e80010774",
   "jp": "オープニングテーマ",
-  "en": "",
+  "en": "Opening Theme",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068DAC"
@@ -670,10 +670,10 @@
  {
   "id": "e80010788",
   "jp": "              尾形  雅史  （Ｏ－ＧＡＴＡ）",
-  "en": "",
+  "en": "                            Masashi Ogata (O-GATA)",
   "max": 43,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D8C"
@@ -683,10 +683,10 @@
  {
   "id": "e800107B4",
   "jp": "サウンド",
-  "en": "",
+  "en": "Sound",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D7C"
@@ -696,10 +696,10 @@
  {
   "id": "e800107C0",
   "jp": "              北本  幸寛",
-  "en": "",
+  "en": "                            Yukihiro Kitamoto",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D64"
@@ -709,10 +709,10 @@
  {
   "id": "e800107DC",
   "jp": "サウンドコーディネーター",
-  "en": "",
+  "en": "Sound Coordinator",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D54"
@@ -722,10 +722,10 @@
  {
   "id": "e800107F8",
   "jp": "              大川  忍",
-  "en": "",
+  "en": "                            Shinobu Okawa",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D2C"
@@ -735,10 +735,10 @@
  {
   "id": "e80010810",
   "jp": "タイトル",
-  "en": "",
+  "en": "Title",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068D1C"
@@ -748,10 +748,10 @@
  {
   "id": "e8001081C",
   "jp": "              中島  淑子  （ＮＡ）",
-  "en": "",
+  "en": "                            Yoshiko Nakajima (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CFC"
@@ -761,10 +761,10 @@
  {
   "id": "e80010840",
   "jp": "              四俣  理香  （ＮＡ）",
-  "en": "",
+  "en": "                            Rika Yotsumata (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CF4"
@@ -774,10 +774,10 @@
  {
   "id": "e80010864",
   "jp": "              古里  久代  （ＮＡ）",
-  "en": "",
+  "en": "                            Hisayo Furusato (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CCC"
@@ -787,10 +787,10 @@
  {
   "id": "e80010888",
   "jp": "色彩設定／仕上げ検査",
-  "en": "",
+  "en": "Color Design / Paint Inspection",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CBC"
@@ -800,10 +800,10 @@
  {
   "id": "e800108A0",
   "jp": "              富田  和美  （ＮＡ）",
-  "en": "",
+  "en": "                            Kazumi Tomita (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CA4"
@@ -813,10 +813,10 @@
  {
   "id": "e800108C4",
   "jp": "              古山  匠    （ＮＡ）",
-  "en": "",
+  "en": "                            Takumi Furuyama (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C9C"
@@ -826,10 +826,10 @@
  {
   "id": "e800108E8",
   "jp": "              伊藤  広治  （ＮＡ）",
-  "en": "",
+  "en": "                            Koji Ito (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C94"
@@ -839,10 +839,10 @@
  {
   "id": "e8001090C",
   "jp": "              三浦  久美子（ＮＡ）",
-  "en": "",
+  "en": "                            Kumiko Miura (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C8C"
@@ -852,10 +852,10 @@
  {
   "id": "e80010930",
   "jp": "              三浦  辰夫  （ＮＡ）",
-  "en": "",
+  "en": "                            Tatsuo Miura (NA)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C5C"
@@ -865,10 +865,10 @@
  {
   "id": "e80010954",
   "jp": "作画監督／キャラクターデザイン",
-  "en": "",
+  "en": "Animation Director / Character Design",
   "max": 31,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C4C"
@@ -878,10 +878,10 @@
  {
   "id": "e80010974",
   "jp": "              横田  弘志",
-  "en": "",
+  "en": "                            Hiroshi Yokota",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C24"
@@ -891,10 +891,10 @@
  {
   "id": "e80010990",
   "jp": "              久保  雄樹",
-  "en": "",
+  "en": "                            Yuki Kubo",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C1C"
@@ -904,10 +904,10 @@
  {
   "id": "e800109AC",
   "jp": "              木村  則博",
-  "en": "",
+  "en": "                            Norihiro Kimura",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C14"
@@ -917,10 +917,10 @@
  {
   "id": "e800109C8",
   "jp": "グラフィック",
-  "en": "",
+  "en": "Graphics",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C04"
@@ -930,10 +930,10 @@
  {
   "id": "e800109D8",
   "jp": "              夏堀   大 ",
-  "en": "",
+  "en": "                            Dai Natsubori ",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068BEC"
@@ -943,10 +943,10 @@
  {
   "id": "e800109F4",
   "jp": "アートディレクター",
-  "en": "",
+  "en": "Art Director",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068BDC"
@@ -956,10 +956,10 @@
  {
   "id": "e80010A08",
   "jp": "              桑原  敏道",
-  "en": "",
+  "en": "                            Toshimichi Kuwabara",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068BB4"
@@ -969,10 +969,10 @@
  {
   "id": "e80010A24",
   "jp": "              佐々木貴之",
-  "en": "",
+  "en": "                            Takayuki Sasaki",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068BAC"
@@ -982,10 +982,10 @@
  {
   "id": "e80010A40",
   "jp": "              真継  隆治",
-  "en": "",
+  "en": "                            Takaharu Matsugi",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068BA4"
@@ -995,10 +995,10 @@
  {
   "id": "e80010A5C",
   "jp": "              菊地  宏",
-  "en": "",
+  "en": "                            Hiroshi Kikuchi",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B9C"
@@ -1008,10 +1008,10 @@
  {
   "id": "e80010A74",
   "jp": "              佐藤  信夫",
-  "en": "",
+  "en": "                            Nobuo Sato",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B94"
@@ -1021,10 +1021,10 @@
  {
   "id": "e80010A90",
   "jp": "              鈴木  治雄",
-  "en": "",
+  "en": "                            Haruo Suzuki",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B8C"
@@ -1034,10 +1034,10 @@
  {
   "id": "e80010AAC",
   "jp": "              阿閉  雅宏",
-  "en": "",
+  "en": "                            Masahiro Atsuji",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B84"
@@ -1047,10 +1047,10 @@
  {
   "id": "e80010AC8",
   "jp": "プログラム",
-  "en": "",
+  "en": "Programming",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B74"
@@ -1060,10 +1060,10 @@
  {
   "id": "e80010AD4",
   "jp": "              水口  大",
-  "en": "",
+  "en": "                            Dai Mizuguchi",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B5C"
@@ -1073,10 +1073,10 @@
  {
   "id": "e80010AEC",
   "jp": "              梅澤  卓司",
-  "en": "",
+  "en": "                            Takuji Umezawa",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B54"
@@ -1086,10 +1086,10 @@
  {
   "id": "e80010B08",
   "jp": "              橋詰  正樹",
-  "en": "",
+  "en": "                            Masaki Hashizume",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B4C"
@@ -1099,10 +1099,10 @@
  {
   "id": "e80010B24",
   "jp": "プランニング",
-  "en": "",
+  "en": "Planning",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B3C"
@@ -1112,10 +1112,10 @@
  {
   "id": "e80010B34",
   "jp": "              松本   健",
-  "en": "",
+  "en": "                            Ken Matsumoto",
   "max": 23,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B1C"
@@ -1125,10 +1125,10 @@
  {
   "id": "e80010B4C",
   "jp": "システムデザイン",
-  "en": "",
+  "en": "System Design",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068B0C"
@@ -1138,10 +1138,10 @@
  {
   "id": "e80010B60",
   "jp": "              曲木  一博",
-  "en": "",
+  "en": "                            Kazuhiro Magaki",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068AE4"
@@ -1151,10 +1151,10 @@
  {
   "id": "e80010B7C",
   "jp": "ディレクター",
-  "en": "",
+  "en": "Director",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068AD4"
@@ -1164,10 +1164,10 @@
  {
   "id": "e80010B8C",
   "jp": "              岡野  修身",
-  "en": "",
+  "en": "                            Osami Okano",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068AB4"
@@ -1177,10 +1177,10 @@
  {
   "id": "e80010BA8",
   "jp": "プロデューサー",
-  "en": "",
+  "en": "Producer",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068AA4"
@@ -1190,10 +1190,10 @@
  {
   "id": "e80010BB8",
   "jp": "              藤井  大樹",
-  "en": "",
+  "en": "                            Daiki Fujii",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068A84"
@@ -1203,10 +1203,10 @@
  {
   "id": "e80010BD4",
   "jp": "制作総指揮",
-  "en": "",
+  "en": "Executive Producer",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068A74"
@@ -1216,10 +1216,10 @@
  {
   "id": "e80010BE0",
   "jp": "ＳＴＡＦＦ",
-  "en": "",
+  "en": "STAFF",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068A4C"
@@ -1229,10 +1229,10 @@
  {
   "id": "e80010BEC",
   "jp": "              （８１プロデュース）",
-  "en": "",
+  "en": "                            (81 Produce)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800689CC"
@@ -1242,10 +1242,10 @@
  {
   "id": "e80010C10",
   "jp": "              山口  由里子",
-  "en": "",
+  "en": "                            Yuriko Yamaguchi",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800689C4"
@@ -1255,10 +1255,10 @@
  {
   "id": "e80010C2C",
   "jp": "    赤坂  真弓",
-  "en": "",
+  "en": "        Mayumi Akasaka",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800689BC"
@@ -1268,10 +1268,10 @@
  {
   "id": "e80010C3C",
   "jp": "              （代々木アニメーション学院）",
-  "en": "",
+  "en": "                            (Yoyogi Animation Gakuin)",
   "max": 43,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800689A4"
@@ -1281,10 +1281,10 @@
  {
   "id": "e80010C68",
   "jp": "              宮川  美保",
-  "en": "",
+  "en": "                            Miho Miyagawa",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006899C"
@@ -1294,10 +1294,10 @@
  {
   "id": "e80010C84",
   "jp": "    羽田  みゆき",
-  "en": "",
+  "en": "        Miyuki Haneda",
   "max": 19,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068994"
@@ -1307,10 +1307,10 @@
  {
   "id": "e80010C98",
   "jp": "              佐藤  多美",
-  "en": "",
+  "en": "                            Tami Sato",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068974"
@@ -1320,10 +1320,10 @@
  {
   "id": "e80010CB4",
   "jp": "    神谷  高美",
-  "en": "",
+  "en": "        Takami Kamiya",
   "max": 15,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006896C"
@@ -1333,10 +1333,10 @@
  {
   "id": "e80010CC4",
   "jp": "              （グループこまどり）",
-  "en": "",
+  "en": "                            (Group Komadori)",
   "max": 35,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068954",
@@ -1347,10 +1347,10 @@
  {
   "id": "e80010CE8",
   "jp": "              坂本  真綾",
-  "en": "",
+  "en": "                            Maaya Sakamoto",
   "max": 27,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006894C"
@@ -1360,10 +1360,10 @@
  {
   "id": "e80010D04",
   "jp": "    武蔵野  香／ナレーション",
-  "en": "",
+  "en": "        Kaori Musashino / Narration",
   "max": 31,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068944"
@@ -1373,10 +1373,10 @@
  {
   "id": "e80010D24",
   "jp": "ＣＡＳＴ",
-  "en": "",
+  "en": "CAST",
   "max": 11,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006891C"
@@ -1386,10 +1386,10 @@
  {
   "id": "e80010D30",
   "jp": "　　　　　　　「ｍ　～君を伝えて～」",
-  "en": "",
+  "en": "                            \"m [emu]: Kimi o Tsutaete\"",
   "max": 39,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006888C"
@@ -1399,10 +1399,10 @@
  {
   "id": "e80011E9C",
   "jp": "エラー：改行がありません",
-  "en": "",
+  "en": "Error: a line break is missing.",
   "max": 27,
   "box": "error",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1412,10 +1412,10 @@
  {
   "id": "e80011EB8",
   "jp": "番号[%d]が未定義です、最大は[%d]番です",
-  "en": "",
+  "en": "Number [%d] is undefined. The last one is [%d].",
   "max": 39,
   "box": "error",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1425,10 +1425,10 @@
  {
   "id": "e800126A8",
   "jp": "ファイルがありません",
-  "en": "",
+  "en": "No file found.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF70"
@@ -1438,10 +1438,10 @@
  {
   "id": "e800126C0",
   "jp": "セーブができません",
-  "en": "",
+  "en": "Saving is not possible.",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF6C"
@@ -1451,10 +1451,10 @@
  {
   "id": "e800126D4",
   "jp": "使用できません",
-  "en": "",
+  "en": "Cannot be used.",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF68"
@@ -1464,10 +1464,10 @@
  {
   "id": "e800126E4",
   "jp": "よろしいですか？",
-  "en": "",
+  "en": "Are you sure?",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF64"
@@ -1477,10 +1477,10 @@
  {
   "id": "e800126F8",
   "jp": "ロード中です",
-  "en": "",
+  "en": "Loading...",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF60"
@@ -1490,10 +1490,10 @@
  {
   "id": "e80012708",
   "jp": "セーブ中です",
-  "en": "",
+  "en": "Saving...",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF5C"
@@ -1503,10 +1503,10 @@
  {
   "id": "e80012718",
   "jp": "上書きしても",
-  "en": "",
+  "en": "Overwrite this file?",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF58"
@@ -1516,10 +1516,10 @@
  {
   "id": "e80012728",
   "jp": "抜かないで下さい",
-  "en": "",
+  "en": "Please do not remove it.",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF54"
@@ -1529,10 +1529,10 @@
  {
   "id": "e8001273C",
   "jp": "チェック中です",
-  "en": "",
+  "en": "Checking...",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF50"
@@ -1542,10 +1542,10 @@
  {
   "id": "e8001274C",
   "jp": "ロードが終わりました",
-  "en": "",
+  "en": "Loading complete.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF4C"
@@ -1555,10 +1555,10 @@
  {
   "id": "e80012764",
   "jp": "セーブできました",
-  "en": "",
+  "en": "Saved.",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF48"
@@ -1568,10 +1568,10 @@
  {
   "id": "e80012778",
   "jp": "ヘッダーがおかしいよ",
-  "en": "",
+  "en": "The header looks wrong!",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF44"
@@ -1581,10 +1581,10 @@
  {
   "id": "e80012790",
   "jp": "チェックサムがおかしいよ",
-  "en": "",
+  "en": "The checksum looks wrong!",
   "max": 27,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF40"
@@ -1594,10 +1594,10 @@
  {
   "id": "e800127AC",
   "jp": "このデータは",
-  "en": "",
+  "en": "This data:",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF3C"
@@ -1607,10 +1607,10 @@
  {
   "id": "e800127BC",
   "jp": "ファイルの数が多いです",
-  "en": "",
+  "en": "There are too many files.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF38"
@@ -1620,10 +1620,10 @@
  {
   "id": "e800127D4",
   "jp": "空きブロックが無いので",
-  "en": "",
+  "en": "No free blocks.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF34"
@@ -1633,10 +1633,10 @@
  {
   "id": "e800127EC",
   "jp": "ﾌｫ-ﾏｯﾄが終わりました",
-  "en": "",
+  "en": "Formatting complete.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF30"
@@ -1646,10 +1646,10 @@
  {
   "id": "e80012804",
   "jp": "ﾌｫ-ﾏｯﾄしますか？",
-  "en": "",
+  "en": "Format it?",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF2C"
@@ -1659,10 +1659,10 @@
  {
   "id": "e80012818",
   "jp": "ﾌｫ-ﾏｯﾄされていません",
-  "en": "",
+  "en": "It is not formatted.",
   "max": 23,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF28"
@@ -1672,10 +1672,10 @@
  {
   "id": "e80012830",
   "jp": "入っていません",
-  "en": "",
+  "en": "Not inserted.",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF24"
@@ -1685,10 +1685,10 @@
  {
   "id": "e80012840",
   "jp": "壊れています",
-  "en": "",
+  "en": "Damaged.",
   "max": 15,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF20"
@@ -1698,10 +1698,10 @@
  {
   "id": "e80012850",
   "jp": "メモリーカードに",
-  "en": "",
+  "en": "Memory Card:",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF1C"
@@ -1711,10 +1711,10 @@
  {
   "id": "e80012864",
   "jp": "メモリーカードが",
-  "en": "",
+  "en": "Memory Card:",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF18"
@@ -1724,10 +1724,10 @@
  {
   "id": "e80012878",
   "jp": "メモリーカードを",
-  "en": "",
+  "en": "Memory Card:",
   "max": 19,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006CF14"
@@ -1737,10 +1737,10 @@
  {
   "id": "e8001288C",
   "jp": "がないよ",
-  "en": "",
+  "en": "Slot",
   "max": 11,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800ADB18"
@@ -1750,10 +1750,10 @@
  {
   "id": "e80012898",
   "jp": "　でーた",
-  "en": "",
+  "en": "  Empty",
   "max": 11,
   "box": "card",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800ADB14"
@@ -1763,10 +1763,10 @@
  {
   "id": "e80012CB8",
   "jp": "%2d月%2d日(%s)",
-  "en": "",
+  "en": "%2d/%2d (%s)",
   "max": 15,
   "box": "date",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1842,10 +1842,10 @@
  {
   "id": "e80012D08",
   "jp": "名前になってないよ __ __ __ __  __ __ __ __",
-  "en": "",
+  "en": "That's not a name!           __  __  __  __    __  __  __  __",
   "max": 43,
   "box": "prompt",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D4F8"
@@ -1855,10 +1855,10 @@
  {
   "id": "e80012D34",
   "jp": "そんな日付ないよ　 __ __ 月 __ __ 日",
-  "en": "",
+  "en": "There's no such date!      __  __  /    __  __",
   "max": 39,
   "box": "prompt",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D4F4"
@@ -1868,10 +1868,10 @@
  {
   "id": "e80012D5C",
   "jp": "血液型は？         __ 型",
-  "en": "",
+  "en": "What's your blood type?   __",
   "max": 27,
   "box": "prompt",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D4F0"
@@ -1881,10 +1881,10 @@
  {
   "id": "e80012D78",
   "jp": "誕生日は？         __ __ 月 __ __ 日",
-  "en": "",
+  "en": "When's your birthday?     __  __  /    __  __",
   "max": 39,
   "box": "prompt",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D4EC"
@@ -1894,10 +1894,10 @@
  {
   "id": "e80012DA0",
   "jp": "名前を教えてね     __ __ __ __  __ __ __ __",
-  "en": "",
+  "en": "What's your name?           __  __  __  __    __  __  __  __",
   "max": 43,
   "box": "prompt",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D4E8"
@@ -1907,10 +1907,10 @@
  {
   "id": "e80012DCC",
   "jp": "うえの",
-  "en": "",
+  "en": "Ueno",
   "max": 7,
   "box": "default_name",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1920,10 +1920,10 @@
  {
   "id": "e80012DD4",
   "jp": "こうすけ",
-  "en": "",
+  "en": "Kosuke",
   "max": 11,
   "box": "default_name",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1933,10 +1933,10 @@
  {
   "id": "e8006CF74",
   "jp": "　ｍ　～　君を伝えて　～　",
-  "en": "",
+  "en": " m [emu]: Kimi o Tsutaete ",
   "max": 63,
   "box": "card_title",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [],
   "lui": [
@@ -1946,10 +1946,10 @@
  {
   "id": "e800AD8A8",
   "jp": "睡眠",
-  "en": "",
+  "en": "Sleep",
   "max": 7,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684E0"
@@ -1959,10 +1959,10 @@
  {
   "id": "e800AD8B0",
   "jp": "買物",
-  "en": "",
+  "en": "Shopping",
   "max": 7,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684DC"
@@ -1972,10 +1972,10 @@
  {
   "id": "e800AD8B8",
   "jp": "運動",
-  "en": "",
+  "en": "Exercise",
   "max": 7,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684D4",
@@ -1989,10 +1989,10 @@
  {
   "id": "e800AD8C0",
   "jp": "勉強",
-  "en": "",
+  "en": "Study",
   "max": 7,
   "box": "schedule",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800684D0"
@@ -2002,10 +2002,10 @@
  {
   "id": "e800AD8C8",
   "jp": "土",
-  "en": "",
+  "en": "Sat",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068538"
@@ -2015,10 +2015,10 @@
  {
   "id": "e800AD8CC",
   "jp": "金",
-  "en": "",
+  "en": "Fri",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068534"
@@ -2028,10 +2028,10 @@
  {
   "id": "e800AD8D0",
   "jp": "木",
-  "en": "",
+  "en": "Thu",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068530"
@@ -2041,10 +2041,10 @@
  {
   "id": "e800AD8D4",
   "jp": "水",
-  "en": "",
+  "en": "Wed",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006852C"
@@ -2054,10 +2054,10 @@
  {
   "id": "e800AD8D8",
   "jp": "火",
-  "en": "",
+  "en": "Tue",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068528"
@@ -2067,10 +2067,10 @@
  {
   "id": "e800AD8DC",
   "jp": "月",
-  "en": "",
+  "en": "Mon",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068524"
@@ -2080,10 +2080,10 @@
  {
   "id": "e800AD8E0",
   "jp": "日",
-  "en": "",
+  "en": "Sun",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068520"
@@ -2262,10 +2262,10 @@
  {
   "id": "e800AD95C",
   "jp": "喫茶店",
-  "en": "",
+  "en": "Coffee Shop",
   "max": 7,
   "box": "job",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800686A0"
@@ -2275,10 +2275,10 @@
  {
   "id": "e800AD964",
   "jp": "警備員",
-  "en": "",
+  "en": "Security Guard",
   "max": 7,
   "box": "job",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068698"
@@ -2288,10 +2288,10 @@
  {
   "id": "e800AD974",
   "jp": "時給 :",
-  "en": "",
+  "en": "Hourly:",
   "max": 7,
   "box": "job_label",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800AD96C"
@@ -2301,10 +2301,10 @@
  {
   "id": "e800AD97C",
   "jp": "参考書",
-  "en": "",
+  "en": "Study Guide",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687D0"
@@ -2314,10 +2314,10 @@
  {
   "id": "e800AD984",
   "jp": "鏡",
-  "en": "",
+  "en": "Mirror",
   "max": 3,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687CC"
@@ -2327,10 +2327,10 @@
  {
   "id": "e800AD988",
   "jp": "まりも",
-  "en": "",
+  "en": "Marimo",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687C4"
@@ -2340,10 +2340,10 @@
  {
   "id": "e800AD990",
   "jp": "ハーブ",
-  "en": "",
+  "en": "Herbs",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687C0"
@@ -2353,10 +2353,10 @@
  {
   "id": "e800AD998",
   "jp": "マンガ",
-  "en": "",
+  "en": "Manga",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687BC"
@@ -2366,10 +2366,10 @@
  {
   "id": "e800AD9A0",
   "jp": "帽子",
-  "en": "",
+  "en": "Hat",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687B4"
@@ -2379,10 +2379,10 @@
  {
   "id": "e800AD9A8",
   "jp": "小説",
-  "en": "",
+  "en": "Novel",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687B0"
@@ -2392,10 +2392,10 @@
  {
   "id": "e800AD9B0",
   "jp": "洋服",
-  "en": "",
+  "en": "Clothes",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687AC"
@@ -2405,10 +2405,10 @@
  {
   "id": "e800AD9B8",
   "jp": "ゲーム",
-  "en": "",
+  "en": "Video Game",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687A8"
@@ -2418,10 +2418,10 @@
  {
   "id": "e800AD9C0",
   "jp": "靴",
-  "en": "",
+  "en": "Shoes",
   "max": 3,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800687A4"
@@ -2431,10 +2431,10 @@
  {
   "id": "e800AD9C4",
   "jp": "詩集",
-  "en": "",
+  "en": "Poetry Book",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006879C"
@@ -2444,10 +2444,10 @@
  {
   "id": "e800AD9CC",
   "jp": "人形",
-  "en": "",
+  "en": "Doll",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068798"
@@ -2457,10 +2457,10 @@
  {
   "id": "e800AD9D4",
   "jp": "時計",
-  "en": "",
+  "en": "Watch",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068794"
@@ -2470,10 +2470,10 @@
  {
   "id": "e800AD9DC",
   "jp": "指輪",
-  "en": "",
+  "en": "Ring",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068790"
@@ -2483,10 +2483,10 @@
  {
   "id": "e800AD9E4",
   "jp": "花束",
-  "en": "",
+  "en": "Bouquet",
   "max": 7,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006878C"
@@ -2496,10 +2496,10 @@
  {
   "id": "e800AD9EC",
   "jp": "ＣＤ",
-  "en": "",
+  "en": "CD",
   "max": 4,
   "box": "gift",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068788"
@@ -2509,10 +2509,10 @@
  {
   "id": "e800AD9FC",
   "jp": "値段 :",
-  "en": "",
+  "en": "Price:",
   "max": 7,
   "box": "price",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800ADA04"
@@ -2522,10 +2522,10 @@
  {
   "id": "e800ADA10",
   "jp": "体育館",
-  "en": "",
+  "en": "Gymnasium",
   "max": 7,
   "box": "location",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068854"
@@ -2535,10 +2535,10 @@
  {
   "id": "e800ADA18",
   "jp": "管理棟",
-  "en": "",
+  "en": "Administration Wing",
   "max": 7,
   "box": "location",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006884C"
@@ -2548,10 +2548,10 @@
  {
   "id": "e800ADA20",
   "jp": "実習棟",
-  "en": "",
+  "en": "Practical Arts Wing",
   "max": 7,
   "box": "location",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068848"
@@ -2561,10 +2561,10 @@
  {
   "id": "e800ADA48",
   "jp": "販売",
-  "en": "",
+  "en": "Published by",
   "max": 7,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "800690C4"
@@ -2574,10 +2574,10 @@
  {
   "id": "e800ADA50",
   "jp": "制作",
-  "en": "",
+  "en": "Produced by",
   "max": 7,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006908C"
@@ -2587,10 +2587,10 @@
  {
   "id": "e800ADA58",
   "jp": "協力",
-  "en": "",
+  "en": "In Cooperation with",
   "max": 7,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068FFC"
@@ -2600,10 +2600,10 @@
  {
   "id": "e800ADA60",
   "jp": "彩色",
-  "en": "",
+  "en": "Coloring",
   "max": 7,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068CE4"
@@ -2613,10 +2613,10 @@
  {
   "id": "e800ADA68",
   "jp": "作画",
-  "en": "",
+  "en": "Key Animation",
   "max": 7,
   "box": "credits",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "80068C7C"
@@ -3277,10 +3277,10 @@
  {
   "id": "e800ADBB0",
   "jp": "土",
-  "en": "",
+  "en": "Sat",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D088"
@@ -3290,10 +3290,10 @@
  {
   "id": "e800ADBB4",
   "jp": "金",
-  "en": "",
+  "en": "Fri",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D084"
@@ -3303,10 +3303,10 @@
  {
   "id": "e800ADBB8",
   "jp": "木",
-  "en": "",
+  "en": "Thu",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D080"
@@ -3316,10 +3316,10 @@
  {
   "id": "e800ADBBC",
   "jp": "水",
-  "en": "",
+  "en": "Wed",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D07C"
@@ -3329,10 +3329,10 @@
  {
   "id": "e800ADBC0",
   "jp": "火",
-  "en": "",
+  "en": "Tue",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D078"
@@ -3342,10 +3342,10 @@
  {
   "id": "e800ADBC4",
   "jp": "月",
-  "en": "",
+  "en": "Mon",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D074"
@@ -3355,10 +3355,10 @@
  {
   "id": "e800ADBC8",
   "jp": "日",
-  "en": "",
+  "en": "Sun",
   "max": 3,
   "box": "weekday",
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    "8006D070"

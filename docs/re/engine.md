@@ -2,7 +2,18 @@
 
 Run `python -X utf8 tools/check_marker.py`. On a clean checkout this builds with `tools/build.py --marker`, runs 21 cold boots under the emulator slot limit and writes evidence under `work/qa/marker`. A local SHA-256 cache covers the disc, build sources, routes, logs, shots and test card. The gate reopens the built ISO with dumpsxiso, follows the EXE references, compares all four complete message banks, checks glyphs against frame pixels and runs the skill's boxes.py on `work/qa/marker/text.tsv` and `docs/boxes.tsv`. Requires the project tools and Pillow. To try a single scene run e.g. `python -X utf8 tools/marker_tour.py diary_stress`. The ordinary build without flags remains the identity build.
 
-## Rendering
+## English build (phase 6)
+
+`python -X utf8 tools/build.py --english` applies `tools/english.asm`, then `tools/vwf.asm`, inserts `script/` and redraws the graphics.
+
+* `tools/vwf.asm` changes only the pen advance after a half-width glyph, on both paths of draw_string: cached (8003082C) and uploaded (80030978). `layout.justify()` moves each 6x11 bitmap to the left of its cell and writes the advance table to 80093200. Letters are 2 to 7 px wide, a space 3 px, digits stay at 6 px. `tools/layout.py` holds the same widths, wraps the text and knows the measured boxes; `tests/test_english.py` compares the two.
+* The narrow space breaks numbers padded with spaces. Only `%6d` (800AD954) is drawn that way, for the month and day of the daily screen; `pad_number` gives its padding the old 6 px. Money and the clock use the wide `/V` mode, which is unchanged.
+* Date bars hold `10/ 6 (Sun)`: month x30, day x55, `(` x69, weekday x73, `)` x91. Moved from the original: weekday of the daily screen (word at 8006854C), day and weekday of the diary (80024FF0, 80025020).
+* `/` starts an engine command in the EXE's strings too, so `english.py` stores a literal slash there as 7F.
+* The save title (`card_title`) goes to the console's own card manager, which has no half-width letters: full-width Shift-JIS, 32 characters at most.
+* Still Japanese input: the 220 keys of the name entry. `script/keep_jp.txt` lists every string without English and why.
+
+## Rendering (measured on the marker build)
 
 * Keep the game's own 6-pixel ASCII advance and 11-row bitmaps. On the torture page each printable ASCII glyph and two adjacent spaces match the on-disc bitmaps at x40 with a six-pixel stride. The JIS Roman backslash and tilde slots required new bitmaps. A literal slash must be encoded as 7F before inserting engine commands. The hook translates it at the final parser, after both the /x search and /n, /k handling.
 * `tools/english.asm` uses the EXE base including its 0x800-byte header. Both show_dialogue paths call a common routine which copies a second byte only for SJIS leads. The diary has its own copy loop at 8002599C. It works in bytes, so it can step one byte at a time with the original 18-byte break. Prewrap on whole words. Keep one line at most 127 bytes before the terminator and each expanded message under 2048 bytes. The four-way choice buffer is also 2048 bytes including separators.

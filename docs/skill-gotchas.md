@@ -8,3 +8,9 @@
 - `references/pipeline.md` — Measure around moving sprites too. The diary avatar covered part of the eighteenth W on line seven even though the paper extended beyond that cell.
 
 - `references/emulator-qa.md`: In PCSX-Redux `L.on_exec(addr, fn)`, setting `PCSX.getRegisters().pc` does not skip the hooked instruction (the hooked `jal` still executes after the callback returns); to skip a call cleanly, patch the instruction in RAM (`nop`/`ori`/`j`) and call `PCSX.invalidateCache()` before it executes.
+- `references/pipeline.md`: a proportional font also narrows the spaces that printf formats pad with (`%6d`), so numbers slide left. Grep the formats for a padded width and give their padding the old cell width.
+- `references/pipeline.md`: when the engine has an escape character, encode it in the program's strings too, not only in the message banks: `%2d/%2d` lost its slash and the space after it.
+- `references/platform-ps1.md`: sprite lists can mix record sizes. Here fixed-size 8x8 and 16x16 sprites have no w and h fields (16 bytes, not 20), so a fixed stride misreads everything after the first one.
+- `references/graphics.md`: rebuilding a background from sibling pictures by majority fails where the same kana sits at the same place on most of them. Detect the ink by colour and take only pixels from pictures without ink nearby.
+- `scripts/review_agent.py`: `codex exec` can hang after it has written its report (3 of 57 runs), so a pool waiting for the exit never ends. `tools/review.py` waits for the finished report, then stops that run by its PID.
+- `assets/batches.py`: `pairs()` used one name for a function and a local variable (`shown`), which raises UnboundLocalError; renamed in this repo's copy.

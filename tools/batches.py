@@ -507,8 +507,8 @@ def pairs(names, out, lang2=None):
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
     # the English each reviewed line had, so `fix --since` won't put a fix over a line edited after the review
-    shown = {k: english.get(k, "") for k in want}
-    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
+    seen = sorted((k, english.get(k, "")) for k in want)
+    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in seen),
                                                    encoding="utf-8", newline="\n")
     print(f"{len(want)} entries to {out}")
     return 0

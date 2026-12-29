@@ -34,6 +34,9 @@ def test_wrap_and_limits():
 
 def test_encoding():
     assert english.encode_message("{x00}: 1/2{k}{n}Yes.", "dialogue") == b"/x00: 1\x7f2/k/nYes."
+    assert english.full_width("m [emu]") == "ｍ\u3000［ｅｍｕ］"
+    with pytest.raises(ValueError):
+        english.full_width("x" * 33)
 
 
 def test_rules():

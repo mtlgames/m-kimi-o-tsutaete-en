@@ -23,6 +23,8 @@ PAPER = {"diary", "response"}
 def clean(jp, box):
     """The Japanese without its hand-made wraps and hanging indents. {n} stays only where a paragraph starts."""
     jp = JP_DOTS.sub(layout.DOTS, jp).replace("{K}", "{k}")
+    if box == "dialogue":
+        jp = jp.replace("{k}{n}{x00}　", "{k}{n}{x00}（")  # m2_0386 page 2 lost its opening bracket
     keep = "\0" if box in PAPER else ""
     parts = jp.split(layout.DOTS)
     parts = [re.sub(r"(?<!\{k\})\{n\}(　*)", lambda m: keep if m[1] else "", p) for p in parts]

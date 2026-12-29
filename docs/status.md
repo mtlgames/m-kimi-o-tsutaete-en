@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws, not started (phase 5 passed 2026-12-29). The current disc is a marker build.
+- **Phase:** 7. Insert, fit, check: not started (phase 6 passed 2026-12-29). `python -X utf8 tools/build.py --english` builds the English disc; it boots (smoke ok).
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -14,9 +14,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/bdp.py` repacks all 393 BDPs exactly and round-trips all 313 F1 payloads. Preserve stored bytes for unchanged entries. Fresh compression may choose different references. `tools/check.py` passed all 9 tests.
   - Phase 4 (2026-12-29) passed `python -X utf8 -m pytest -q tests/test_extract.py` (5 tests). `python -X utf8 tools/check.py` passed all 14 tests. `tools/extract.py` wrote 5,418 message slots and 497 EXE strings to `script/`. Verified exact reconstruction against a fresh unpack, all 21 EXE ranges, 700 pointers and 22 inline references. See `docs/re/text.md` for the schema and scan limits.
   - Phase 5 (2026-12-29) passed `python -X utf8 tools/check_marker.py`. All 21 cold boots passed, 5,699 on-disc rows verified including input values and the game-written save title. 28 measured text groups, zero boxes.py problems. Verified ASCII pixels, both print paths, the page waits in m1_0627 and m3_0234, names, choices, diary and menus. 17 tests passed. Marker BIN SHA-1 `934a3ec5f21ccbf6d582f8a2fb6dd235a6293b8e`. The identity build remains available without --marker.
-- **Next:** phase 6. Read the skill's translation and graphics references, `docs/re/engine.md`, `docs/boxes.tsv`, `docs/re/graphics.md` and the project rulings. Prepare the glossary, batches, redraw inventory, briefs and reviews before dispatching the specialist agents. Use Codex through review_agent.py for independent review.
-  - Derive actual choice IDs from EVENT records via `tools/marker.py`, including 640 diary replies. Use `tools/widths.py` for field and page limits. Keep the Japanese round trip. Resolve full default names and the English keyboard. Stat labels and the job list are TIM art. Cover every graphics row and review each chapter.
-  - The marker gate tests layouts and disc content, not every live string or every sprite position. Test real English combinations, save compatibility, heap usage and long credits after insertion. The marker build is not a playable translation.
-- **Open bugs:** none.
-- **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person at
-  the machine. Scripted input works. To try it, run `tools/pcsx/pcsx-redux.exe` and open the disc's `.cue`.
+  - Phase 6 (2026-12-29) passed `python -X utf8 tools/check_translation.py` (text lint, story gate over 31 chapters, graphics rectangles). All message lines and 189 EXE strings are English; `script/keep_jp.txt` gives the reason for every other one. Independent reviews by codex: 28 batch reports, then the story pass, with every Critical and Important finding fixed, except the one declined in D13. 15 textures redrawn at build time (`tools/gfx.py`, survey rows 2-16 of `docs/re/graphics.md`). Looked at in the game from cold boots: `work/qa/en`, `work/qa/en2`.
+- **Next:** phase 7.
+  - **Name entry keyboard:** the keys are still kana (`e800ADBD8`-`e800ADF44`, 220 strings of box `keyboard`), behind tabs that already say ABC and 123. Lay out capitals, small letters and digits, one byte per letter, surname up to 8 letters and given name the same if the fields allow; repoint the key tables (`docs/re/text.md`, name-entry grids) and check the default name Kosuke Ueno, old saves and `{x00}` in dialogue. Then drop those lines from `script/keep_jp.txt`.
+  - Go through `docs/polish.md` (Minor findings of the reviews) and tick every line. A changed line makes its chapter's story verdict stale: run `tools/review.py story NAME` again.
+  - Add `tools/check_translation.py` or its parts to the one-command check, `romdiff.py` with the allowed ranges, and make `--english` the default build.
+  - The marker gate tests layouts and disc content, not every live string or every sprite position. Test save compatibility, heap use and long credits with the English disc.
+- **Open bugs:** none known.
+- **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
+  - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.
+  - D13: one swimsuit joke by Kamiya, who is 15, is milder than the Japanese.
+  - D12: the title's subtitle 君を伝えて and the school crest 翔 stay Japanese.
+  - Keyboard input in the emulator's own window was not tried: it needs a person at the machine. Scripted input works. To
+    try it, run `tools/pcsx/pcsx-redux.exe` and open the disc's `.cue`.

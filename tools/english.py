@@ -7,6 +7,7 @@ import subprocess
 
 import bdp
 import build
+import gfx
 import layout
 import marker
 
@@ -26,6 +27,14 @@ def encode_message(text, box):
     return raw
 
 
+def full_width(text):
+    """The memory card manager of the console shows a save's title in full-width Shift-JIS only."""
+    out = "".join("\u3000" if c == " " else chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else c for c in text)
+    if len(out) > 32:
+        raise ValueError(f"save title over 32 characters: {text!r}")
+    return out
+
+
 def patch_tree(tree, script=build.ROOT / "script"):
     path = tree / "SLPS_003.93"
     for asm in (marker.ASM, VWF):
@@ -35,10 +44,12 @@ def patch_tree(tree, script=build.ROOT / "script"):
     cursor, done = marker.POOL, 0
     for r in json.loads((script / "exe.json").read_text(encoding="utf-8")):
         if r["en"]:
-            cursor = marker.relocate(exe, r, r["en"].encode("cp932"), cursor)
+            text = full_width(r["en"]) if r["box"] == "card_title" else r["en"].replace("/", "\x7f")
+            cursor = marker.relocate(exe, r, text.encode("cp932"), cursor)
             done += 1
     path.write_bytes(exe)
     print(f"EXE: {done} strings, relocated {cursor - marker.POOL} bytes")
+    gfx.patch_tree(tree)
     for route in range(1, 5):
         bank = f"MESS0{route}"
         path = tree / "EVENT" / f"{bank}.BDP"

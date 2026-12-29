@@ -9,6 +9,29 @@ Complete survey of all image assets on the disc (**420 TIMs** across all 393 `.B
   4. Verified title screen (`OPENING.BDP[33..35]`) and name/birthday/blood-type entry screen (`ENTRY.BDP[6..7]`) live in PCSX-Redux (`work/qa/smoke_jp/final.png`, `work/qa/recon_tour/final.png`).
 - **Policy (`docs/decisions.md` D5):** Translate all graphics text (menus, buttons, tabs, profile cards, help bars, date/unit labels). The title logo subtitle `……君を伝えて……` is listed below; per D5 the Japanese logo stays only if it has no official English version (no official English logo exists, so the `m` + `[emu]` logo mark stays and `……君を伝えて……` / `はじめから` / `つづきから` are in scope to review/translate).
 
+## English redraws (phase 6)
+
+`tools/gfx.py` redraws the textures in the unpacked tree during `build.py --english`; no original art is committed.
+`gfx_rows.py` holds one function per group. `gfx.py check` and `tests/test_graphics.py` fail when a pixel changes outside
+the listed rectangles; `gfx.py preview NAME` writes before and after pictures to `work/gfx/`.
+
+| Survey rows | Group in `gfx_rows.py` | English |
+|---|---|---|
+| 1 | - | Kept Japanese: `……君を伝えて……` is part of the logo, which has no official English version (D5). |
+| 2 | `title_buttons` | New Game, Continue |
+| 3, 4 | `entry_help`, `entry_tabs` | Select, Back, Finish; ABC, 123 (the key tables behind the tabs follow in phase 7) |
+| 5, 6, 7 | `status_panel`, `stat_labels` | Stats, Traits; the 12 stat words; `/ ( )` in the date bar |
+| 8, 9 | `jobs`, `jobs_copy` | The five jobs; Save, Diary, Profile, Give a Gift, Ask for a Date, Return As Is |
+| 10 | `date_menu` | The same three buttons, ten date spots, the date bar |
+| 11, 12 | `save_slots` | `/` in the date line; 円 removed, the coin icon already shows the yen sign |
+| 13-16 | `profile_cards` | All seven lines, parchment and English watermarks rebuilt from the other cards |
+| 17 | - | Kept Japanese: `翔` is the school's crest, an emblem and not a message. |
+
+- Sprite records of the `0x0321` entries: 20 bytes `u v x y clut tp w h a b 1000 1000`. With `tp` flag `0x1000` (8x8) or
+  `0x2000` (16x16) the record is 16 bytes, without w and h. `RECORDS` widens Stamina and Studies to 40 px and moves four
+  stat labels and two split tiles of `ICON01.BDP[22]` and `[25]` (verified in game, `daily_ability`, `daily_personality`).
+- The game draws the numbers and weekday over the date bars; `tools/vwf.asm` moves them (see [engine.md](engine.md)).
+
 ## Tile/Texture-Drawn Japanese Elements (17 TIM assets across 14 BDP files)
 
 | # | Archive & Entry | Comp | Format & Size | VRAM `(x,y,w,h)` | CLUTs | Screen / Context | Japanese Text Found | Scope / Notes |
@@ -26,7 +49,7 @@ Complete survey of all image assets on the disc (**420 TIMs** across all 393 `.B
 | 11 | `DIARY00/SYSTEM.BDP[8]` | `0xF1` | 8bpp, 256×256 | `(320,0,128,256)` | 1 | Save / Load system menu | `LOAD`, `SAVE`, `YES`/`NO` (already English); right-side slot units: `月`, `日`, `円` | **Exact byte duplicate** of root `SYSTEM.BDP[8]` — must update BOTH! |
 | 12 | `SYSTEM.BDP[8]` (root) | raw | 8bpp, 256×256 | `(320,0,128,256)` | 1 | Save / Load system menu (uncompressed copy) | Exact pixel/CLUT duplicate of `DIARY00/SYSTEM.BDP[8]`: `月`, `日`, `円` | Update identically to `DIARY00/SYSTEM.BDP[8]`. |
 | 13 | `DIARY00/POLPOL1.BDP[1]` | `0xF1` | 16bpp, 320×240 | `(320,256,320,240)` | 0 | Profile card: Takami Kamiya | `神谷 高美`, `10月2日生まれ`, `おとめ座`, `Bがた`, `まりもがすき`, `古臭いものきらい`, `テニス部` (English watermarks `Name/Birth/Star/Blood/Favorite/Club` behind text) | Translate all 7 lines over clean inpainted parchment preserving watermarks. |
-| 14 | `DIARY00/POLPOL2.BDP[1]` | `0xF1` | 16bpp, 320×240 | `(320,256,320,240)` | 0 | Profile card: Kaoru Musashino | `武蔵野 香`, `12月10日生まれ`, `へびつかい座`, `Bがた`, `おしるこがすき`, `うみうしがきらい`, `陸上部` | Translate all 7 lines over clean inpainted parchment. |
+| 14 | `DIARY00/POLPOL2.BDP[1]` | `0xF1` | 16bpp, 320×240 | `(320,256,320,240)` | 0 | Profile card: Kaori Musashino | `武蔵野 香`, `12月10日生まれ`, `へびつかい座`, `Bがた`, `おしるこがすき`, `うみうしがきらい`, `陸上部` | Translate all 7 lines over clean inpainted parchment. |
 | 15 | `DIARY00/POLPOL3.BDP[1]` | `0xF1` | 16bpp, 320×240 | `(320,256,320,240)` | 0 | Profile card: Miyuki Haneda | `羽田 みゆき`, `11月22日生まれ`, `てんびん座`, `ABがた`, `クラシックがすき`, `いぬがきらい`, `演劇部` | Translate all 7 lines over clean inpainted parchment. |
 | 16 | `DIARY00/POLPOL4.BDP[1]` | `0xF1` | 16bpp, 320×240 | `(320,256,320,240)` | 0 | Profile card: Mayumi Akasaka | `赤坂 真弓`, `9月30日生まれ`, `おとめ座`, `Aがた`, `いちご大福[すき]`, `夜勤大きら[い]`, `天文部` (hair overlaps right edge of lines 5–6) | Translate all 7 lines; preserve hair overlap cleanly. |
 | 17 | `DIARY00/OPENING.BDP[21]` & `[22]` | `0xF1` | 8bpp, 160×240 ×2 | `(768,0)` & `(896,0)` | 1 | Opening sequence school card | `SHOUKA IZUMI GAKUEN HIGH-SCHOOL` (already English) + large decorative embossed crest kanji `翔` on right half (`[22]`) | Decorative school crest emblem (likely keep Japanese as art; verify in opening sequence). |

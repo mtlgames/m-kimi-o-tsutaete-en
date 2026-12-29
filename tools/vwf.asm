@@ -25,8 +25,34 @@
 .org 0x800ADBCC
     .halfword 24
 
+; "10/ 6 (Sun)": three letters need the room of the old day sign, see panel() in gfx_rows.py.
+.org 0x8006854C
+    .word 73               ; daily screen: weekday x, was 79
+.org 0x80024FF0
+    addiu a1, s1, 0x35     ; diary screen: day x, was 0x38 (now as on the daily screen)
+.org 0x80025020
+    addiu a1, s1, 0x47     ; diary screen: weekday x, was 0x50
+
+; Month and day of the daily screen are printed "%6d": the padding must keep its 6 px.
+.org 0x80017258
+    jal pad_number
+
 .org 0x80093100
 .area 0x100
+pad_number:                ; a0 = window, a1 = text; the pen skips the leading spaces
+    lhu v1, 0x18(a0)
+    ori t0, zero, 0x20
+@@pad:
+    lbu v0, 0(a1)
+    nop
+    bne v0, t0, @@draw
+    nop
+    addiu a1, a1, 1
+    j @@pad
+    addiu v1, v1, 6
+@@draw:
+    j 0x80030518
+    sh v1, 0x18(a0)
 vwf_hit:
     lbu v0, 6(v1)
     lh v1, 0x3A(s0)
