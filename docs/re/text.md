@@ -1,0 +1,86 @@
+# Text Encoding, Pointer Tables, Control Codes, and Text Ranges
+
+## Encoding (verified: font renderer `0x8002FFE4` + decoded strings)
+
+- **Standard Shift-JIS (CP932)** throughout both `EVENT/MESS01-04.BDP` and `SLPS_003.93`.
+- **Half-width 1-byte ASCII (`0x20..0x7E`)** is natively supported by `lookup_glyph` (`0x8002FFE4`, 6×11 bitmap table at `0x8006DE24`) when `/V` is off.
+- **Half-width 1-byte Katakana (`0xA0..0xDF`)** is used in a few EXE memory-card messages (`0x800127EC..0x80012818`: `ﾌｫ-ﾏｯﾄ...`) and supported natively by `0x8002FFE4`.
+- **Text orientation:** Horizontal, left-to-right.
+- **Dialogue quirk:** `show_dialogue` (`0x8001C8C0`) currently steps 2 bytes per glyph in both its typewriter and instant-print loops (must be patched in Phase 5 for 1-byte ASCII).
+- **Non-text data verified clean:** All 199 `0x0321` sprite layouts, all 4 `EVENT1-4.BDP` script tables, and `SIG.BDP[1..2]` were scanned and contain **0** Japanese text runs. All 313 `0xF1` compressed entries are TIM/SEQ/PXL with **0** text.
+
+## Control Codes (verified: `0x80030414`, `0x8001C8C0`, `0x8001D28C`, `ctrlbytes.py`)
+
+### High-Level Dialogue Codes (parsed in `EVENT/MESS01-04.BDP`)
+
+| Code | Count (all 4 files) | Function | Notes |
+|---|---:|---|---|
+| `\r\n` (`0D 0A`) | 5,426 | Record delimiter | Overwritten with `00 00` at load by `0x8001CD08`. Not part of string text. |
+| `/n` | 16,665 | Line break | Advances to next 128-byte line slot (`+0x80`) in 3-line dialogue box (`0x8001C960`). |
+| `/k` | 3,719 | Page wait & clear | Waits for confirm (`0x8001CBAC`), clears lines, then skips **2 extra bytes** (`addiu $s0, 2` at `0x8001C99C` / `0x8001CAF8`) assuming `/k/n`! Keep `/k/n` paired. |
+| `/K` | 1 | Typo in `MESS01[627]` | Original JP typo for `/k` (not recognized by `0x8001C94C`, treated as low-level `/K` katakana-mode clear!). Fix to `/k` in English. |
+| `/x00` | 2,930 | Player surname macro | Expanded by `0x8001CFB8` (`sprintf("%-8s", 0x800C2FD0)` + `strcat`). Watch the 8-byte padding in `%-8s` when testing English player names! |
+| `/x01` | 4 | Player given name macro | Only appears in unused slot `[0]` (`"/x00/x01"`) of each file. (`0x8001D000` formats `0x800C2FDA` into stack and doesn't `strcat`.) |
+| `/x02`..`/x1F` | 0 | Unused stubs | No-ops (`02..05`) or debug placeholders `[0b]`..`[--]` (`06..1F`) in table `0x8006A258`. |
+| `\t` (`0x09`) | 57 | Raw tab | Leading indent on 14–15 routine activity lines per file (`\t  （勉強するか・・・。`). |
+
+### Low-Level Renderer Slash Codes (`0x80030414`, jump table `0x80013508`)
+
+Used mainly by EXE `sprintf` format strings (e.g., `/V%d:%2.2d/v`, `/V%6d/v`, `/V%d/v`):
+- `/H` (`0x8003044C`): set flag `0x02000000` (map half-width katakana to hiragana).
+- `/K` (`0x80030458`): clear flag `0x02000000`.
+- `/V` (`0x80030460`): set flag `0x04000000` (widen 1-byte ASCII to full-width Shift-JIS via `0x80093EBC`).
+- `/v` (`0x8003046C`): clear flag `0x04000000` (back to half-width 6×11 ASCII).
+- `/Z` (`0x80030474`): set flag `0x08000000` (narrow full-width Shift-JIS to half-width via `0x80093A68`).
+- `/z` (`0x80030488`): clear flag `0x08000000`.
+- `/Pxy` (`0x800304A0`): 2 hex digits setting CLUT/color (`0x36($ctx) = x`, `0x34($ctx) = y`).
+
+## Text Source 1: `EVENT/MESS01.BDP` – `MESS04.BDP` (verified)
+
+Each file is a 1-entry `.BDP` archive whose payload begins with `@MES951201\r\n<count>\r\n`, followed by `<count>` CRLF-terminated Shift-JIS message strings (no binary pointer table on disc; pointers are built at load time by `0x8001CD08`, max 2,048 bytes per line).
+
+| File | Route (guess/verify in P2) | Payload Size | Declared Lines | Notes |
+|---|---|---:|---:|---|
+| `EVENT/MESS01.BDP` | Route 1 | 160,341 B | 1,387 | Lines `0..229` identical across all 4 files |
+| `EVENT/MESS02.BDP` | Route 2 | 154,937 B | 1,339 | Lines `0..229` identical across all 4 files |
+| `EVENT/MESS03.BDP` | Route 3 | 153,065 B | 1,357 | Lines `0..229` identical across all 4 files |
+| `EVENT/MESS04.BDP` | Route 4 | 138,143 B | 1,335 | Lines `0..229` identical across all 4 files |
+| **Total** | | **606,486 B** | **5,418 slots** | **4,325 unique strings** (1,093 duplicate slots across the 4 banks) |
+
+- Referenced by `EVENT/EVENT1.BDP`..`EVENT4.BDP` (528-entry event offset table `0x000..0x83F`, followed by event blocks with 16-bit message IDs loaded into `expand_mess` at `0x8001EF84`, `0x8001F108`, `0x8001FF94`, `0x8001FFD0`).
+
+## Text Source 2: `SLPS_003.93` (EXE Menus, Lists, Credits, Name Entry, Save/Load)
+
+Strings live in three regions of `SLPS_003.93`: `.rodata` (`0x8001002C..0x80012DDC`), `.data` (`0x8006CF74`), and `$gp`-relative `.sdata` (`0x800AD8A8..0x800AE064`). Pointer tables live in `.data` (`0x800684CC..0x8006D574`) plus inline `lui`/`addiu` refs in `.text`.
+
+### Complete EXE String Tables (verified: `map_exe_ptrs.py` + full string dump)
+
+| Category | Pointer Table RAM | Count | String Storage RAM | Examples / Notes |
+|---|---|---:|---|---|
+| Daily schedule actions | `0x800684CC`..`0x800684E4` | 7 | `.rodata` (`0x8001002C..44`) + `.sdata` (`0x800AD8A8..C0`) | `情報収集`, `勉強`, `運動`, `アルバイト`, `買物`, `睡眠`, `システム` |
+| Days of week | `0x80068520`..`0x80068538` | 7 | `.sdata` (`0x800AD8C8..E0`) | `日`, `月`, `火`, `水`, `木`, `金`, `土` (second copy at `0x800ADBB0..C8` via `0x8006CFF0` table) |
+| Basic stats | `0x80068564`..`0x80068570` | 4 | `.sdata` (`0x800AD8E4..F4`, `0x800AD8B8`) | `体力`, `学力`, `運動`, `容姿` |
+| Personality stats | `0x80068594`..`0x800685B0` | 8 | `.sdata` (`0x800AD8FC..934`) | `優しさ`, `厳しさ`, `情熱`, `冷静`, `献身`, `自尊`, `現実`, `理想` |
+| Part-time jobs | `0x80068694`..`0x800686A4` | 5 | `.rodata` (`0x80010124..48`) + `.sdata` (`0x800AD95C..64`) | `道路工事`, `警備員`, `ファーストフード`, `喫茶店`, `レンタルビデオ` |
+| Job labels | `0x800AD96C`..`0x800AD970` | 2 | `.sdata` (`0x800AD974`) + `.rodata` (`0x80010154`) | `時給 :`, `土日のみ可` |
+| Shop / Gift items | `0x80068788`..`0x800687D4` | 20 | `.rodata` (`0x80010178..9C`) + `.sdata` (`0x800AD97C..EC`) | `ＣＤ`, `花束`, `指輪`, `時計`, `人形`, `詩集`, `靴`, `ゲーム`, `洋服`, `小説`, `帽子`, `マンガ`, `ハーブ`, `まりも`, `鏡`, `参考書`, `鉄アレイ`, `ドリンク剤`, `イヤリング`, `オルゴール` |
+| Price label | `0x800ADA04` | 1 | `.sdata` (`0x800AD9FC`) | `値段 :` |
+| School locations | `0x80068848`..`0x80068854` | 4 | `.rodata` (`0x800101D8`) + `.sdata` (`0x800ADA10..20`) | `実習棟`, `管理棟`, `グラウンド`, `体育館` |
+| Ending credits | `0x8006888C`..`0x8006919C` | ~103 | `.rodata` (`0x800102BC..0x80010D53`) + `.sdata` (`0x800ADA48..68`) | Title, `ＣＡＳＴ`, 4 VAs, `ＳＴＡＦＦ`, roles, names, themes, companies, `(C) 1996` (translate per D3) |
+| Memory card messages | `0x8006CF14`..`0x8006CF70` + `0x800ADB14` | 26 | `.rodata` (`0x800126A8..0x8001289F`) | Save/load/format/corrupt/full prompts (incl. half-width katakana `ﾌｫ-ﾏｯﾄ...`) |
+| Memory card save title | `lui/addiu` at `0x80021EE4` | 1 | `.data` (`0x8006CF74`, 64-byte slot) | `　ｍ　～　君を伝えて　～　` (PS1 BIOS Memory Card Shift-JIS header) |
+| Date & debug formats | `lui/addiu` in `.text` | 6 | `.rodata` (`0x80012CB8..0x80012D07`) | `%2d月%2d日(%s)`, `[%4d:%4d]`, `[優しさ:%4d]`..`[現実:%4d]` |
+| Name / birthday entry | `lui/addiu` in `.text` | 7 | `.rodata` (`0x80012D08..0x80012DDD`) | Prompts (`名前を教えてね`, `誕生日は？`, `血液型は？`, error prompts) + default name `うえの` `こうすけ` |
+| Name-entry & date grids | `0x8006CFF0`..`0x8006D574` | 315 | `.sdata` (`0x800ADB30..0x800AE064`) | ASCII ` 0`..`31`, days `日`..`土`, full-width `あ..ん`, `ア..ン`, `Ａ..Ｚ`, `ａ..ｚ`, `０..９`, `！？☆`, `AB`, `０１..３１`, `Ａ  ` |
+| Runtime error strings | `lui/addiu` in `.text` | 2 | `.rodata` (`0x80011E9C..0x80011EDD`) | `エラー：改行がありません`, `番号[%d]が未定義です、最大は[%d]番です` |
+
+### Non-Text / Untouchable EXE String Tables (DO NOT TRANSLATE)
+
+- `0x8006846C..0x8006848C`: unused `.STR` paths (`\PTOPA.STR;1`, etc.)
+- `0x800691E0..0x8006A228`: `GIRL` and `BG` relative filenames (`00\A01_0101`, `00\BG00`, etc.)
+- `0x8006CE34..0x8006CE68`: `\EVENT\EVENT1-4.BDP;1`, `\EVENT\MESS01-04.BDP;1`
+- `0x8006D628..0x8006D66C`: `AD01_00.STR;1`..`AD06_00.STR;1`
+- `0x800943E8..0x800943F8`, `0x800AE0E4`: `\SND\*.BDP;1`
+- `0x80011E90`: `@MES951201` (validated by `strcmp` in `0x8001CD54`!)
+- `0x800ADAE8..0x800ADB04`: `/x`, `/n`, `bu00:`, `bu10:`, `*`
+- `0x80013680..0x80014D2C`: Sony PsyQ SDK strings
