@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phase 8 passed 2026-12-30). `python -X utf8 tools/build.py` builds the English disc.
+- **Phase:** 9. Release: complete (v1.0 built and verified 2026-12-30). `python -X utf8 tools/release.py --version 1.0 --force` rebuilds and verifies the release zip.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -28,9 +28,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Found and fixed: action captions off-centre; quotes that opened with a closing mark; one-word last lines; diary lines behind the avatar (her answer comes above the entry, so lines 3 to 8 can land there); the diary's weekday against its bracket; a stray `?` before the routine lines, a bug of the original; "time passes" dots too faint to see; two signs in backdrops still in Japanese (scoreboard, drama contest; both seen in the game, `m1_0325` and `m1_0577`). Four story chapters with changed lines were read again and passed.
     - `check_build.py` now also fails on Japanese left in the EXE's display strings. Message lines kept in Japanese are the data rows of `script/keep_jp.txt`.
     - The marker build has its own file (`build/marker.cue`), so the phase 5 check no longer replaces the English disc.
-- **Next:** phase 9, release.
-  - Agent playtest of every chapter on the release candidate, 4 page screenshots, `tools/release.py` from the skill's `assets/release.py`, the zip. After any change to text or code: the QA tour line in `AGENTS.md`.
-  - Not covered by the tour: the game's own path from day to day over a whole route. The tour starts each event by number.
+  - Phase 9 (2026-12-30) passed `python -X utf8 tools/release.py --version 1.0 --force`.
+    - Agent playtesting across all 4 heroine routes plus a cold-boot New Game flow (`work/playtest/pt_newgame`, `pt_r1_takami`, `pt_r2_kaori`, `pt_r3_miyuki`, `pt_r4_mayumi` through Christmas Eve, wedding ending, scrolling credits, and post-clear save; exported and all 15 lines resolved in `docs/bugs.md`):
+      - Fixed 4 real bugs found in playtesting: blood-type entry cells moved to block 0 (`A`, `B`, `O`, `AB`, with `AB` added after `Z` and refused during name entry in `tools/english.py` + `tools/name.asm`); Exchange Diary player reply wrapping (`diary_wrap` at `0x800259E4` in `tools/vwf.asm`, 112 px word-wrap leaving pre-wrapped heroine diary lines untouched); stray 2 px strip beneath `Return As Is` (`tools/gfx_rows.py` `bait()`); right-edge remnants on `POLPOL1`/`POLPOL4` profile cards (`tools/gfx_rows.py` `cards()`).
+      - Verified against the original Japanese disc that profile card zodiac signs match the original 1996 13-sign Ophiuchus zodiac and that blank diary pages on `pt_r1`–`pt_r3` were a synthetic `save.py --day` artifact (genuine New Game diary renders cleanly in `pt_newgame/0071.png`).
+    - Re-ran the full cold-boot QA tour (`tools/tour.py` + `tools/screens.py`), updated `work/qa/manifest.tsv`, and had codex (`vqa.py`) review all 81 changed sheets (`496/496` passing, `0` stale, `0 scenes to re-tour`, `5411/5413` strings covered).
+    - Committed 4 full-frame page screenshots in `docs/screenshots/` (`01-title.png`..`04-menu.png`), filled in `README.md` and `docs/release_readme.md`, retired `work/qa/story_phase6_first/manifest.tsv`, and implemented `tools/release.py` (Track 1 xdelta3 patch + re-apply + multi-track CUE smoke boot + `patchaudit.py` carrying 1.1 MB / 0 original data + `jp_left.py` 0 unexpected runs).
+    - Built release artifacts (local, gitignored):
+      - `build/m_kimi_o_tsutaete_en.bin` (combined 5-track playable BIN): `295,773,408` bytes, CRC32 `7A2EF486`, SHA-1 `c5913b0ce647fc1346e64c39826e87ee21e1e0d4`
+      - `build/m_kimi_o_tsutaete_en_track1.bin` (patched Track 1): `189,792,288` bytes, CRC32 `A2D09333`, SHA-1 `6ff4026c5042f6d5ca5923c1a59610b74fc55b6d`
+      - `release/m_kimi_o_tsutaete_en_v1.0.xdelta`: `657,671` bytes, SHA-1 `964451dd7d532d603db93c3c360136d96271f3f0`
+      - `release/m_kimi_o_tsutaete_en_v1.0.zip`: `662,621` bytes, SHA-1 `72610c2da49bab785b2018d554a7b56e93febced` (`m_kimi_o_tsutaete_en_v1.0.xdelta` + `README.md`)
+- **Next:** none — ready for the owner to review the standing defaults below and publish `release/m_kimi_o_tsutaete_en_v1.0.zip` if desired.
 - **Open bugs:** none known.
 - **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
   - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.
