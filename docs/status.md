@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: complete (v1.0 built and verified 2026-12-30). `python -X utf8 tools/release.py --version 1.0 --force` rebuilds and verifies the release zip.
+- **Phase:** 9. Release: complete. v1.0 published 2026-12-30: https://github.com/mtlgames/m-kimi-o-tsutaete-en/releases/tag/v1.0. `python -X utf8 tools/release.py --version 1.0 --force` rebuilds and verifies the release zip.
 - **Done:**
   - Phase 0 (2026-12-29): repo wired, tools fetched, emulator selfcheck ok, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): complete recon recorded in `docs/re/` (`disc-and-formats.md`, `exe-and-code.md`, `text.md`, `graphics.md`, indexed in `docs/re/README.md`). Zero FMVs on disc; `.BDP` container & `0xF1` LZSS verified 100%; `SLPS_003.93` font/renderer/dialogue loop & all text ranges mapped; full 420-TIM graphics-text survey complete (17 UI TIM assets across 14 BDPs).
@@ -39,7 +39,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - `build/m_kimi_o_tsutaete_en_track1.bin` (patched Track 1): `189,792,288` bytes, CRC32 `A2D09333`, SHA-1 `6ff4026c5042f6d5ca5923c1a59610b74fc55b6d`
       - `release/m_kimi_o_tsutaete_en_v1.0.xdelta`: `657,671` bytes, SHA-1 `964451dd7d532d603db93c3c360136d96271f3f0`
       - `release/m_kimi_o_tsutaete_en_v1.0.zip`: `662,621` bytes, SHA-1 `72610c2da49bab785b2018d554a7b56e93febced` (`m_kimi_o_tsutaete_en_v1.0.xdelta` + `README.md`)
-- **Next:** none — ready for the owner to review the standing defaults below and publish `release/m_kimi_o_tsutaete_en_v1.0.zip` if desired.
+- **Next:** player bug reports (GitHub issues). The rebuildable files were deleted after the release (`clean.py`): before
+  working here again, restore the tools with `fetch_emu.py` and unpack the disc (both under Paths in `AGENTS.md`), then
+  run `tools/build.py`. The scratch folders named above under `work/` are gone; saves, states and QA records are kept.
 - **Open bugs:** none known.
 - **Waiting on the user:** none of this blocks; the defaults in `docs/decisions.md` stand until the user says otherwise.
   - D9: 武蔵野 香 is Kaori here; no source gives the reading, and Kaoru is possible.
