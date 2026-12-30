@@ -65,7 +65,7 @@ wide_2	names	en	event_route2_intro	SURNAME='WWWWWWWW'; GIVEN='MMMMMMMM'	2400 * 6
 wide_3	names	en	event_route3_intro	SURNAME='MMMMMMMM'; GIVEN='WWWWWWWW'	2400 * 6[circle 60 *]
 wide_4	names	en	event_route4_intro	SURNAME='WWWWWWWW'; GIVEN='MMMMMMMM'	2400 * 6[circle 60 *]
 wide_diary	names	en	diary_stress	SURNAME='MMMMMMMM'; GIVEN='WWWWWWWW'	2600 * left 90 *
-wide_save	names	en	save_menu	SURNAME='MMMMMMMM'; GIVEN='WWWWWWWW'	3100 circle 400 *
+wide_save	names	en	save_menu	SURNAME='MMMMMMMM'; GIVEN='WWWWWWWW'	3100 circle 550 *
 wide_load	names	en	load_menu	SAV=work/saves/wide.mcd	2500 *
 jp_name	jpsave	en	event_route1_intro	POKES={{0x800C2FD0,130},{0x800C2FD1,164},{0x800C2FD2,130},{0x800C2FD3,166},{0x800C2FD4,130},{0x800C2FD5,204},{0x800C2FD6,0},{0x800C2FDA,130},{0x800C2FDB,177},{0x800C2FDC,130},{0x800C2FDD,164},{0x800C2FDE,130},{0x800C2FDF,183},{0x800C2FE0,130},{0x800C2FE1,175},{0x800C2FE2,0}}	2400 * 6[circle 60 *]
 error	error	both		VIEW_ROUTE=0; VIEW_START=9999; VIEW_END=10001	2160 *

@@ -62,7 +62,7 @@ def bait(tims):
         ((142, 113, 92, 14), "Save"), ((142, 145, 92, 14), "Diary"), ((142, 177, 92, 14), "Profile"),
         ((146, 206, 84, 14), "Give a Gift"), ((146, 230, 84, 14), "Ask for a Date"),
         ((26, 230, 84, 14), "Return As Is")])
-    cut = (26, 247, 84, 5)  # the button's bottom rows again, for the closing animation
+    cut = (26, 248, 84, 4)  # the button's bottom rows again, for the closing animation (row 247 is inside the button sprite)
     for y in range(cut[1], cut[1] + cut[3]):
         tim.px[y][26:110] = [b if a == INK or b == INK else a for a, b in zip(tim.px[y][26:110], tim.px[y - 8][26:110])]
     return rects + [cut]
@@ -290,19 +290,19 @@ def help_bar(tims):
 # Profile cards: per line top, height, and per card (right limit before the hair, rows of text)
 CARD = [(40, 26), (67, 14), (84, 18), (107, 18), (128, 19), (151, 18), (171, 19)]
 CARDS = [
-    [(146, ["Takami Kamiya"]), (146, ["Born October 2"]), (146, ["Virgo"]), (146, ["Type B"]), (146, ["Loves marimo"]),
-     (146, ["Hates fusty things"]), (146, ["Tennis Club"])],
+    [(146, ["Takami Kamiya"]), (147, ["Born October 2"]), (146, ["Virgo"]), (146, ["Type B"]), (146, ["Loves marimo"]),
+     (147, ["Hates fusty things"]), (146, ["Tennis Club"])],
     [(138, ["Kaori Musashino"]), (134, ["Born December 10"]), (138, ["Ophiuchus"]), (145, ["Type B"]),
      (145, ["Loves oshiruko"]), (142, ["Hates sea slugs"]), (145, ["Track Club"])],
     [(141, ["Miyuki Haneda"]), (138, ["Born November 22"]), (128, ["Libra"]), (113, ["Type AB"]),
      (112, ["Loves classical", "music"]), (143, ["Hates dogs"]), (143, ["Drama Club"])],
-    [(143, ["Mayumi Akasaka"]), (143, ["Born September 30"]), (132, ["Virgo"]), (105, ["Type A"]),
+    [(143, ["Mayumi Akasaka"]), (147, ["Born September 30"]), (132, ["Virgo"]), (105, ["Type A"]),
      (105, ["Loves strawberry", "daifuku"]), (110, ["Hates", "night shifts"]), (110, ["Astronomy", "Club"])],
 ]
 
 
 def cards(tims):
-    x0, x1 = 37, 146  # inside the red frame; the rule at y 66 is on two cards only and stays
+    x0, x1 = 37, 147  # inside the red frame (x=147 is the red border); the rule at y 66 is on two cards only and stays
     old = [[row[:] for row in tim.px] for tim in tims]
 
     def far(a, b):
@@ -337,8 +337,12 @@ def cards(tims):
         known = dict(paper)
         for x, y in spots:
             if (x, y) not in paper:
-                paper[x, y] = next(known[p] for d in range(1, x1 - x0) for p in ((x, y - d), (x, y + d), (x - d, y), (x + d, y))
-                                   if p in known)
+                # Parchment shades horizontally, so search vertically along the same column before sideways.
+                paper[x, y] = next(
+                    known[p] for p in [
+                        *(q for d in range(1, height + 1) for q in ((x, y - d), (x, y + d))),
+                        *(q for d in range(1, x1 - x0) for q in ((x - d, y), (x + d, y))),
+                    ] if p in known)
         for tim, was, lines, core, text, (ink, shade) in zip(tims, old, CARDS, cores, texts, inks):
             limit, rows = lines[line]
             for x, y in text & set(spots):

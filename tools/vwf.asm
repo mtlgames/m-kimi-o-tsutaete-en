@@ -21,9 +21,13 @@
 .org 0x80024CE8
     ori a2, zero, 480      ; diary spread
 
-; The diary forced a break after 9 x 2 bytes. Lines are prewrapped, so only its 48-byte cap is left.
+; The diary forced a break after 9 x 2 bytes. Prewrapped entries stay as wrapped, while unwrapped player replies
+; logged into System -> Diary are word-wrapped to the 112 px left page width in diary_wrap below.
 .org 0x800ADBCC
     .halfword 24
+.org 0x800259E4
+    j diary_wrap
+    nop
 
 ; "10/ 6 (Sun)": three letters need the room of the old day sign, see panel() in gfx_rows.py.
 .org 0x8006854C
@@ -90,4 +94,56 @@ vwf_miss:
 .endarea
 
 .definelabel advance_table, 0x80093200     ; 128 bytes, written by layout.justify()
+
+.org 0x80093500
+.area 0x100
+diary_wrap:                 ; s0 = next src byte, s1 = bytes in 0x800AFB7C (0..48)
+    beqz s1, @@cont
+    lui t0, 0x800B
+    addiu t0, t0, -0x484    ; line buffer 0x800AFB7C
+    move t1, zero           ; i = 0
+    move t2, zero           ; pixel width
+    move a3, zero           ; last space index (> 0)
+@@loop:
+    addu v0, t0, t1
+    lbu a0, 0(v0)
+    ori v1, zero, 0x20
+    bne a0, v1, @@notsp
+    sltiu v1, a0, 0x80
+    move a3, t1
+@@notsp:
+    beqz v1, @@wide
+    lui v0, hi(advance_table)
+    addu v0, v0, a0
+    lbu a1, lo(advance_table)(v0)
+    j @@add
+    nop
+@@wide:
+    ori a1, zero, 6         ; 6 px per byte of 2-byte Shift-JIS
+@@add:
+    addu t2, t2, a1
+    addiu t1, t1, 1
+    bne t1, s1, @@loop
+    nop
+    sltiu v0, t2, 113       ; <= 112 px fits one diary leaf (x=32..144 before spine)
+    beqz v0, @@wrap
+    sltiu v0, s1, 48
+    bnez v0, @@cont
+    nop
+@@wrap:
+    beqz a3, @@hard
+    nop
+    subu v0, s1, a3
+    addiu v0, v0, -1        ; rewind past the partial word, dropping the space at a3
+    subu s0, s0, v0
+    j 0x800259F8
+    move s1, a3
+@@hard:
+    addiu s0, s0, -1
+    j 0x800259F8
+    addiu s1, s1, -1
+@@cont:
+    j 0x800258EC
+    nop
+.endarea
 .close

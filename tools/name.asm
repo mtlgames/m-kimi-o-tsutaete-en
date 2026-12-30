@@ -24,6 +24,16 @@
 .org 0x8006CEF8
     .word 172, 187
 
+; Blood type entry: move the four blood-type cells (A, B, O, AB) from block 2 to block 0 where the English
+; uppercase letters and AB live, and start the blood-type cursor on block 0 instead of block 2.
+.org 0x80012EC0
+    .word 0, 0, 0, 0        ; A
+    .word 0, 0, 1, 0        ; B
+    .word 0, 0, 4, 2        ; O
+    .word 0, 0, 1, 5        ; AB
+.org 0x80028AD4
+    sw zero, 0x1C(sp)
+
 .org 0x80028D40
     ori v0, zero, 1         ; first entry: the cursor is in the given name, after the default
 .org 0x80029378
@@ -83,15 +93,15 @@ name_confirm:               ; s0 = address of the key's string pointer
     nop
     lbu t1, 0(a0)
     ori t2, zero, 0x20
-    bne t1, t2, @@key
+    bne t1, t2, @@arrow     ; every name letter has a leading space; digits and "AB" do not
     nop
-    lbu t1, 1(a0)           ; a space centres a letter in its cell
+    lbu t1, 1(a0)
     nop
-@@key:
-    sltiu t2, t1, 0x80
-    bnez t2, @@letter
+    j @@letter
+    nop
+@@arrow:
     ori t2, zero, 0x81
-    bne t1, t2, @@refuse    ; the only two-byte key a name takes is the arrow, 81A8
+    bne t1, t2, @@refuse    ; the only non-letter key a name takes is the arrow, 81A8
     nop
     lbu t1, 1(a0)
     ori t2, zero, 0xA8

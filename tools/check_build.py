@@ -38,7 +38,7 @@ SITES = build.ROOT / "tools/exe_sites.tsv"
 CODE = range(0x80014D2C, 0x80068468, 4)
 FREE = range(0x80093000, 0x80094000)  # hook bodies and the advance table, in unused kanji of the font
 # (address, bytes) of each hook body's .area in the .asm files, and of the advance table.
-BODIES = ((0x80093000, 0x100), (0x80093100, 0x100), (layout.ADVANCE, 0x80), (0x80093300, 0x200))
+BODIES = ((0x80093000, 0x100), (0x80093100, 0x100), (layout.ADVANCE, 0x80), (0x80093300, 0x200), (0x80093500, 0x100))
 # What a complete English disc holds. A translation or a redraw added or dropped on purpose changes a number here.
 COUNTS = {"MESS01": 1332, "MESS02": 1290, "MESS03": 1312, "MESS04": 1290, "EXE strings": 189,
           "EXE references": 196, "keys": 240, "textures": 17, "sprite lists": 2}

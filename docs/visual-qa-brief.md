@@ -52,7 +52,7 @@ Standing non-bugs, `ok`:
   save made by the Japanese disc, and the save itself stores those words. Any other Japanese there, or these words on
   any other sheet, is an issue;
 - a save slot without data shows "Empty / Slot" with 10/1, 17:00 and 0, as the original does;
-- on name entry the second page holds digits only, and names refuse digits. "→" moves to the given name. In
+- on name entry the second page holds digits only, and names refuse digits and `AB` (`AB` sits after `Z` for blood type entry, matching the original). "→" moves to the given name. In
   `entry_noname` the fields are empty on purpose;
 - memory card messages are forced for the test, so a message may not fit the action. The original has "YES" and "NO";
 - in the gift menus of the diary no item name is drawn, as in the original;

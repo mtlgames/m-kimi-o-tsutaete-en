@@ -74,12 +74,14 @@ def keyboard(exe, cursor):
         keys[label] = cursor
         cursor += (len(raw) + 3) & ~3
 
-    def block(letters):
-        return [[" " + c for c in letters[i:i + 5]] for i in range(0, 26, 5)] + [["→"], []]
+    def block(letters, extra=()):
+        rows = [[" " + c for c in letters[i:i + 5]] for i in range(0, 26, 5)]
+        rows[-1].extend(extra)
+        return rows + [["→"], []]
 
     digits = [list(DIGITS[:5]), list(DIGITS[5:])]
     symbols = [[" " + c for c in "-'.!?"], [" &"]] + [[]] * 4 + digits
-    pages = [[block(string.ascii_uppercase), block(string.ascii_lowercase), symbols],
+    pages = [[block(string.ascii_uppercase, ["AB"]), block(string.ascii_lowercase), symbols],
              [[[]] * 8, [[]] * 8, [[]] * 6 + digits]]
     cells = [keys[label] for page in pages for part in page for row in part for label in (row + ["　"] * 5)[:5]]
     exe[KEY_TABLE - BASE:KEY_TABLE - BASE + 960] = struct.pack("<240I", *cells)
